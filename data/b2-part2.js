@@ -9364,5 +9364,6497 @@ window.SENTENCE_DATA.B2.push(
       "note": "Chú ý danh từ 'advice' không đếm được (không dùng 'an advice' hay 'advices'). Chủ ngữ số nhiều 'campaigns' dùng 'require'."
     }
   ]
+},
+{
+  "id": "b2-16",
+  "level": "B2",
+  "order": 16,
+  "title": "S + fail(s) + to Vo",
+  "shortTitle": "S + fail(s) + to Vo",
+  "viTitle": "Không thể / Thất bại trong việc làm gì",
+  "skills": [
+    "Speaking",
+    "Writing"
+  ],
+  "formula": "S + fail(s) + to Vo",
+  "usage": "Bản nâng cấp học thuật B2 thay cho `cannot / do not`, diễn đạt việc ai đó không thực hiện được điều cần làm hoặc không đạt được mục tiêu.",
+  "tips": [
+    "Sau động từ **fail**, khi đi với hành động BẮT BUỘC dùng **to V₀** (KHÔNG dùng *V-ing*).",
+    "Bản thân **fail to V₀** đã mang nghĩa **phủ định** (*không làm được*), nên không cần thêm *not*.",
+    {
+      "text": "Động từ **fail** phải được chia theo chủ ngữ và thì của câu:",
+      "sub": [
+        "**Hiện tại đơn (số ít)**: He / She / It, Danh từ số ít, Danh từ không đếm được, V-ing (làm chủ ngữ) + `fails`.",
+        "**Hiện tại đơn (số nhiều)**: I / You / We / They, Danh từ số nhiều + `fail`.",
+        "**Quá khứ đơn**: Tất cả các chủ ngữ + `failed`.",
+        "**Sau động từ khuyết thiếu**: can, could, will, should, may... + `fail` (nguyên mẫu)."
+      ]
+    }
+  ],
+  "example": {
+    "vi": "Nhiều bậc cha mẹ bận rộn không thể dành đủ thời gian chất lượng cho con cái của họ.",
+    "en": "Many busy parents fail to spend enough quality time with their children."
+  },
+  "mistake": {
+    "wrong": "Many busy parents fail spending enough time with their children.",
+    "right": "Many busy parents fail to spend enough time with their children."
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "topic": "Family",
+      "vi": "Nhiều bậc cha mẹ bận rộn không thể dành đủ thời gian chất lượng cho con cái của họ.",
+      "en": "Many busy parents fail to spend enough quality time with their children.",
+      "accept": [
+        "Many busy parents are unable to spend enough quality time with their children.",
+        "A lot of busy parents fail to spend sufficient quality time with their kids.",
+        "Many working parents fail to spend enough quality time with their children."
+      ],
+      "hints": [
+        {
+          "en": "many busy parents",
+          "vi": "nhiều bậc cha mẹ bận rộn"
+        },
+        {
+          "en": "spend",
+          "vi": "dành (thời gian)"
+        },
+        {
+          "en": "enough quality time",
+          "vi": "đủ thời gian chất lượng"
+        },
+        {
+          "en": "with their children",
+          "vi": "cho/với con cái của họ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O",
+      "note": "Dùng fail to Vo để diễn tả việc không làm được điều mong muốn một cách tự nhiên và trang trọng hơn don't."
+    },
+    {
+      "id": 2,
+      "topic": "Education",
+      "vi": "Hệ thống giáo dục truyền thống không thể chuẩn bị đầy đủ cho học sinh những kỹ năng làm việc thực tế.",
+      "en": "The traditional education system fails to prepare students properly for practical workplace skills.",
+      "accept": [
+        "The traditional education system fails to adequately prepare students for practical workplace skills.",
+        "Traditional education systems fail to prepare students properly for practical job skills.",
+        "The traditional school system fails to prepare students well for real workplace skills."
+      ],
+      "hints": [
+        {
+          "en": "the traditional education system",
+          "vi": "hệ thống giáo dục truyền thống"
+        },
+        {
+          "en": "prepare students properly",
+          "vi": "chuẩn bị đầy đủ cho học sinh"
+        },
+        {
+          "en": "for",
+          "vi": "cho"
+        },
+        {
+          "en": "practical workplace skills",
+          "vi": "những kỹ năng làm việc thực tế"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + for + N",
+      "note": "Chủ ngữ số ít 'The traditional education system' đi với 'fails to Vo'; cấu trúc prepare somebody for something rất hay dùng trong bài viết chủ đề Education."
+    },
+    {
+      "id": 3,
+      "topic": "Transport",
+      "vi": "Tuyến xe buýt mới đã thất bại trong việc giảm ùn tắc giao thông vào giờ cao điểm ở trung tâm thành phố.",
+      "en": "The new bus route failed to reduce traffic congestion during rush hours in the city center.",
+      "accept": [
+        "The new bus route failed to cut down traffic jams during rush hours in the city center.",
+        "The new bus line failed to reduce traffic congestion at peak hours downtown.",
+        "The new bus route did not manage to reduce traffic congestion during rush hours in the city center."
+      ],
+      "hints": [
+        {
+          "en": "the new bus route",
+          "vi": "tuyến xe buýt mới"
+        },
+        {
+          "en": "reduce traffic congestion",
+          "vi": "giảm ùn tắc giao thông"
+        },
+        {
+          "en": "during rush hours",
+          "vi": "vào giờ cao điểm"
+        },
+        {
+          "en": "in the city center",
+          "vi": "ở trung tâm thành phố"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + during + N",
+      "note": "Khi kể lại kết quả chưa đạt được trong quá khứ, chia quá khứ đơn 'failed to Vo' thay vì 'didn't can'."
+    },
+    {
+      "id": 4,
+      "topic": "Health",
+      "vi": "Nhiều nhân viên văn phòng không thể duy trì thói quen tập thể dục đều đặn vì lịch trình dày đặc.",
+      "en": "Many office workers fail to maintain a regular exercise routine because of their packed schedules.",
+      "accept": [
+        "Many office workers fail to keep a regular exercise routine due to their busy schedules.",
+        "A lot of office staff fail to maintain a regular workout habit because of their tight schedules.",
+        "Many office workers are unable to maintain a regular exercise routine because of their packed schedules."
+      ],
+      "hints": [
+        {
+          "en": "many office workers",
+          "vi": "nhiều nhân viên văn phòng"
+        },
+        {
+          "en": "maintain a regular exercise routine",
+          "vi": "duy trì thói quen tập thể dục đều đặn"
+        },
+        {
+          "en": "because of",
+          "vi": "bởi vì (đi với cụm danh từ)"
+        },
+        {
+          "en": "their packed schedules",
+          "vi": "lịch trình dày đặc của họ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + because of + N",
+      "note": "Chú ý dùng 'because of + cụm danh từ' (their packed schedules), không dùng 'because' trước cụm danh từ."
+    },
+    {
+      "id": 5,
+      "topic": "Technology",
+      "vi": "Ứng dụng di động này không thể bảo vệ dữ liệu cá nhân của người dùng khỏi các cuộc tấn công mạng.",
+      "en": "This mobile application fails to protect users' personal data from serious online cyberattacks.",
+      "accept": [
+        "This mobile app fails to protect users' personal data against serious cyberattacks.",
+        "This mobile application fails to keep users' personal information safe from cyberattacks.",
+        "This mobile app is unable to protect users' personal data from serious online attacks."
+      ],
+      "hints": [
+        {
+          "en": "this mobile application",
+          "vi": "ứng dụng di động này"
+        },
+        {
+          "en": "protect users' personal data",
+          "vi": "bảo vệ dữ liệu cá nhân của người dùng"
+        },
+        {
+          "en": "from",
+          "vi": "khỏi"
+        },
+        {
+          "en": "serious online cyberattacks",
+          "vi": "các cuộc tấn công mạng nghiêm trọng"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + from + N",
+      "note": "Cụm động từ 'protect + O + from + N' đi rất tự nhiên sau 'fails to Vo' khi nói về an ninh mạng."
+    },
+    {
+      "id": 6,
+      "topic": "Youth",
+      "vi": "Người trẻ thường không thể quản lý tài chính cá nhân hiệu quả sau khi bắt đầu công việc đầu tiên.",
+      "en": "Young people often fail to manage their personal finances effectively after starting their first job.",
+      "accept": [
+        "Young adults often fail to manage their personal money effectively after starting their first job.",
+        "Young people frequently fail to handle their personal finances well after getting their first job.",
+        "Many young people often fail to control their personal finances effectively after starting their first job."
+      ],
+      "hints": [
+        {
+          "en": "young people",
+          "vi": "người trẻ"
+        },
+        {
+          "en": "often",
+          "vi": "thường"
+        },
+        {
+          "en": "manage their personal finances effectively",
+          "vi": "quản lý tài chính cá nhân hiệu quả"
+        },
+        {
+          "en": "after starting their first job",
+          "vi": "sau khi bắt đầu công việc đầu tiên"
+        }
+      ],
+      "structureCue": "S + often fail to Vo + O + after + V-ing",
+      "note": "Trạng từ tần suất 'often' đứng ngay trước 'fail to Vo'; sau giới từ 'after' dùng động từ thêm -ing (starting)."
+    },
+    {
+      "id": 7,
+      "topic": "Environment",
+      "vi": "Nhiều nhà máy địa phương không thể xử lý nước thải đúng cách trước khi xả ra sông gần đó.",
+      "en": "Many local factories fail to treat industrial wastewater properly before releasing it into nearby rivers.",
+      "accept": [
+        "Many local factories fail to process wastewater properly before discharging it into nearby rivers.",
+        "A lot of local factories fail to treat their wastewater safely before dumping it into nearby rivers.",
+        "Many local factories do not manage to treat industrial wastewater properly before releasing it into nearby rivers."
+      ],
+      "hints": [
+        {
+          "en": "many local factories",
+          "vi": "nhiều nhà máy địa phương"
+        },
+        {
+          "en": "treat industrial wastewater properly",
+          "vi": "xử lý nước thải công nghiệp đúng cách"
+        },
+        {
+          "en": "before releasing it",
+          "vi": "trước khi xả nó"
+        },
+        {
+          "en": "into nearby rivers",
+          "vi": "ra các con sông gần đó"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + before + V-ing",
+      "note": "Động từ 'treat' ở chủ đề Environment mang nghĩa 'xử lý (rác thải, nước thải)', rất ghi điểm ở mức B2."
+    },
+    {
+      "id": 8,
+      "topic": "Work",
+      "vi": "Một người quản lý thiếu kỹ năng lắng nghe không thể truyền cảm hứng cho nhóm làm việc hiệu quả.",
+      "en": "A manager without listening skills fails to inspire the whole team to work effectively together.",
+      "accept": [
+        "A manager who lacks listening skills fails to motivate the team to work effectively.",
+        "A manager without good listening skills fails to inspire their team to work productively.",
+        "Managers without listening skills fail to inspire the whole team to work effectively together."
+      ],
+      "hints": [
+        {
+          "en": "a manager without listening skills",
+          "vi": "một người quản lý thiếu kỹ năng lắng nghe"
+        },
+        {
+          "en": "inspire the whole team",
+          "vi": "truyền cảm hứng cho cả nhóm"
+        },
+        {
+          "en": "to work effectively",
+          "vi": "làm việc hiệu quả"
+        },
+        {
+          "en": "together",
+          "vi": "cùng nhau"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + to Vo",
+      "note": "Dù 'skills' là số nhiều, chủ ngữ chính của câu là 'A manager' (số ít) nên động từ phải chia là 'fails to inspire'."
+    },
+    {
+      "id": 9,
+      "topic": "Finance",
+      "vi": "Công ty khởi nghiệp đó đã thất bại trong việc thu hút đủ nhà đầu tư trong năm hoạt động đầu tiên.",
+      "en": "That small startup failed to attract enough investors during its first year of business operations.",
+      "accept": [
+        "That startup failed to attract sufficient investors in its first year of operation.",
+        "The small startup failed to draw enough investors during its first year in business.",
+        "That startup did not succeed in attracting enough investors during its first year of operations."
+      ],
+      "hints": [
+        {
+          "en": "that small startup",
+          "vi": "công ty khởi nghiệp nhỏ đó"
+        },
+        {
+          "en": "attract enough investors",
+          "vi": "thu hút đủ nhà đầu tư"
+        },
+        {
+          "en": "during its first year",
+          "vi": "trong năm đầu tiên của nó"
+        },
+        {
+          "en": "of business operations",
+          "vi": "hoạt động kinh doanh"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + during + N",
+      "note": "Chú ý 'enough' đứng trước danh từ (enough investors), không viết 'investors enough'."
+    },
+    {
+      "id": 10,
+      "topic": "Media",
+      "vi": "Một số trang tin tức trực tuyến không thể kiểm chứng thông tin cẩn thận trước khi đăng tải bài viết.",
+      "en": "Some online news websites fail to verify important facts carefully before publishing their daily articles.",
+      "accept": [
+        "Some online news sites fail to check facts carefully before publishing their articles.",
+        "Certain online news websites fail to verify information carefully before posting articles.",
+        "Some online news platforms fail to fact-check information carefully before publishing articles."
+      ],
+      "hints": [
+        {
+          "en": "some online news websites",
+          "vi": "một số trang tin tức trực tuyến"
+        },
+        {
+          "en": "verify important facts carefully",
+          "vi": "kiểm chứng thông tin quan trọng cẩn thận"
+        },
+        {
+          "en": "before publishing",
+          "vi": "trước khi đăng tải"
+        },
+        {
+          "en": "their daily articles",
+          "vi": "các bài viết hằng ngày của họ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + before + V-ing",
+      "note": "'Verify facts' (kiểm chứng sự thật) là cụm từ rất chuẩn B2 khi viết về tin giả và truyền thông."
+    },
+    {
+      "id": 11,
+      "topic": "Society",
+      "vi": "Chính sách nhà ở hiện tại không thể hỗ trợ những gia đình thu nhập thấp sống ở các thành phố lớn.",
+      "en": "The current housing policy fails to support low-income families living in major cities across the country.",
+      "accept": [
+        "The current housing policy fails to help low-income families who live in large cities.",
+        "Current housing policies fail to support low-income families living in big cities.",
+        "The present housing policy fails to assist low-income families living in major cities."
+      ],
+      "hints": [
+        {
+          "en": "the current housing policy",
+          "vi": "chính sách nhà ở hiện tại"
+        },
+        {
+          "en": "support low-income families",
+          "vi": "hỗ trợ những gia đình thu nhập thấp"
+        },
+        {
+          "en": "living in major cities",
+          "vi": "sống ở các thành phố lớn"
+        },
+        {
+          "en": "across the country",
+          "vi": "trên khắp cả nước"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + V-ing",
+      "note": "Dùng tính từ ghép 'low-income' có dấu gạch nối trước danh từ 'families' để diễn đạt gọn và đúng chuẩn học thuật."
+    },
+    {
+      "id": 12,
+      "topic": "Communication",
+      "vi": "Tin nhắn văn bản đôi khi có thể không truyền đạt được cảm xúc thật sự của người nói trong cuộc trò chuyện.",
+      "en": "Text messages may fail to express the speaker's true emotions during an important personal conversation.",
+      "accept": [
+        "Text messages might fail to convey the speaker's real feelings during an important conversation.",
+        "Texting may fail to show the speaker's true emotions in a personal conversation.",
+        "Text messages can sometimes fail to express the speaker's true feelings during an important conversation."
+      ],
+      "hints": [
+        {
+          "en": "text messages",
+          "vi": "tin nhắn văn bản"
+        },
+        {
+          "en": "may fail to express",
+          "vi": "có thể không truyền đạt được"
+        },
+        {
+          "en": "the speaker's true emotions",
+          "vi": "cảm xúc thật sự của người nói"
+        },
+        {
+          "en": "during an important personal conversation",
+          "vi": "trong một cuộc trò chuyện cá nhân quan trọng"
+        }
+      ],
+      "structureCue": "S + may fail to Vo + O + during + N",
+      "note": "Sau động từ khuyết thiếu 'may', 'fail' luôn giữ nguyên mẫu (may fail to Vo) dùng để nhận định thận trọng trong bài luận."
+    },
+    {
+      "id": 13,
+      "topic": "Tourism",
+      "vi": "Nhiều du khách thiếu ý thức không thể tôn trọng các phong tục địa phương khi tham quan những ngôi đền cổ.",
+      "en": "Many careless tourists fail to respect local customs when visiting ancient temples in foreign countries.",
+      "accept": [
+        "Many thoughtless tourists fail to respect local traditions when they visit ancient temples abroad.",
+        "A lot of careless visitors fail to respect local customs while visiting old temples in foreign countries.",
+        "Many irresponsible tourists fail to follow local customs when visiting ancient temples."
+      ],
+      "hints": [
+        {
+          "en": "many careless tourists",
+          "vi": "nhiều du khách thiếu ý thức"
+        },
+        {
+          "en": "respect local customs",
+          "vi": "tôn trọng các phong tục địa phương"
+        },
+        {
+          "en": "when visiting ancient temples",
+          "vi": "khi tham quan những ngôi đền cổ"
+        },
+        {
+          "en": "in foreign countries",
+          "vi": "ở nước ngoài"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + when + V-ing",
+      "note": "Khi hai mệnh đề cùng chủ ngữ, có thể rút gọn 'when they visit' thành 'when visiting' cho câu mượt hơn."
+    },
+    {
+      "id": 14,
+      "topic": "Urban Life",
+      "vi": "Khu dân cư đông đúc này không thể cung cấp đủ không gian xanh cho trẻ em vui chơi ngoài trời.",
+      "en": "This crowded residential area fails to provide enough green space for children to play outdoors.",
+      "accept": [
+        "This crowded neighborhood fails to offer enough green spaces for kids to play outside.",
+        "This densely populated residential area fails to supply enough green space for children to play outdoors.",
+        "This crowded residential area does not provide enough green space for children to play outdoors."
+      ],
+      "hints": [
+        {
+          "en": "this crowded residential area",
+          "vi": "khu dân cư đông đúc này"
+        },
+        {
+          "en": "provide enough green space",
+          "vi": "cung cấp đủ không gian xanh"
+        },
+        {
+          "en": "for children",
+          "vi": "cho trẻ em"
+        },
+        {
+          "en": "to play outdoors",
+          "vi": "vui chơi ngoài trời"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + for sb + to Vo",
+      "note": "'Residential area' (khu dân cư) và 'green space' (không gian xanh) là hai từ vựng chủ chốt cho chủ đề Urban Life."
+    },
+    {
+      "id": 15,
+      "topic": "Economy",
+      "vi": "Kế hoạch phục hồi kinh tế đã thất bại trong việc tạo ra đủ việc làm mới cho sinh viên mới tốt nghiệp năm ngoái.",
+      "en": "The economic recovery plan failed to create enough new jobs for recent university graduates last year.",
+      "accept": [
+        "The economic recovery plan failed to generate sufficient new jobs for recent college graduates last year.",
+        "The recovery plan failed to produce enough new jobs for fresh university graduates.",
+        "The economic plan did not manage to create enough new jobs for recent graduates last year."
+      ],
+      "hints": [
+        {
+          "en": "the economic recovery plan",
+          "vi": "kế hoạch phục hồi kinh tế"
+        },
+        {
+          "en": "create enough new jobs",
+          "vi": "tạo ra đủ việc làm mới"
+        },
+        {
+          "en": "for recent university graduates",
+          "vi": "cho sinh viên mới tốt nghiệp đại học"
+        },
+        {
+          "en": "last year",
+          "vi": "năm ngoái"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + for + N",
+      "note": "Phân biệt 'economic' (thuộc về kinh tế) với 'economical' (tiết kiệm); kế hoạch kinh tế phải dùng 'economic'."
+    },
+    {
+      "id": 16,
+      "topic": "Culture",
+      "vi": "Nhiều chương trình truyền hình hiện đại không thể phản ánh chính xác các giá trị văn hóa truyền thống của đất nước.",
+      "en": "Many modern television programs fail to reflect the country's traditional cultural values accurately today.",
+      "accept": [
+        "Many modern TV shows fail to accurately reflect the country's traditional cultural values.",
+        "A lot of modern television programs fail to represent our country's traditional cultural values accurately.",
+        "Many contemporary TV programs fail to show traditional cultural values accurately."
+      ],
+      "hints": [
+        {
+          "en": "many modern television programs",
+          "vi": "nhiều chương trình truyền hình hiện đại"
+        },
+        {
+          "en": "reflect",
+          "vi": "phản ánh"
+        },
+        {
+          "en": "the country's traditional cultural values",
+          "vi": "các giá trị văn hóa truyền thống của đất nước"
+        },
+        {
+          "en": "accurately today",
+          "vi": "một cách chính xác ngày nay"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + Adv",
+      "note": "Trạng từ 'accurately' bổ nghĩa cho động từ 'reflect', có thể đặt cuối câu hoặc ngay trước 'reflect'."
+    },
+    {
+      "id": 17,
+      "topic": "Food",
+      "vi": "Một chế độ ăn nhiều thức ăn nhanh không thể cung cấp đủ vitamin thiết yếu cho cơ thể đang phát triển.",
+      "en": "A diet high in fast food fails to supply essential vitamins for a growing human body.",
+      "accept": [
+        "A diet rich in fast food fails to provide enough essential vitamins for a growing body.",
+        "An unhealthy diet high in fast food fails to give essential vitamins to a growing body.",
+        "A fast-food diet fails to supply necessary vitamins for a growing body."
+      ],
+      "hints": [
+        {
+          "en": "a diet high in fast food",
+          "vi": "một chế độ ăn nhiều thức ăn nhanh"
+        },
+        {
+          "en": "supply essential vitamins",
+          "vi": "cung cấp các vitamin thiết yếu"
+        },
+        {
+          "en": "for",
+          "vi": "cho"
+        },
+        {
+          "en": "a growing human body",
+          "vi": "một cơ thể đang phát triển"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + for + N",
+      "note": "Cấu trúc 'a diet high in + N' (chế độ ăn nhiều chất gì) rất tự nhiên và chính xác trong chủ đề Food & Health."
+    },
+    {
+      "id": 18,
+      "topic": "Lifestyle",
+      "vi": "Những người làm việc quá giờ thường không thể tìm được sự cân bằng lành mạnh giữa công việc và cuộc sống.",
+      "en": "People who work overtime often fail to find a healthy balance between their job and personal life.",
+      "accept": [
+        "People working overtime often fail to achieve a healthy work-life balance.",
+        "Employees who work overtime often fail to maintain a healthy balance between work and personal life.",
+        "People who regularly work overtime often fail to keep a good balance between work and life."
+      ],
+      "hints": [
+        {
+          "en": "people who work overtime",
+          "vi": "những người làm việc quá giờ"
+        },
+        {
+          "en": "often fail to find",
+          "vi": "thường không thể tìm được"
+        },
+        {
+          "en": "a healthy balance",
+          "vi": "một sự cân bằng lành mạnh"
+        },
+        {
+          "en": "between their job and personal life",
+          "vi": "giữa công việc và cuộc sống cá nhân"
+        }
+      ],
+      "structureCue": "S + often fail to Vo + O + between A and B",
+      "note": "Mệnh đề quan hệ 'who work overtime' giúp mở rộng chủ ngữ 'People' rõ ràng, nâng band ngữ pháp B2."
+    },
+    {
+      "id": 19,
+      "topic": "Education",
+      "vi": "Nhiều học sinh trung học không thể tập trung trong lớp học vì họ thức quá khuya vào ban đêm.",
+      "en": "Many high school students fail to concentrate in class because they stay up too late at night.",
+      "accept": [
+        "Many high school students fail to focus in class because they stay up very late at night.",
+        "A lot of secondary students fail to pay attention in class since they stay up too late at night.",
+        "Many high schoolers are unable to concentrate in class because they go to bed too late."
+      ],
+      "hints": [
+        {
+          "en": "many high school students",
+          "vi": "nhiều học sinh trung học"
+        },
+        {
+          "en": "concentrate in class",
+          "vi": "tập trung trong lớp học"
+        },
+        {
+          "en": "because",
+          "vi": "bởi vì (đi với mệnh đề)"
+        },
+        {
+          "en": "they stay up too late at night",
+          "vi": "họ thức quá khuya vào ban đêm"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + because + S + V",
+      "note": "Sau 'because' là một mệnh đề hoàn chỉnh (they stay up...); cụm động từ 'stay up late' nghĩa là thức khuya."
+    },
+    {
+      "id": 20,
+      "topic": "Health",
+      "vi": "Việc chỉ uống thuốc giảm đau không thể giải quyết nguyên nhân gốc rễ của tình trạng đau đầu thường xuyên ở người trưởng thành bị căng thẳng.",
+      "en": "Taking painkillers alone fails to solve the root cause of frequent headaches among stressed adults.",
+      "accept": [
+        "Only taking painkillers fails to address the root cause of chronic headaches in stressed adults.",
+        "Simply taking painkillers fails to fix the main cause of frequent headaches.",
+        "Taking painkillers by itself fails to solve the underlying cause of chronic headaches."
+      ],
+      "hints": [
+        {
+          "en": "taking painkillers alone",
+          "vi": "việc chỉ uống thuốc giảm đau"
+        },
+        {
+          "en": "solve the root cause",
+          "vi": "giải quyết nguyên nhân gốc rễ"
+        },
+        {
+          "en": "of frequent headaches",
+          "vi": "của tình trạng đau đầu thường xuyên"
+        },
+        {
+          "en": "among stressed adults",
+          "vi": "ở những người trưởng thành bị căng thẳng"
+        }
+      ],
+      "structureCue": "V-ing (chủ ngữ số ít) + fails to Vo + O",
+      "note": "Khi danh động từ (Taking painkillers alone) làm chủ ngữ, động từ luôn chia ở dạng số ít 'fails to Vo'."
+    },
+    {
+      "id": 21,
+      "topic": "Environment",
+      "vi": "Chiến dịch trồng cây năm ngoái đã thất bại trong việc đạt mục tiêu do thời tiết khô hạn kéo dài.",
+      "en": "Last year's tree-planting campaign failed to reach its main target due to long periods of dry weather.",
+      "accept": [
+        "The tree-planting campaign last year failed to achieve its goal because of extended dry weather.",
+        "Last year's tree-planting campaign failed to meet its target due to prolonged dry weather.",
+        "Last year's campaign to plant trees failed to reach its goal because of long dry weather."
+      ],
+      "hints": [
+        {
+          "en": "last year's tree-planting campaign",
+          "vi": "chiến dịch trồng cây năm ngoái"
+        },
+        {
+          "en": "reach its main target",
+          "vi": "đạt được mục tiêu chính của nó"
+        },
+        {
+          "en": "due to",
+          "vi": "do, bởi vì"
+        },
+        {
+          "en": "long periods of dry weather",
+          "vi": "thời tiết khô hạn kéo dài"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + due to + N",
+      "note": "'Reach/meet/achieve a target' đều là các collocation chuẩn B2 thay cho dịch từng chữ từ tiếng Việt."
+    },
+    {
+      "id": 22,
+      "topic": "Technology",
+      "vi": "Nhiều người lớn tuổi không thể thích nghi nhanh chóng với các dịch vụ ngân hàng trực tuyến mới hiện nay.",
+      "en": "Many elderly people fail to adapt quickly to new online banking services in today's digital society.",
+      "accept": [
+        "Many older people fail to adjust quickly to new online banking services today.",
+        "A lot of senior citizens fail to adapt quickly to modern online banking services.",
+        "Many elderly individuals are unable to adapt quickly to new online banking services."
+      ],
+      "hints": [
+        {
+          "en": "many elderly people",
+          "vi": "nhiều người lớn tuổi"
+        },
+        {
+          "en": "adapt quickly to",
+          "vi": "thích nghi nhanh chóng với"
+        },
+        {
+          "en": "new online banking services",
+          "vi": "các dịch vụ ngân hàng trực tuyến mới"
+        },
+        {
+          "en": "in today's digital society",
+          "vi": "trong xã hội số ngày nay"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + to + N",
+      "note": "Động từ 'adapt' luôn đi với giới từ 'to' (adapt to something = thích nghi với điều gì)."
+    },
+    {
+      "id": 23,
+      "topic": "Work",
+      "vi": "Một bản mô tả công việc mơ hồ không thể thu hút những ứng viên có kinh nghiệm nộp đơn ứng tuyển.",
+      "en": "A vague job description fails to attract experienced candidates to apply for an open position.",
+      "accept": [
+        "An unclear job description fails to attract experienced applicants for the open role.",
+        "A vague job description fails to draw qualified candidates to apply for the position.",
+        "A poorly written job description fails to attract experienced candidates to apply."
+      ],
+      "hints": [
+        {
+          "en": "a vague job description",
+          "vi": "một bản mô tả công việc mơ hồ"
+        },
+        {
+          "en": "attract experienced candidates",
+          "vi": "thu hút những ứng viên có kinh nghiệm"
+        },
+        {
+          "en": "to apply for",
+          "vi": "nộp đơn ứng tuyển vào"
+        },
+        {
+          "en": "an open position",
+          "vi": "một vị trí đang tuyển"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + to Vo",
+      "note": "Học trọn cụm 'apply for a position/job' (nộp đơn ứng tuyển); nhớ không dùng giới từ 'to' trước 'a position'."
+    },
+    {
+      "id": 24,
+      "topic": "Finance",
+      "vi": "Các doanh nghiệp nhỏ có thể không đáp ứng được chi phí vận hành cao nếu doanh số tiếp tục giảm mạnh.",
+      "en": "Small businesses may fail to cover their high operating costs if monthly sales keep falling sharply.",
+      "accept": [
+        "Small businesses might fail to meet their high operating costs if sales continue to drop sharply.",
+        "Small companies may fail to pay their high running costs if monthly sales keep decreasing sharply.",
+        "Small businesses may be unable to cover high operating costs if sales continue falling sharply."
+      ],
+      "hints": [
+        {
+          "en": "small businesses",
+          "vi": "các doanh nghiệp nhỏ"
+        },
+        {
+          "en": "may fail to cover",
+          "vi": "có thể không trang trải/đáp ứng được"
+        },
+        {
+          "en": "their high operating costs",
+          "vi": "chi phí vận hành cao của họ"
+        },
+        {
+          "en": "if monthly sales keep falling sharply",
+          "vi": "nếu doanh số hằng tháng tiếp tục giảm mạnh"
+        }
+      ],
+      "structureCue": "S + may fail to Vo + O + if + S + V",
+      "note": "'Cover costs' (trang trải chi phí) và 'keep + V-ing' (tiếp tục làm gì) giúp câu điều kiện loại 1 tự nhiên hơn hẳn."
+    },
+    {
+      "id": 25,
+      "topic": "Family",
+      "vi": "Một số anh chị em lớn lên xa nhau không thể giữ liên lạc thường xuyên khi họ trưởng thành.",
+      "en": "Some siblings who grow up far apart fail to stay in regular contact once they become adults.",
+      "accept": [
+        "Some siblings growing up far apart fail to keep in touch regularly when they become adults.",
+        "Certain siblings who grow up apart fail to stay in regular contact after they grow up.",
+        "Some brothers and sisters who grow up far apart fail to keep regular contact as adults."
+      ],
+      "hints": [
+        {
+          "en": "some siblings who grow up far apart",
+          "vi": "một số anh chị em lớn lên xa nhau"
+        },
+        {
+          "en": "stay in regular contact",
+          "vi": "giữ liên lạc thường xuyên"
+        },
+        {
+          "en": "once",
+          "vi": "một khi, khi"
+        },
+        {
+          "en": "they become adults",
+          "vi": "họ trưởng thành"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + once + S + V",
+      "note": "Từ 'siblings' bao gồm cả anh chị em ruột, gọn và tự nhiên hơn 'brothers and sisters' trong văn viết B2."
+    },
+    {
+      "id": 26,
+      "topic": "Media",
+      "vi": "Quảng cáo phóng đại sự thật không thể xây dựng niềm tin lâu dài với khách hàng ngày nay.",
+      "en": "Advertising that exaggerates the truth fails to build long-term trust with modern consumers today.",
+      "accept": [
+        "Exaggerated advertising fails to build lasting trust with modern customers.",
+        "Advertisements that exaggerate the truth fail to earn long-term trust from consumers today.",
+        "Misleading advertising fails to build long-term trust with modern consumers."
+      ],
+      "hints": [
+        {
+          "en": "advertising that exaggerates the truth",
+          "vi": "quảng cáo phóng đại sự thật"
+        },
+        {
+          "en": "build long-term trust",
+          "vi": "xây dựng niềm tin lâu dài"
+        },
+        {
+          "en": "with modern consumers",
+          "vi": "với khách hàng/người tiêu dùng hiện đại"
+        },
+        {
+          "en": "today",
+          "vi": "ngày nay"
+        }
+      ],
+      "structureCue": "S (không đếm được) + fails to Vo + O",
+      "note": "'Advertising' (ngành/hoạt động quảng cáo) là danh từ không đếm được nên chia động từ số ít 'fails to build'."
+    },
+    {
+      "id": 27,
+      "topic": "Society",
+      "vi": "Hội thảo cộng đồng tuần trước đã thất bại trong việc giải quyết những lo ngại của người dân về tiếng ồn.",
+      "en": "Last week's community meeting failed to address local residents' concerns about noise pollution at night.",
+      "accept": [
+        "The community meeting last week failed to resolve residents' worries about nighttime noise.",
+        "Last week's neighborhood meeting failed to deal with local residents' concerns over noise pollution.",
+        "Last week's community meeting did not address residents' concerns about noise at night."
+      ],
+      "hints": [
+        {
+          "en": "last week's community meeting",
+          "vi": "buổi họp/hội thảo cộng đồng tuần trước"
+        },
+        {
+          "en": "address local residents' concerns",
+          "vi": "giải quyết những lo ngại của người dân địa phương"
+        },
+        {
+          "en": "about noise pollution",
+          "vi": "về ô nhiễm tiếng ồn"
+        },
+        {
+          "en": "at night",
+          "vi": "vào ban đêm"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + about + N",
+      "note": "Động từ 'address' đi với 'concerns/problems' mang nghĩa 'giải quyết, xử lý', là lựa chọn chuẩn mực cho VSTEP B2."
+    },
+    {
+      "id": 28,
+      "topic": "Tourism",
+      "vi": "Một số khu nghỉ dưỡng giá rẻ không thể đáp ứng các tiêu chuẩn an toàn cơ bản cho khách du lịch gia đình.",
+      "en": "Some budget resorts fail to meet basic safety standards for visiting families during peak holiday seasons.",
+      "accept": [
+        "Some cheap resorts fail to meet basic safety standards for family tourists during peak seasons.",
+        "Certain budget resorts fail to satisfy essential safety standards for visiting families.",
+        "Some low-cost resorts fail to reach basic safety standards for families on holiday."
+      ],
+      "hints": [
+        {
+          "en": "some budget resorts",
+          "vi": "một số khu nghỉ dưỡng giá rẻ"
+        },
+        {
+          "en": "meet basic safety standards",
+          "vi": "đáp ứng các tiêu chuẩn an toàn cơ bản"
+        },
+        {
+          "en": "for visiting families",
+          "vi": "cho các gia đình đi du lịch"
+        },
+        {
+          "en": "during peak holiday seasons",
+          "vi": "trong mùa cao điểm nghỉ lễ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + during + N",
+      "note": "'Meet standards' (đáp ứng tiêu chuẩn) là cụm từ cố định, tránh dịch 'answer standards'."
+    },
+    {
+      "id": 29,
+      "topic": "Urban Life",
+      "vi": "Hệ thống thoát nước cũ kỹ của thành phố không thể ngăn chặn tình trạng ngập lụt sau những trận mưa lớn.",
+      "en": "The city's old drainage system fails to prevent street flooding after heavy tropical rainstorms.",
+      "accept": [
+        "The city's outdated drainage system fails to stop flooding after heavy rain.",
+        "The old urban drainage system fails to prevent severe flooding after heavy rainstorms.",
+        "The city's aging drainage system is unable to prevent street flooding after heavy storms."
+      ],
+      "hints": [
+        {
+          "en": "the city's old drainage system",
+          "vi": "hệ thống thoát nước cũ kỹ của thành phố"
+        },
+        {
+          "en": "prevent street flooding",
+          "vi": "ngăn chặn tình trạng ngập lụt đường phố"
+        },
+        {
+          "en": "after",
+          "vi": "sau"
+        },
+        {
+          "en": "heavy tropical rainstorms",
+          "vi": "những trận mưa bão nhiệt đới lớn"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + after + N",
+      "note": "'Drainage system' (hệ thống thoát nước) và 'street flooding' (ngập lụt đường phố) rất hữu ích khi bàn về hạ tầng đô thị."
+    },
+    {
+      "id": 30,
+      "topic": "Transport",
+      "vi": "Chính quyền địa phương đã thất bại trong việc hoàn thành dự án đường sắt trên cao đúng thời hạn mặc dù có thêm nguồn vốn.",
+      "en": "The local authorities failed to complete the elevated railway project on schedule despite extra funding.",
+      "accept": [
+        "Local authorities failed to finish the elevated train project on time despite extra funding.",
+        "The local government failed to complete the elevated railway project by the deadline.",
+        "Local officials did not manage to finish the elevated railway project on schedule."
+      ],
+      "hints": [
+        {
+          "en": "the local authorities",
+          "vi": "chính quyền địa phương"
+        },
+        {
+          "en": "complete the elevated railway project",
+          "vi": "hoàn thành dự án đường sắt trên cao"
+        },
+        {
+          "en": "on schedule",
+          "vi": "đúng thời hạn/tiến độ"
+        },
+        {
+          "en": "despite extra funding",
+          "vi": "mặc dù có thêm nguồn vốn"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + on schedule",
+      "note": "'On schedule' nghĩa là đúng tiến độ; dùng 'despite + cụm danh từ' (despite extra funding) để tạo câu đối lập."
+    },
+    {
+      "id": 31,
+      "topic": "Culture",
+      "vi": "Nhiều bảo tàng địa phương không thể thu hút du khách trẻ vì cách trưng bày thiếu tính tương tác.",
+      "en": "Many local museums fail to attract young visitors because their exhibitions lack interactive activities.",
+      "accept": [
+        "Many local museums fail to draw young tourists since their displays lack interactive features.",
+        "A lot of local museums fail to appeal to young visitors because their exhibitions are not interactive.",
+        "Many local museums are unable to attract young people because their displays lack interactivity."
+      ],
+      "hints": [
+        {
+          "en": "many local museums",
+          "vi": "nhiều bảo tàng địa phương"
+        },
+        {
+          "en": "attract young visitors",
+          "vi": "thu hút du khách trẻ"
+        },
+        {
+          "en": "because their exhibitions",
+          "vi": "vì các khu trưng bày của họ"
+        },
+        {
+          "en": "lack interactive activities",
+          "vi": "thiếu các hoạt động tương tác"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + because + S + V",
+      "note": "Động từ 'lack' đi trực tiếp với danh từ (lack interactive activities), không thêm giới từ 'of' sau động từ 'lack'."
+    },
+    {
+      "id": 32,
+      "topic": "Youth",
+      "vi": "Việc sử dụng mạng xã hội quá mức không thể thay thế những tình bạn chân thành ngoài đời thực.",
+      "en": "Excessive use of social media fails to replace genuine friendships formed in real everyday life.",
+      "accept": [
+        "Using social media too much fails to replace real friendships in everyday life.",
+        "Overuse of social media fails to take the place of true friendships in real life.",
+        "Excessive social media use fails to replace genuine real-life friendships."
+      ],
+      "hints": [
+        {
+          "en": "excessive use of social media",
+          "vi": "việc sử dụng mạng xã hội quá mức"
+        },
+        {
+          "en": "replace genuine friendships",
+          "vi": "thay thế những tình bạn chân thành"
+        },
+        {
+          "en": "formed",
+          "vi": "được hình thành"
+        },
+        {
+          "en": "in real everyday life",
+          "vi": "trong đời sống thực hằng ngày"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O",
+      "note": "Cụm danh từ 'Excessive use of + N' (việc sử dụng quá mức cái gì) là cách mở đầu câu luận rất tự nhiên ở trình độ B2."
+    },
+    {
+      "id": 33,
+      "topic": "Communication",
+      "vi": "Cuộc họp trực tuyến hôm qua đã thất bại trong việc đạt được thỏa thuận chung do đường truyền mạng yếu.",
+      "en": "Yesterday's online meeting failed to reach a clear agreement because of a weak internet connection.",
+      "accept": [
+        "The online meeting yesterday failed to achieve a common agreement due to a poor internet connection.",
+        "Yesterday's virtual meeting failed to reach an agreement because the internet connection was weak.",
+        "Yesterday's online meeting did not manage to reach a shared agreement due to weak internet."
+      ],
+      "hints": [
+        {
+          "en": "yesterday's online meeting",
+          "vi": "cuộc họp trực tuyến hôm qua"
+        },
+        {
+          "en": "reach a clear agreement",
+          "vi": "đạt được thỏa thuận rõ ràng/chung"
+        },
+        {
+          "en": "because of",
+          "vi": "do, bởi vì"
+        },
+        {
+          "en": "a weak internet connection",
+          "vi": "đường truyền mạng yếu"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + because of + N",
+      "note": "'Reach an agreement' (đạt được thỏa thuận) là collocation chuẩn; nhớ có mạo từ 'a' trước 'weak internet connection'."
+    },
+    {
+      "id": 34,
+      "topic": "Economy",
+      "vi": "Nhiều người tiêu dùng không thể tiết kiệm tiền đều đặn khi giá cả sinh hoạt tăng nhanh hơn tiền lương.",
+      "en": "Many ordinary consumers fail to save money regularly when living costs rise faster than monthly wages.",
+      "accept": [
+        "Many consumers fail to save money steadily when the cost of living increases faster than salaries.",
+        "A lot of ordinary shoppers fail to put aside money regularly when living expenses grow faster than wages.",
+        "Many consumers are unable to save money regularly as living costs rise faster than wages."
+      ],
+      "hints": [
+        {
+          "en": "many ordinary consumers",
+          "vi": "nhiều người tiêu dùng bình thường"
+        },
+        {
+          "en": "save money regularly",
+          "vi": "tiết kiệm tiền đều đặn"
+        },
+        {
+          "en": "when living costs",
+          "vi": "khi chi phí sinh hoạt"
+        },
+        {
+          "en": "rise faster than monthly wages",
+          "vi": "tăng nhanh hơn tiền lương hằng tháng"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + when + S + V",
+      "note": "Động từ 'rise' (tự tăng lên) là nội động từ, không dùng ở dạng bị động và không cần tân ngữ theo sau."
+    },
+    {
+      "id": 35,
+      "topic": "Food",
+      "vi": "Một nhãn thực phẩm quá nhỏ không thể giúp người mua hiểu rõ lượng đường chính xác trong đồ uống đóng chai.",
+      "en": "A tiny food label fails to help shoppers understand the exact sugar content in bottled drinks.",
+      "accept": [
+        "A small food label fails to help buyers see the sugar content in bottled beverages.",
+        "Tiny food labels fail to inform shoppers about the exact amount of sugar in bottled drinks.",
+        "A tiny nutrition label fails to help consumers understand how much sugar is in bottled drinks."
+      ],
+      "hints": [
+        {
+          "en": "a tiny food label",
+          "vi": "một nhãn thực phẩm quá nhỏ"
+        },
+        {
+          "en": "help shoppers understand",
+          "vi": "giúp người mua hiểu rõ"
+        },
+        {
+          "en": "the exact sugar content",
+          "vi": "lượng đường chính xác"
+        },
+        {
+          "en": "in bottled drinks",
+          "vi": "trong đồ uống đóng chai"
+        }
+      ],
+      "structureCue": "S (số ít) + fails to Vo + O + Vo",
+      "note": "Chủ ngữ số ít 'A tiny food label' đi với 'fails to'; sau 'help + O' có thể dùng động từ nguyên mẫu không 'to' (understand)."
+    },
+    {
+      "id": 36,
+      "topic": "Lifestyle",
+      "vi": "Nhiều người tham gia thử thách sức khỏe đã thất bại trong việc từ bỏ đồ uống có đường sau một tuần.",
+      "en": "Many participants in the health challenge failed to give up sugary drinks after just one week.",
+      "accept": [
+        "Many people in the health challenge failed to quit sugary beverages after only one week.",
+        "A lot of participants in the health challenge failed to stop drinking sugary drinks after a week.",
+        "Many challengers did not succeed in giving up sugary drinks after just one week."
+      ],
+      "hints": [
+        {
+          "en": "many participants in the health challenge",
+          "vi": "nhiều người tham gia thử thách sức khỏe"
+        },
+        {
+          "en": "give up sugary drinks",
+          "vi": "từ bỏ đồ uống có đường"
+        },
+        {
+          "en": "after",
+          "vi": "sau"
+        },
+        {
+          "en": "just one week",
+          "vi": "chỉ một tuần"
+        }
+      ],
+      "structureCue": "S + failed to Vo + O + after + N",
+      "note": "Cụm động từ 'give up' (từ bỏ thói quen xấu) dùng sau 'failed to' rất tự nhiên và đúng ngữ cảnh Lifestyle."
+    },
+    {
+      "id": 37,
+      "topic": "Education",
+      "vi": "Các bài kiểm tra chỉ dựa trên ghi nhớ không thể đánh giá chính xác khả năng tư duy phản biện của học sinh.",
+      "en": "Exams based only on memorization fail to measure students' critical thinking abilities in an accurate way.",
+      "accept": [
+        "Tests that rely only on memorization fail to assess students' critical thinking skills accurately.",
+        "Memory-based exams fail to evaluate students' critical thinking abilities accurately.",
+        "Exams based solely on memorization fail to judge students' critical thinking skills well."
+      ],
+      "hints": [
+        {
+          "en": "exams based only on memorization",
+          "vi": "các bài kiểm tra chỉ dựa trên ghi nhớ"
+        },
+        {
+          "en": "measure",
+          "vi": "đánh giá, đo lường"
+        },
+        {
+          "en": "students' critical thinking abilities",
+          "vi": "khả năng tư duy phản biện của học sinh"
+        },
+        {
+          "en": "in an accurate way",
+          "vi": "một cách chính xác"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O",
+      "note": "Phân từ quá khứ 'based on' rút gọn cho 'which are based on', giúp chủ ngữ súc tích và học thuật hơn."
+    },
+    {
+      "id": 38,
+      "topic": "Technology",
+      "vi": "Phần mềm dịch tự động vẫn không thể nắm bắt hoàn toàn các sắc thái văn hóa trong văn học cổ điển.",
+      "en": "Automatic translation software still fails to capture subtle cultural meanings in classic literary works.",
+      "accept": [
+        "Machine translation software still fails to understand cultural nuances in classic literature.",
+        "Automatic translation tools still fail to catch all cultural meanings in classic literary texts.",
+        "Automated translation software still cannot fully capture cultural meanings in classic literature."
+      ],
+      "hints": [
+        {
+          "en": "automatic translation software",
+          "vi": "phần mềm dịch tự động"
+        },
+        {
+          "en": "still fails to capture",
+          "vi": "vẫn không thể nắm bắt"
+        },
+        {
+          "en": "subtle cultural meanings",
+          "vi": "các sắc thái/ý nghĩa văn hóa tinh tế"
+        },
+        {
+          "en": "in classic literary works",
+          "vi": "trong các tác phẩm văn học cổ điển"
+        }
+      ],
+      "structureCue": "S (không đếm được) + still fails to Vo + O",
+      "note": "'Software' là danh từ không đếm được (không thêm -s) nên luôn đi với động từ số ít 'fails to Vo'."
+    },
+    {
+      "id": 39,
+      "topic": "Health",
+      "vi": "Nhiều người trưởng thành không thể ngủ đủ bảy tiếng mỗi đêm do sử dụng điện thoại trước khi đi ngủ.",
+      "en": "Many busy adults fail to get seven hours of sleep each night because they use phones before bed.",
+      "accept": [
+        "Many adults fail to sleep seven hours a night due to using smartphones before bedtime.",
+        "A lot of adults fail to get enough sleep each night because they check their phones before bed.",
+        "Many grown-ups fail to get seven hours of sleep every night because of phone use before bed."
+      ],
+      "hints": [
+        {
+          "en": "many busy adults",
+          "vi": "nhiều người trưởng thành bận rộn"
+        },
+        {
+          "en": "get seven hours of sleep each night",
+          "vi": "ngủ đủ bảy tiếng mỗi đêm"
+        },
+        {
+          "en": "because they use phones",
+          "vi": "do họ sử dụng điện thoại"
+        },
+        {
+          "en": "before bed",
+          "vi": "trước khi đi ngủ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + fail to Vo + O + because + S + V",
+      "note": "Cụm 'get + số giờ + of sleep' (ngủ được bao nhiêu tiếng) rất thông dụng và tự nhiên trong tiếng Anh."
+    },
+    {
+      "id": 40,
+      "topic": "Environment",
+      "vi": "Việc cấm túi nhựa mà không có giải pháp thay thế giá rẻ không thể thay đổi thói quen mua sắm ngay lập tức.",
+      "en": "Banning plastic bags without affordable alternatives fails to change daily shopping habits right away.",
+      "accept": [
+        "A ban on plastic bags without cheap alternatives fails to change people's shopping habits immediately.",
+        "Banning plastic bags without affordable replacements fails to alter everyday shopping habits at once.",
+        "Prohibiting plastic bags without affordable alternatives does not change shopping habits immediately."
+      ],
+      "hints": [
+        {
+          "en": "banning plastic bags",
+          "vi": "việc cấm túi nhựa"
+        },
+        {
+          "en": "without affordable alternatives",
+          "vi": "mà không có giải pháp thay thế giá hợp lý"
+        },
+        {
+          "en": "change daily shopping habits",
+          "vi": "thay đổi thói quen mua sắm hằng ngày"
+        },
+        {
+          "en": "right away",
+          "vi": "ngay lập tức"
+        }
+      ],
+      "structureCue": "V-ing (chủ ngữ số ít) + fails to Vo + O",
+      "note": "Danh động từ 'Banning plastic bags...' làm chủ ngữ nên động từ chia số ít 'fails to change'."
+    }
+  ]
+},
+{
+  "id": "b2-17",
+  "level": "B2",
+  "order": 17,
+  "title": "S + have/has + access to + N",
+  "shortTitle": "S + have/has + access to + N",
+  "viTitle": "Có điều kiện tiếp cận với cái gì",
+  "skills": [
+    "Speaking",
+    "Writing"
+  ],
+  "formula": "S + have / has + access to + N",
+  "usage": "Cụm collocation B2 cực đa năng để bàn về công bằng giáo dục, y tế, công nghệ, thông tin và dịch vụ công cộng.",
+  "tips": [
+    "**access** là **danh từ không đếm được**, nên KHÔNG viết *an access* hay *accesses*; luôn đi kèm giới từ **to + Danh từ (N)**.",
+    "Có thể thêm tính từ trước *access* để nhấn mạnh: **easy access to, free access to, equal access to, limited access to**.",
+    {
+      "text": "Động từ **have** phải được chia theo chủ ngữ và thì của câu:",
+      "sub": [
+        "**Hiện tại đơn (số ít)**: He / She / It, Danh từ số ít, Danh từ không đếm được, V-ing (làm chủ ngữ) + `has`.",
+        "**Hiện tại đơn (số nhiều)**: I / You / We / They, Danh từ số nhiều + `have`.",
+        "**Quá khứ đơn**: Tất cả các chủ ngữ + `had`.",
+        "**Sau động từ khuyết thiếu**: can, could, will, should, may... + `have` (nguyên mẫu)."
+      ]
+    }
+  ],
+  "example": {
+    "vi": "Học sinh ở vùng nông thôn hiện nay có điều kiện tiếp cận với các khóa học trực tuyến miễn phí qua internet.",
+    "en": "Students in rural areas now have access to free online courses through the internet."
+  },
+  "mistake": {
+    "wrong": "Students in rural areas now have an access with online courses.",
+    "right": "Students in rural areas now have access to online courses."
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "topic": "Education",
+      "vi": "Học sinh ở vùng nông thôn hiện nay có điều kiện tiếp cận với các khóa học trực tuyến miễn phí qua internet.",
+      "en": "Students in rural areas now have access to free online courses through the internet.",
+      "accept": [
+        "Students in rural areas can now access free online courses via the internet.",
+        "Pupils in countryside areas now have access to free online classes through the internet.",
+        "Students living in rural regions now have access to free online courses over the internet."
+      ],
+      "hints": [
+        {
+          "en": "students in rural areas",
+          "vi": "học sinh ở vùng nông thôn"
+        },
+        {
+          "en": "now",
+          "vi": "hiện nay"
+        },
+        {
+          "en": "free online courses",
+          "vi": "các khóa học trực tuyến miễn phí"
+        },
+        {
+          "en": "through the internet",
+          "vi": "qua internet"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have access to + N",
+      "note": "'Access' là danh từ không đếm được (không thêm mạo từ a/an trước access) và luôn đi với giới từ 'to'."
+    },
+    {
+      "id": 2,
+      "topic": "Health",
+      "vi": "Mọi công dân ở thành phố này đều dễ dàng tiếp cận với dịch vụ chăm sóc sức khỏe chất lượng cao suốt cả năm.",
+      "en": "Every citizen in this city has easy access to high-quality healthcare services throughout the year.",
+      "accept": [
+        "Every resident in this city has easy access to quality medical care all year round.",
+        "All citizens in this city have easy access to high-quality healthcare services.",
+        "Every citizen living in this city has easy access to good healthcare services."
+      ],
+      "hints": [
+        {
+          "en": "every citizen in this city",
+          "vi": "mọi công dân ở thành phố này"
+        },
+        {
+          "en": "easy access to",
+          "vi": "sự tiếp cận dễ dàng với"
+        },
+        {
+          "en": "high-quality healthcare services",
+          "vi": "dịch vụ chăm sóc sức khỏe chất lượng cao"
+        },
+        {
+          "en": "throughout the year",
+          "vi": "suốt cả năm"
+        }
+      ],
+      "structureCue": "S (số ít) + has easy access to + N",
+      "note": "Chủ ngữ bắt đầu bằng 'Every + danh từ số ít' luôn đi với động từ số ít 'has'; ta có thể thêm tính từ 'easy' trước 'access'."
+    },
+    {
+      "id": 3,
+      "topic": "Communication",
+      "vi": "Hai mươi năm trước, hầu hết người dân ở các ngôi làng xa xôi chỉ có điều kiện tiếp cận hạn chế với điện thoại di động.",
+      "en": "Twenty years ago, most villagers in remote areas had limited access to reliable mobile phone networks.",
+      "accept": [
+        "Twenty years ago, most people in remote villages had limited access to mobile phones.",
+        "Two decades ago, most villagers in distant areas had only limited access to mobile networks.",
+        "Twenty years ago, residents in remote villages had very limited access to mobile phone services."
+      ],
+      "hints": [
+        {
+          "en": "twenty years ago",
+          "vi": "hai mươi năm trước"
+        },
+        {
+          "en": "most villagers in remote areas",
+          "vi": "hầu hết người dân ở các vùng xa xôi"
+        },
+        {
+          "en": "limited access to",
+          "vi": "điều kiện tiếp cận hạn chế với"
+        },
+        {
+          "en": "reliable mobile phone networks",
+          "vi": "mạng điện thoại di động ổn định"
+        }
+      ],
+      "structureCue": "S + had limited access to + N",
+      "note": "Với mốc thời gian quá khứ 'Twenty years ago', chia quá khứ đơn 'had limited access to + N'."
+    },
+    {
+      "id": 4,
+      "topic": "Technology",
+      "vi": "Sinh viên đại học có quyền tiếp cận miễn phí với các cơ sở dữ liệu nghiên cứu lớn tại thư viện trường.",
+      "en": "University students have free access to large digital research databases at the campus library.",
+      "accept": [
+        "College students have free access to big online research databases in the university library.",
+        "University students get free access to major digital research databases at their campus library.",
+        "Students at university have free access to large research databases in the school library."
+      ],
+      "hints": [
+        {
+          "en": "university students",
+          "vi": "sinh viên đại học"
+        },
+        {
+          "en": "free access to",
+          "vi": "quyền tiếp cận miễn phí với"
+        },
+        {
+          "en": "large digital research databases",
+          "vi": "các cơ sở dữ liệu nghiên cứu số lớn"
+        },
+        {
+          "en": "at the campus library",
+          "vi": "tại thư viện trường"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have free access to + N",
+      "note": "Cụm 'have free access to + N' rất hay gặp trong chủ đề Technology & Education, không cần thêm 'for free' ở cuối."
+    },
+    {
+      "id": 5,
+      "topic": "Work",
+      "vi": "Mỗi nhân viên trong công ty đều có quyền tiếp cận công bằng với các khóa đào tạo phát triển nghề nghiệp.",
+      "en": "Each employee in the company has equal access to professional training courses for career growth.",
+      "accept": [
+        "Every employee in the company has equal access to career development training programs.",
+        "Each worker at the firm has equal access to professional training courses to grow their career.",
+        "All employees in the company have equal access to professional training courses."
+      ],
+      "hints": [
+        {
+          "en": "each employee in the company",
+          "vi": "mỗi nhân viên trong công ty"
+        },
+        {
+          "en": "equal access to",
+          "vi": "quyền tiếp cận công bằng với"
+        },
+        {
+          "en": "professional training courses",
+          "vi": "các khóa đào tạo chuyên môn"
+        },
+        {
+          "en": "for career growth",
+          "vi": "để phát triển nghề nghiệp"
+        }
+      ],
+      "structureCue": "S (số ít) + has equal access to + N",
+      "note": "'Each + danh từ số ít' chia động từ số ít 'has'; 'equal access to' mang nghĩa tiếp cận bình đẳng/công bằng."
+    },
+    {
+      "id": 6,
+      "topic": "Society",
+      "vi": "Trẻ em thuộc mọi hoàn cảnh gia đình nên có quyền tiếp cận công bằng với giáo dục tiểu học chất lượng ở khắp mọi nơi.",
+      "en": "Children from all family backgrounds should have equal access to quality primary education everywhere.",
+      "accept": [
+        "Children from all backgrounds should have equal access to good primary education.",
+        "Kids from every family background ought to have equal access to quality elementary education.",
+        "All children regardless of background should have equal access to quality primary schooling."
+      ],
+      "hints": [
+        {
+          "en": "children from all family backgrounds",
+          "vi": "trẻ em thuộc mọi hoàn cảnh gia đình"
+        },
+        {
+          "en": "should have equal access to",
+          "vi": "nên có quyền tiếp cận công bằng với"
+        },
+        {
+          "en": "quality primary education",
+          "vi": "giáo dục tiểu học chất lượng"
+        },
+        {
+          "en": "everywhere",
+          "vi": "ở khắp mọi nơi"
+        }
+      ],
+      "structureCue": "S + should have equal access to + N",
+      "note": "Dùng 'should have + access to + N' để đưa ra kiến nghị mạnh mẽ và lịch sự trong phần kết luận bài viết VSTEP."
+    },
+    {
+      "id": 7,
+      "topic": "Urban Life",
+      "vi": "Người dân sống gần trung tâm thành phố dễ dàng tiếp cận với công viên, bệnh viện và phương tiện công cộng.",
+      "en": "Residents living near the city center have easy access to public parks, hospitals, and buses.",
+      "accept": [
+        "People living near downtown have easy access to parks, hospitals, and public transport.",
+        "Residents near the city center enjoy easy access to public parks, hospitals, and buses.",
+        "City dwellers living close to the center have easy access to parks, hospitals, and bus routes."
+      ],
+      "hints": [
+        {
+          "en": "residents living near the city center",
+          "vi": "người dân sống gần trung tâm thành phố"
+        },
+        {
+          "en": "easy access to",
+          "vi": "sự tiếp cận dễ dàng với"
+        },
+        {
+          "en": "public parks, hospitals",
+          "vi": "công viên công cộng, bệnh viện"
+        },
+        {
+          "en": "and buses",
+          "vi": "và xe buýt"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have easy access to + N",
+      "note": "Sau giới từ 'to' của 'access to' có thể liệt kê nhiều danh từ song song nối bằng 'and'."
+    },
+    {
+      "id": 8,
+      "topic": "Finance",
+      "vi": "Mỗi khách hàng đăng ký ứng dụng ngân hàng này đều có quyền tiếp cận trực tiếp với lịch sử chi tiêu của mình.",
+      "en": "Every customer using this banking app has direct access to their monthly spending history anytime.",
+      "accept": [
+        "Every user of this banking app has direct access to their monthly spending records at any time.",
+        "Each customer who uses this banking app has direct access to their spending history.",
+        "All customers using this banking app have direct access to their monthly expense history."
+      ],
+      "hints": [
+        {
+          "en": "every customer using this banking app",
+          "vi": "mỗi khách hàng sử dụng ứng dụng ngân hàng này"
+        },
+        {
+          "en": "direct access to",
+          "vi": "quyền tiếp cận trực tiếp với"
+        },
+        {
+          "en": "their monthly spending history",
+          "vi": "lịch sử chi tiêu hằng tháng của họ"
+        },
+        {
+          "en": "anytime",
+          "vi": "bất cứ lúc nào"
+        }
+      ],
+      "structureCue": "S (số ít) + has direct access to + N",
+      "note": "Dùng đại từ sở hữu 'their' đi với 'Every customer' là cách viết hiện đại, trung tính về giới tính rất được khuyến khích."
+    },
+    {
+      "id": 9,
+      "topic": "Media",
+      "vi": "Trước khi internet ra đời, độc giả chỉ có thể tiếp cận tin tức quốc tế qua báo giấy và truyền hình.",
+      "en": "Before the internet existed, readers only had access to international news through newspapers and television.",
+      "accept": [
+        "Before the internet appeared, readers had access to world news only via newspapers and TV.",
+        "Prior to the internet, audiences only had access to international news from print papers and television.",
+        "Before the internet existed, people only had access to global news through newspapers and TV."
+      ],
+      "hints": [
+        {
+          "en": "before the internet existed",
+          "vi": "trước khi internet ra đời/tồn tại"
+        },
+        {
+          "en": "readers only had access to",
+          "vi": "độc giả chỉ có điều kiện tiếp cận với"
+        },
+        {
+          "en": "international news",
+          "vi": "tin tức quốc tế"
+        },
+        {
+          "en": "through newspapers and television",
+          "vi": "qua báo giấy và truyền hình"
+        }
+      ],
+      "structureCue": "Before + S + V-ed, S + had access to + N",
+      "note": "Chú ý 'news' là danh từ không đếm được dù có chữ 's' ở cuối, nên không thêm mạo từ 'a' trước 'international news'."
+    },
+    {
+      "id": 10,
+      "topic": "Tourism",
+      "vi": "Du khách đặt phòng qua nền tảng trực tuyến có thể tiếp cận nhanh chóng với các đánh giá thực tế từ khách trước.",
+      "en": "Travelers booking rooms online have quick access to honest reviews written by previous hotel guests.",
+      "accept": [
+        "Tourists who book rooms online have quick access to real reviews from past guests.",
+        "Travelers booking hotels online get fast access to honest reviews from previous visitors.",
+        "Tourists reserving rooms online have quick access to genuine reviews by earlier guests."
+      ],
+      "hints": [
+        {
+          "en": "travelers booking rooms online",
+          "vi": "du khách đặt phòng trực tuyến"
+        },
+        {
+          "en": "quick access to",
+          "vi": "sự tiếp cận nhanh chóng với"
+        },
+        {
+          "en": "honest reviews",
+          "vi": "các đánh giá chân thực"
+        },
+        {
+          "en": "written by previous hotel guests",
+          "vi": "được viết bởi khách lưu trú trước đó"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have quick access to + N",
+      "note": "Cụm 'booking rooms online' và 'written by...' là hai dạng rút gọn mệnh đề quan hệ giúp câu văn B2 tự nhiên, súc tích."
+    },
+    {
+      "id": 11,
+      "topic": "Environment",
+      "vi": "Một phần lớn của khu vực khô hạn vẫn có điều kiện tiếp cận hạn chế với nguồn nước uống sạch.",
+      "en": "A large part of the dry region still has limited access to clean drinking water.",
+      "accept": [
+        "Much of the dry region still has limited access to safe drinking water.",
+        "A large portion of this dry area still has very limited access to clean water.",
+        "Many dry areas in the region still have limited access to clean drinking water."
+      ],
+      "hints": [
+        {
+          "en": "a large part of the dry region",
+          "vi": "một phần lớn của khu vực khô hạn"
+        },
+        {
+          "en": "still has limited access to",
+          "vi": "vẫn có điều kiện tiếp cận hạn chế với"
+        },
+        {
+          "en": "clean",
+          "vi": "sạch"
+        },
+        {
+          "en": "drinking water",
+          "vi": "nước uống"
+        }
+      ],
+      "structureCue": "S (số ít) + still has limited access to + N",
+      "note": "'A large part of + danh từ số ít' chia động từ số ít 'has'; 'clean drinking water' là cụm từ chuẩn chủ đề Environment."
+    },
+    {
+      "id": 12,
+      "topic": "Youth",
+      "vi": "Thanh thiếu niên tham gia các câu lạc bộ địa phương có thể tiếp cận tốt hơn với các hoạt động thể thao lành mạnh.",
+      "en": "Teenagers joining local youth clubs can have better access to healthy sports and outdoor activities.",
+      "accept": [
+        "Teens who join local clubs can have better access to healthy sports and outdoor activities.",
+        "Young people participating in local youth clubs can gain better access to healthy sports.",
+        "Teenagers in local youth clubs can have easier access to healthy sports and outdoor activities."
+      ],
+      "hints": [
+        {
+          "en": "teenagers joining local youth clubs",
+          "vi": "thanh thiếu niên tham gia các câu lạc bộ địa phương"
+        },
+        {
+          "en": "can have better access to",
+          "vi": "có thể tiếp cận tốt hơn với"
+        },
+        {
+          "en": "healthy sports",
+          "vi": "các môn thể thao lành mạnh"
+        },
+        {
+          "en": "and outdoor activities",
+          "vi": "và các hoạt động ngoài trời"
+        }
+      ],
+      "structureCue": "S + can have better access to + N",
+      "note": "Sau động từ khuyết thiếu 'can', dùng 'have' nguyên mẫu (can have better access to) để nói về lợi ích có thể đạt được."
+    },
+    {
+      "id": 13,
+      "topic": "Food",
+      "vi": "Các gia đình sống gần chợ nông sản có điều kiện tiếp cận với rau củ tươi sống với giá cả phải chăng.",
+      "en": "Families living near local farmers' markets have access to fresh vegetables at very reasonable prices.",
+      "accept": [
+        "Families who live close to farmers' markets have access to fresh produce at affordable prices.",
+        "Households near local farmers' markets have easy access to fresh vegetables at fair prices.",
+        "Families living near farmers' markets can access fresh vegetables at very reasonable prices."
+      ],
+      "hints": [
+        {
+          "en": "families living near local farmers' markets",
+          "vi": "các gia đình sống gần chợ nông sản địa phương"
+        },
+        {
+          "en": "have access to",
+          "vi": "có điều kiện tiếp cận với"
+        },
+        {
+          "en": "fresh vegetables",
+          "vi": "rau củ tươi sống"
+        },
+        {
+          "en": "at very reasonable prices",
+          "vi": "với mức giá rất phải chăng"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have access to + N + at + price",
+      "note": "Đi với 'price(s)' luôn dùng giới từ 'at' (at reasonable prices = với giá phải chăng), tránh dùng 'with'."
+    },
+    {
+      "id": 14,
+      "topic": "Transport",
+      "vi": "Khu đô thị mới này có điều kiện tiếp cận thuận tiện với tuyến tàu điện ngầm và đường cao tốc chính.",
+      "en": "This new urban district has convenient access to both the metro line and the main highway.",
+      "accept": [
+        "This new residential district has easy access to the subway line and the main highway.",
+        "The new urban area has convenient access to both the metro system and the main highway.",
+        "This newly built district offers convenient access to the metro line and main highway."
+      ],
+      "hints": [
+        {
+          "en": "this new urban district",
+          "vi": "khu đô thị mới này"
+        },
+        {
+          "en": "convenient access to",
+          "vi": "sự tiếp cận thuận tiện với"
+        },
+        {
+          "en": "both the metro line",
+          "vi": "cả tuyến tàu điện ngầm"
+        },
+        {
+          "en": "and the main highway",
+          "vi": "và đường cao tốc chính"
+        }
+      ],
+      "structureCue": "S (số ít) + has convenient access to + both A and B",
+      "note": "Cặp liên từ 'both A and B' giúp nhấn mạnh hai lợi thế hạ tầng cùng lúc, tăng điểm mạch lạc cho bài viết."
+    },
+    {
+      "id": 15,
+      "topic": "Family",
+      "vi": "Thế hệ ông bà của chúng ta trước đây có điều kiện tiếp cận hạn chế với các thiết bị gia dụng hiện đại.",
+      "en": "Our grandparents' generation previously had limited access to modern household appliances in their daily lives.",
+      "accept": [
+        "Our grandparents' generation used to have limited access to modern home appliances.",
+        "In the past, our grandparents' generation had limited access to modern household devices.",
+        "Our grandparents' generation had very limited access to modern kitchen and home appliances."
+      ],
+      "hints": [
+        {
+          "en": "our grandparents' generation",
+          "vi": "thế hệ ông bà của chúng ta"
+        },
+        {
+          "en": "previously had limited access to",
+          "vi": "trước đây có sự tiếp cận hạn chế với"
+        },
+        {
+          "en": "modern household appliances",
+          "vi": "các thiết bị gia dụng hiện đại"
+        },
+        {
+          "en": "in their daily lives",
+          "vi": "trong cuộc sống hằng ngày của họ"
+        }
+      ],
+      "structureCue": "S + had limited access to + N",
+      "note": "'Household appliances' (thiết bị gia dụng như máy giặt, tủ lạnh) là từ vựng cực hay cho chủ đề Family & Technology."
+    },
+    {
+      "id": 16,
+      "topic": "Culture",
+      "vi": "Người dân địa phương có quyền tiếp cận miễn phí với các buổi hòa nhạc truyền thống được tổ chức tại quảng trường công cộng vào cuối tuần.",
+      "en": "Local residents have free access to traditional music concerts held in the public square on weekends.",
+      "accept": [
+        "Local people have free access to traditional music performances in the city square on weekends.",
+        "Residents in the area get free access to traditional concerts at the public square every weekend.",
+        "Local citizens have free access to traditional music shows held in the square on weekends."
+      ],
+      "hints": [
+        {
+          "en": "local residents",
+          "vi": "người dân địa phương"
+        },
+        {
+          "en": "have free access to",
+          "vi": "có quyền tiếp cận miễn phí với"
+        },
+        {
+          "en": "traditional music concerts",
+          "vi": "các buổi hòa nhạc truyền thống"
+        },
+        {
+          "en": "held in the public square on weekends",
+          "vi": "được tổ chức tại quảng trường công cộng vào cuối tuần"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have free access to + N",
+      "note": "'Held in...' là dạng rút gọn của 'which are held in...', giúp mô tả địa điểm tổ chức sự kiện gọn gàng."
+    },
+    {
+      "id": 17,
+      "topic": "Economy",
+      "vi": "Một doanh nghiệp địa phương sử dụng thương mại điện tử có khả năng tiếp cận lớn hơn với khách hàng quốc tế.",
+      "en": "A local business using e-commerce has greater access to international customers around the world today.",
+      "accept": [
+        "A local company using online platforms has greater access to global customers today.",
+        "Local businesses that use e-commerce have better access to international buyers worldwide.",
+        "A local business using e-commerce gains wider access to international markets today."
+      ],
+      "hints": [
+        {
+          "en": "a local business using e-commerce",
+          "vi": "một doanh nghiệp địa phương sử dụng thương mại điện tử"
+        },
+        {
+          "en": "has greater access to",
+          "vi": "có khả năng tiếp cận lớn hơn với"
+        },
+        {
+          "en": "international customers",
+          "vi": "khách hàng quốc tế"
+        },
+        {
+          "en": "around the world today",
+          "vi": "trên khắp thế giới ngày nay"
+        }
+      ],
+      "structureCue": "S (số ít) + has greater access to + N",
+      "note": "Tính từ so sánh hơn 'greater' đặt trước 'access' diễn tả mức độ tiếp cận mở rộng hơn trước."
+    },
+    {
+      "id": 18,
+      "topic": "Lifestyle",
+      "vi": "Trong tương lai gần, nhiều người hơn sẽ dễ dàng tiếp cận với các phòng tập thể dục thông minh gần nhà.",
+      "en": "In the near future, more people will have easy access to smart fitness centers near home.",
+      "accept": [
+        "In the near future, more residents will have easy access to modern gyms close to home.",
+        "Soon, more people will have convenient access to smart fitness centers near their houses.",
+        "In the coming years, more people will have easy access to smart gyms near home."
+      ],
+      "hints": [
+        {
+          "en": "in the near future",
+          "vi": "trong tương lai gần"
+        },
+        {
+          "en": "more people will have easy access to",
+          "vi": "nhiều người hơn sẽ dễ dàng tiếp cận với"
+        },
+        {
+          "en": "smart fitness centers",
+          "vi": "các phòng tập thể dục thông minh"
+        },
+        {
+          "en": "near home",
+          "vi": "gần nhà"
+        }
+      ],
+      "structureCue": "In the near future, S + will have easy access to + N",
+      "note": "Dùng 'will have + access to + N' để dự đoán xu hướng tương lai, rất hợp với câu kết đoạn hoặc kết bài."
+    },
+    {
+      "id": 19,
+      "topic": "Health",
+      "vi": "Người bệnh ở cả thành thị lẫn nông thôn đều có quyền tiếp cận bình đẳng với các dịch vụ tư vấn tâm lý.",
+      "en": "Patients in both urban and rural areas have equal access to professional mental health counseling.",
+      "accept": [
+        "Patients in both cities and the countryside have equal access to mental health support services.",
+        "People in both urban and rural areas have equal access to professional psychological counseling.",
+        "Patients across urban and rural regions have equal access to mental health counseling."
+      ],
+      "hints": [
+        {
+          "en": "patients in both urban and rural areas",
+          "vi": "người bệnh ở cả vùng thành thị và nông thôn"
+        },
+        {
+          "en": "have equal access to",
+          "vi": "có quyền tiếp cận bình đẳng với"
+        },
+        {
+          "en": "professional",
+          "vi": "chuyên nghiệp"
+        },
+        {
+          "en": "mental health counseling",
+          "vi": "tư vấn sức khỏe tâm lý"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have equal access to + N",
+      "note": "'Mental health counseling' (tư vấn sức khỏe tâm thần/tâm lý) là cụm danh từ rất đắt giá ở chủ đề Health."
+    },
+    {
+      "id": 20,
+      "topic": "Education",
+      "vi": "Mỗi học sinh tại trường công lập này đều có quyền tiếp cận miễn phí với sách giáo khoa và máy tính bảng.",
+      "en": "Each student at this public school has free access to textbooks and learning tablets during class.",
+      "accept": [
+        "Every student at this public school has free access to textbooks and tablets in class.",
+        "Each pupil in this public school gets free access to school textbooks and learning tablets.",
+        "All students at this public school have free access to textbooks and tablets during lessons."
+      ],
+      "hints": [
+        {
+          "en": "each student at this public school",
+          "vi": "mỗi học sinh tại trường công lập này"
+        },
+        {
+          "en": "has free access to",
+          "vi": "có quyền tiếp cận miễn phí với"
+        },
+        {
+          "en": "textbooks and learning tablets",
+          "vi": "sách giáo khoa và máy tính bảng học tập"
+        },
+        {
+          "en": "during class",
+          "vi": "trong giờ học"
+        }
+      ],
+      "structureCue": "S (số ít) + has free access to + N",
+      "note": "Chú ý chủ ngữ 'Each student' chia số ít 'has', không bị đánh lừa bởi danh từ số nhiều ở cuối câu."
+    },
+    {
+      "id": 21,
+      "topic": "Technology",
+      "vi": "Trước đây chỉ một số ít nhà nghiên cứu mới có quyền tiếp cận với các máy tính tốc độ cao trong phòng thí nghiệm.",
+      "en": "In the past, only a few researchers had access to high-speed computers in university laboratories.",
+      "accept": [
+        "Previously, only a small number of researchers had access to fast computers in university labs.",
+        "In earlier decades, only a few scientists had access to high-speed computers in labs.",
+        "In the past, just a few researchers were able to access high-speed computers in laboratories."
+      ],
+      "hints": [
+        {
+          "en": "in the past",
+          "vi": "trước đây, trong quá khứ"
+        },
+        {
+          "en": "only a few researchers",
+          "vi": "chỉ một số ít nhà nghiên cứu"
+        },
+        {
+          "en": "had access to",
+          "vi": "có quyền tiếp cận với"
+        },
+        {
+          "en": "high-speed computers in university laboratories",
+          "vi": "máy tính tốc độ cao trong phòng thí nghiệm đại học"
+        }
+      ],
+      "structureCue": "In the past, S + had access to + N",
+      "note": "Nhớ dấu gạch nối trong tính từ ghép 'high-speed' (tốc độ cao) khi đứng trước danh từ 'computers'."
+    },
+    {
+      "id": 22,
+      "topic": "Work",
+      "vi": "Những người làm việc từ xa ngày nay có điều kiện tiếp cận với các công cụ họp trực tuyến rất tiện lợi.",
+      "en": "Remote workers today have access to convenient online meeting tools that make teamwork much easier.",
+      "accept": [
+        "People working remotely today have access to useful online meeting tools for easier teamwork.",
+        "Remote employees nowadays have easy access to convenient virtual meeting tools.",
+        "Remote workers today can access convenient online meeting platforms that simplify teamwork."
+      ],
+      "hints": [
+        {
+          "en": "remote workers today",
+          "vi": "những người làm việc từ xa ngày nay"
+        },
+        {
+          "en": "have access to",
+          "vi": "có điều kiện tiếp cận với"
+        },
+        {
+          "en": "convenient online meeting tools",
+          "vi": "các công cụ họp trực tuyến tiện lợi"
+        },
+        {
+          "en": "that make teamwork much easier",
+          "vi": "giúp làm việc nhóm dễ dàng hơn nhiều"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have access to + N + that + V",
+      "note": "Cấu trúc 'make + O + adj (so sánh hơn)' (make teamwork much easier) rất hay dùng để giải thích lợi ích."
+    },
+    {
+      "id": 23,
+      "topic": "Media",
+      "vi": "Người dùng điện thoại thông minh hiện nay có khả năng tiếp cận tức thì với tin nóng từ khắp nơi trên thế giới.",
+      "en": "A smartphone user today has instant access to breaking news from every corner of the world.",
+      "accept": [
+        "Smartphone users today have instant access to breaking news from all over the world.",
+        "Anyone with a smartphone today has immediate access to breaking news around the globe.",
+        "A smartphone owner nowadays has instant access to live news from everywhere in the world."
+      ],
+      "hints": [
+        {
+          "en": "a smartphone user today",
+          "vi": "một người dùng điện thoại thông minh ngày nay"
+        },
+        {
+          "en": "has instant access to",
+          "vi": "có khả năng tiếp cận tức thì với"
+        },
+        {
+          "en": "breaking news",
+          "vi": "tin nóng, tin mới nhất"
+        },
+        {
+          "en": "from every corner of the world",
+          "vi": "từ khắp mọi nơi trên thế giới"
+        }
+      ],
+      "structureCue": "S (số ít) + has instant access to + N",
+      "note": "Tính từ 'instant' (tức thì, ngay lập tức) kết hợp với 'access to' tạo cụm collocation cực tự nhiên cho chủ đề Media."
+    },
+    {
+      "id": 24,
+      "topic": "Environment",
+      "vi": "Người dân thành phố nên có điều kiện tiếp cận với các thùng phân loại rác tại mọi khu phố đông đúc.",
+      "en": "City residents should have access to clear recycling bins in every busy neighborhood across town.",
+      "accept": [
+        "Urban residents should have easy access to recycling bins in every crowded neighborhood.",
+        "City dwellers ought to have access to recycling bins in all busy neighborhoods.",
+        "People living in cities should have convenient access to waste-sorting bins in every neighborhood."
+      ],
+      "hints": [
+        {
+          "en": "city residents",
+          "vi": "người dân thành phố"
+        },
+        {
+          "en": "should have access to",
+          "vi": "nên có điều kiện tiếp cận với"
+        },
+        {
+          "en": "clear recycling bins",
+          "vi": "các thùng rác tái chế/phân loại rõ ràng"
+        },
+        {
+          "en": "in every busy neighborhood across town",
+          "vi": "tại mọi khu phố đông đúc trong thành phố"
+        }
+      ],
+      "structureCue": "S + should have access to + N",
+      "note": "Sau 'every' luôn là danh từ đếm được số ít (every busy neighborhood), không thêm -s."
+    },
+    {
+      "id": 25,
+      "topic": "Finance",
+      "vi": "Các doanh nghiệp vừa và nhỏ ngày nay dễ dàng tiếp cận với các khoản vay lãi suất thấp để mở rộng sản xuất.",
+      "en": "Small and medium businesses now have easy access to low-interest loans to expand their production.",
+      "accept": [
+        "Small and medium enterprises now have easy access to affordable loans to grow their production.",
+        "Small and medium-sized companies now have easier access to low-interest loans for expansion.",
+        "Small businesses today have easy access to low-interest bank loans to expand production."
+      ],
+      "hints": [
+        {
+          "en": "small and medium businesses",
+          "vi": "các doanh nghiệp vừa và nhỏ"
+        },
+        {
+          "en": "now have easy access to",
+          "vi": "ngày nay dễ dàng tiếp cận với"
+        },
+        {
+          "en": "low-interest loans",
+          "vi": "các khoản vay lãi suất thấp"
+        },
+        {
+          "en": "to expand their production",
+          "vi": "để mở rộng sản xuất của họ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have easy access to + N + to Vo",
+      "note": "Dùng 'to Vo' (to expand) ở cuối câu để chỉ mục đích, tránh dùng 'for expand'."
+    },
+    {
+      "id": 26,
+      "topic": "Urban Life",
+      "vi": "Khu ngoại ô mới phát triển này vẫn còn tiếp cận hạn chế với các khu vui chơi giải trí buổi tối.",
+      "en": "This newly developed suburb still has limited access to public entertainment venues in the evening.",
+      "accept": [
+        "This new suburban area still has limited access to evening entertainment places.",
+        "The newly built suburb still has poor access to public entertainment venues at night.",
+        "Residents in this new suburb still have limited access to entertainment venues in the evening."
+      ],
+      "hints": [
+        {
+          "en": "this newly developed suburb",
+          "vi": "khu ngoại ô mới phát triển này"
+        },
+        {
+          "en": "still has limited access to",
+          "vi": "vẫn có sự tiếp cận hạn chế với"
+        },
+        {
+          "en": "public entertainment venues",
+          "vi": "các địa điểm vui chơi giải trí công cộng"
+        },
+        {
+          "en": "in the evening",
+          "vi": "vào buổi tối"
+        }
+      ],
+      "structureCue": "S (số ít) + still has limited access to + N",
+      "note": "Trạng từ 'newly' đứng trước phân từ 'developed' tạo cụm tính từ 'newly developed' (mới phát triển) rất chuẩn B2."
+    },
+    {
+      "id": 27,
+      "topic": "Transport",
+      "vi": "Trước khi cây cầu mới mở cửa, người dân đảo chỉ có điều kiện tiếp cận rất kém với đất liền vào mùa mưa.",
+      "en": "Before the new bridge opened, island residents had poor access to the mainland during rainy seasons.",
+      "accept": [
+        "Before the new bridge was built, people on the island had limited access to the mainland in rainy seasons.",
+        "Prior to the new bridge opening, islanders had poor access to the mainland during the rainy season.",
+        "Before the bridge opened, local island residents had difficult access to the mainland when it rained."
+      ],
+      "hints": [
+        {
+          "en": "before the new bridge opened",
+          "vi": "trước khi cây cầu mới mở cửa"
+        },
+        {
+          "en": "island residents",
+          "vi": "người dân trên đảo"
+        },
+        {
+          "en": "had poor access to",
+          "vi": "có điều kiện tiếp cận rất kém với"
+        },
+        {
+          "en": "the mainland during rainy seasons",
+          "vi": "đất liền vào các mùa mưa"
+        }
+      ],
+      "structureCue": "Before + S + V-ed, S + had poor access to + N",
+      "note": "Tính từ 'poor' đi với 'access' mang nghĩa tiếp cận kém/khó khăn, rất tự nhiên khi mô tả hạ tầng giao thông."
+    },
+    {
+      "id": 28,
+      "topic": "Society",
+      "vi": "Nhiều người cao tuổi sống một mình vẫn có điều kiện tiếp cận hạn chế với các dịch vụ hỗ trợ xã hội.",
+      "en": "Many elderly people living alone still have limited access to essential social support services today.",
+      "accept": [
+        "Many older adults who live alone still have limited access to basic social support services.",
+        "A lot of senior citizens living alone still have poor access to social care services today.",
+        "Many lonely elderly residents still have limited access to important community support services."
+      ],
+      "hints": [
+        {
+          "en": "many elderly people living alone",
+          "vi": "nhiều người cao tuổi sống một mình"
+        },
+        {
+          "en": "still have limited access to",
+          "vi": "vẫn có điều kiện tiếp cận hạn chế với"
+        },
+        {
+          "en": "essential",
+          "vi": "thiết yếu"
+        },
+        {
+          "en": "social support services today",
+          "vi": "các dịch vụ hỗ trợ xã hội ngày nay"
+        }
+      ],
+      "structureCue": "S (số nhiều) + still have limited access to + N",
+      "note": "Dùng 'elderly people' hoặc 'senior citizens' lịch sự và trang trọng hơn 'old people' trong bài viết VSTEP."
+    },
+    {
+      "id": 29,
+      "topic": "Tourism",
+      "vi": "Khách sạn ven biển này có lối tiếp cận dễ dàng đến cả bãi biển riêng lẫn khu chợ đêm sôi động.",
+      "en": "This coastal hotel has easy access to both the sandy beach and the lively night market.",
+      "accept": [
+        "This seaside hotel has easy access to the sandy beach as well as the lively night market.",
+        "The beachfront hotel offers easy access to both the beach and the busy night market.",
+        "Guests at this coastal hotel have easy access to both the beach and the lively night market."
+      ],
+      "hints": [
+        {
+          "en": "this coastal hotel",
+          "vi": "khách sạn ven biển này"
+        },
+        {
+          "en": "has easy access to",
+          "vi": "có lối tiếp cận dễ dàng đến"
+        },
+        {
+          "en": "both the sandy beach",
+          "vi": "cả bãi biển cát mịn"
+        },
+        {
+          "en": "and the lively night market",
+          "vi": "và khu chợ đêm sôi động"
+        }
+      ],
+      "structureCue": "S (số ít) + has easy access to + both A and B",
+      "note": "Trong chủ đề du lịch và địa điểm, 'have easy access to + địa điểm' có nghĩa là dễ dàng di chuyển tới đó."
+    },
+    {
+      "id": 30,
+      "topic": "Communication",
+      "vi": "Các thành viên trong gia đình ở xa nhau hiện có thể tiếp cận ngay lập tức với cuộc gọi video miễn phí.",
+      "en": "Family members living far apart can have instant access to free video calls every single day.",
+      "accept": [
+        "Relatives who live far apart can have quick access to free video calls every day.",
+        "Family members living in different cities can enjoy instant access to free video calling.",
+        "Family members far from each other can have immediate access to free video calls daily."
+      ],
+      "hints": [
+        {
+          "en": "family members living far apart",
+          "vi": "các thành viên gia đình sống xa nhau"
+        },
+        {
+          "en": "can have instant access to",
+          "vi": "có thể tiếp cận ngay lập tức với"
+        },
+        {
+          "en": "free video calls",
+          "vi": "các cuộc gọi video miễn phí"
+        },
+        {
+          "en": "every single day",
+          "vi": "mỗi ngày"
+        }
+      ],
+      "structureCue": "S + can have instant access to + N",
+      "note": "Cụm 'living far apart' (sống xa nhau) gọn và tự nhiên hơn dịch từng chữ 'living far from each other'."
+    },
+    {
+      "id": 31,
+      "topic": "Youth",
+      "vi": "Các bạn trẻ ngày nay có điều kiện tiếp cận với vô số tài liệu tự học ngoại ngữ trực tuyến.",
+      "en": "Young learners today have access to countless online resources for learning foreign languages by themselves.",
+      "accept": [
+        "Young people today have access to many online materials for self-studying foreign languages.",
+        "Today's youth have easy access to numerous online resources to learn foreign languages independently.",
+        "Young learners nowadays have access to plenty of online materials for studying foreign languages."
+      ],
+      "hints": [
+        {
+          "en": "young learners today",
+          "vi": "những người học trẻ ngày nay"
+        },
+        {
+          "en": "have access to",
+          "vi": "có điều kiện tiếp cận với"
+        },
+        {
+          "en": "countless online resources",
+          "vi": "vô số tài liệu trực tuyến"
+        },
+        {
+          "en": "for learning foreign languages by themselves",
+          "vi": "để tự học ngoại ngữ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have access to + N + for + V-ing",
+      "note": "Sau giới từ 'for' dùng V-ing (for learning); 'by themselves' mang nghĩa tự mình làm, không cần giáo viên."
+    },
+    {
+      "id": 32,
+      "topic": "Food",
+      "vi": "Mỗi bếp ăn trường học hiện nay đều có nguồn tiếp cận ổn định với thực phẩm sạch và rõ nguồn gốc.",
+      "en": "Every school cafeteria now has reliable access to safe ingredients with clear local origins.",
+      "accept": [
+        "Each school canteen now has steady access to safe food ingredients from clear local sources.",
+        "Every school kitchen today has reliable access to clean ingredients with traceable origins.",
+        "All school cafeterias now have reliable access to safe ingredients of clear local origin."
+      ],
+      "hints": [
+        {
+          "en": "every school cafeteria",
+          "vi": "mỗi bếp ăn/căng-tin trường học"
+        },
+        {
+          "en": "now has reliable access to",
+          "vi": "hiện nay có nguồn tiếp cận ổn định với"
+        },
+        {
+          "en": "safe ingredients",
+          "vi": "nguyên liệu/thực phẩm an toàn"
+        },
+        {
+          "en": "with clear local origins",
+          "vi": "có nguồn gốc địa phương rõ ràng"
+        }
+      ],
+      "structureCue": "S (số ít) + has reliable access to + N",
+      "note": "'Reliable access to' diễn tả nguồn cung cấp/tiếp cận đáng tin cậy và ổn định, rất hợp chủ đề an toàn thực phẩm."
+    },
+    {
+      "id": 33,
+      "topic": "Economy",
+      "vi": "Nông dân địa phương sẽ có điều kiện tiếp cận tốt hơn với thị trường xuất khẩu sau khi cảng mới hoàn thành.",
+      "en": "Local farmers will have better access to export markets after the new seaport is completed.",
+      "accept": [
+        "Local farmers will gain better access to foreign markets once the new port is finished.",
+        "Farmers in the area will have improved access to export markets after the new seaport opens.",
+        "Local producers will have better access to overseas markets when the new seaport is completed."
+      ],
+      "hints": [
+        {
+          "en": "local farmers",
+          "vi": "nông dân địa phương"
+        },
+        {
+          "en": "will have better access to",
+          "vi": "sẽ có điều kiện tiếp cận tốt hơn với"
+        },
+        {
+          "en": "export markets",
+          "vi": "thị trường xuất khẩu"
+        },
+        {
+          "en": "after the new seaport is completed",
+          "vi": "sau khi cảng biển mới được hoàn thành"
+        }
+      ],
+      "structureCue": "S + will have better access to + N + after + S + is + V3",
+      "note": "Trong mệnh đề thời gian bắt đầu bằng 'after', dùng hiện tại đơn (is completed) thay vì thì tương lai 'will be completed'."
+    },
+    {
+      "id": 34,
+      "topic": "Family",
+      "vi": "Các bậc cha mẹ trẻ ngày nay dễ dàng tiếp cận với nhiều lời khuyên hữu ích về nuôi dạy con trên mạng.",
+      "en": "Young parents today have easy access to helpful parenting advice from experts on reliable websites.",
+      "accept": [
+        "New parents nowadays have easy access to useful parenting tips from experts online.",
+        "Young parents today can easily access helpful advice on raising children from trusted websites.",
+        "Modern young parents have easy access to practical parenting advice on reliable websites."
+      ],
+      "hints": [
+        {
+          "en": "young parents today",
+          "vi": "các bậc cha mẹ trẻ ngày nay"
+        },
+        {
+          "en": "have easy access to",
+          "vi": "dễ dàng tiếp cận với"
+        },
+        {
+          "en": "helpful parenting advice",
+          "vi": "lời khuyên hữu ích về nuôi dạy con"
+        },
+        {
+          "en": "from experts on reliable websites",
+          "vi": "từ các chuyên gia trên những trang web uy tín"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have easy access to + N (không đếm được)",
+      "note": "Chú ý 'advice' là danh từ không đếm được (không thêm -s và không dùng 'many advice' hay 'an advice')."
+    },
+    {
+      "id": 35,
+      "topic": "Culture",
+      "vi": "Nhiều thập kỷ trước, khán giả ở các tỉnh nhỏ có điều kiện tiếp cận rất hạn chế với phim ảnh nước ngoài.",
+      "en": "Decades ago, audiences in small provinces had very limited access to foreign films and books.",
+      "accept": [
+        "Many years ago, viewers in small towns had limited access to international movies and books.",
+        "Decades ago, people living in small provinces had very little access to foreign films and literature.",
+        "Several decades ago, local audiences in small provinces had limited access to foreign films."
+      ],
+      "hints": [
+        {
+          "en": "decades ago",
+          "vi": "nhiều thập kỷ trước"
+        },
+        {
+          "en": "audiences in small provinces",
+          "vi": "khán giả ở các tỉnh nhỏ"
+        },
+        {
+          "en": "had very limited access to",
+          "vi": "có điều kiện tiếp cận rất hạn chế với"
+        },
+        {
+          "en": "foreign films and books",
+          "vi": "phim ảnh và sách báo nước ngoài"
+        }
+      ],
+      "structureCue": "Decades ago, S + had very limited access to + N",
+      "note": "Trạng từ 'very' có thể đứng trước 'limited' (very limited access to) để nhấn mạnh mức độ hạn chế."
+    },
+    {
+      "id": 36,
+      "topic": "Lifestyle",
+      "vi": "Mọi người lao động nên có điều kiện tiếp cận với không gian nghỉ ngơi yên tĩnh tại nơi làm việc.",
+      "en": "All workers should have access to quiet rest areas to relax during their lunch breaks.",
+      "accept": [
+        "Every employee should have access to peaceful rest spaces to unwind during lunch breaks.",
+        "All staff members ought to have access to quiet break rooms during their lunch hours.",
+        "Workers should have access to calm rest areas where they can relax during lunch breaks."
+      ],
+      "hints": [
+        {
+          "en": "all workers",
+          "vi": "mọi người lao động"
+        },
+        {
+          "en": "should have access to",
+          "vi": "nên có điều kiện tiếp cận với"
+        },
+        {
+          "en": "quiet rest areas",
+          "vi": "không gian nghỉ ngơi yên tĩnh"
+        },
+        {
+          "en": "to relax during their lunch breaks",
+          "vi": "để thư giãn trong giờ nghỉ trưa"
+        }
+      ],
+      "structureCue": "S + should have access to + N + to Vo",
+      "note": "'Rest areas' (khu vực nghỉ ngơi) kết hợp 'during their lunch breaks' tạo câu đề xuất cực rõ ý cho bài viết Lifestyle."
+    },
+    {
+      "id": 37,
+      "topic": "Technology",
+      "vi": "Các hộ gia đình ở vùng sâu vùng xa hiện đã có điều kiện tiếp cận nhanh với mạng cáp quang tốc độ cao.",
+      "en": "Households in distant mountain villages now have fast access to high-speed fiber internet connections.",
+      "accept": [
+        "Families in remote mountain villages now have quick access to high-speed internet connections.",
+        "Homes in faraway mountain areas now have fast access to fiber-optic internet services.",
+        "Households in remote villages now enjoy fast access to reliable high-speed internet."
+      ],
+      "hints": [
+        {
+          "en": "households in distant mountain villages",
+          "vi": "các hộ gia đình ở các bản làng miền núi xa xôi"
+        },
+        {
+          "en": "now have fast access to",
+          "vi": "hiện đã có sự tiếp cận nhanh với"
+        },
+        {
+          "en": "high-speed",
+          "vi": "tốc độ cao"
+        },
+        {
+          "en": "fiber internet connections",
+          "vi": "kết nối mạng cáp quang"
+        }
+      ],
+      "structureCue": "S (số nhiều) + now have fast access to + N",
+      "note": "Từ 'households' (các hộ gia đình) mang sắc thái trang trọng và thống kê hơn 'families' trong văn viết B2."
+    },
+    {
+      "id": 38,
+      "topic": "Health",
+      "vi": "Một người không có bảo hiểm y tế thường chỉ có điều kiện tiếp cận hạn chế với các phương pháp điều trị chuyên sâu.",
+      "en": "A person without health insurance often has limited access to specialized medical treatment when sick.",
+      "accept": [
+        "Someone without medical insurance often has limited access to specialized treatment when ill.",
+        "People without health insurance often have limited access to advanced medical care when sick.",
+        "An uninsured person usually has limited access to specialized medical treatment when unwell."
+      ],
+      "hints": [
+        {
+          "en": "a person without health insurance",
+          "vi": "một người không có bảo hiểm y tế"
+        },
+        {
+          "en": "often has limited access to",
+          "vi": "thường có sự tiếp cận hạn chế với"
+        },
+        {
+          "en": "specialized medical treatment",
+          "vi": "phương pháp điều trị y tế chuyên sâu"
+        },
+        {
+          "en": "when sick",
+          "vi": "khi bị ốm"
+        }
+      ],
+      "structureCue": "S (số ít) + often has limited access to + N",
+      "note": "Trạng từ 'often' đứng trước động từ thường 'has' (often has limited access to), và 'when sick' rút gọn cho 'when they are sick'."
+    },
+    {
+      "id": 39,
+      "topic": "Education",
+      "vi": "Học sinh khuyết tật ngày nay có quyền tiếp cận bình đẳng với các phòng học hiện đại và tài liệu hỗ trợ.",
+      "en": "Students with disabilities now have equal access to modern classrooms and helpful learning support materials.",
+      "accept": [
+        "Disabled students today have equal access to modern classrooms and useful support materials.",
+        "Learners with disabilities now enjoy equal access to well-equipped classrooms and study aids.",
+        "Students with disabilities currently have equal access to modern classrooms and learning support."
+      ],
+      "hints": [
+        {
+          "en": "students with disabilities",
+          "vi": "học sinh khuyết tật"
+        },
+        {
+          "en": "now have equal access to",
+          "vi": "ngày nay có quyền tiếp cận bình đẳng với"
+        },
+        {
+          "en": "modern classrooms",
+          "vi": "các phòng học hiện đại"
+        },
+        {
+          "en": "and helpful learning support materials",
+          "vi": "và tài liệu hỗ trợ học tập hữu ích"
+        }
+      ],
+      "structureCue": "S (số nhiều) + now have equal access to + N",
+      "note": "Cách diễn đạt 'students with disabilities' lịch sự, tôn trọng và đạt chuẩn học thuật quốc tế."
+    },
+    {
+      "id": 40,
+      "topic": "Work",
+      "vi": "Nhờ hệ thống lưu trữ đám mây, các thành viên dự án có thể dễ dàng tiếp cận với tài liệu chung từ mọi nơi.",
+      "en": "Thanks to cloud storage systems, project members can have easy access to shared files anywhere.",
+      "accept": [
+        "Thanks to cloud storage, team members can easily access shared project documents from anywhere.",
+        "Because of cloud storage systems, project staff can have easy access to shared files from any place.",
+        "With cloud storage systems, project members can have quick access to shared documents anywhere."
+      ],
+      "hints": [
+        {
+          "en": "thanks to cloud storage systems",
+          "vi": "nhờ các hệ thống lưu trữ đám mây"
+        },
+        {
+          "en": "project members",
+          "vi": "các thành viên dự án"
+        },
+        {
+          "en": "can have easy access to",
+          "vi": "có thể dễ dàng tiếp cận với"
+        },
+        {
+          "en": "shared files anywhere",
+          "vi": "tài liệu chung ở bất cứ đâu"
+        }
+      ],
+      "structureCue": "Thanks to + N, S + can have easy access to + N",
+      "note": "Dùng 'Thanks to + cụm danh từ' khi muốn nêu nguyên nhân mang lại kết quả tích cực."
+    }
+  ]
+},
+{
+  "id": "b2-18",
+  "level": "B2",
+  "order": 18,
+  "title": "S + have/has + the ability + to Vo",
+  "shortTitle": "S + have/has + the ability + to Vo",
+  "viTitle": "Có khả năng làm gì",
+  "skills": [
+    "Speaking",
+    "Writing"
+  ],
+  "formula": "S + have / has + the ability + to Vo",
+  "usage": "Bản nâng cấp trang trọng, chuẩn học thuật B2 của `can`, dùng rất hiệu quả khi phân tích năng lực con người, kỹ năng nghề nghiệp hoặc tính năng công nghệ.",
+  "tips": [
+    "Sau **the ability**, động từ theo sau BẮT BUỘC ở dạng **to V₀** (KHÔNG dùng *of V-ing* hay *V-ing*).",
+    "Nhớ dùng mạo từ **the** trước *ability* (*have the ability to V₀*); khi nói phủ định dùng *lack the ability to V₀* hoặc *do not have the ability to V₀*.",
+    {
+      "text": "Động từ **have** phải được chia theo chủ ngữ và thì của câu:",
+      "sub": [
+        "**Hiện tại đơn (số ít)**: He / She / It, Danh từ số ít, Danh từ không đếm được, V-ing (làm chủ ngữ) + `has`.",
+        "**Hiện tại đơn (số nhiều)**: I / You / We / They, Danh từ số nhiều + `have`.",
+        "**Quá khứ đơn**: Tất cả các chủ ngữ + `had`.",
+        "**Sau động từ khuyết thiếu**: can, could, will, should, may... + `have` (nguyên mẫu)."
+      ]
+    }
+  ],
+  "example": {
+    "vi": "Những người lãnh đạo giỏi có khả năng truyền cảm hứng cho các thành viên trong nhóm trong những giai đoạn khó khăn.",
+    "en": "Good leaders have the ability to inspire their team members during difficult times."
+  },
+  "mistake": {
+    "wrong": "Good leaders have the ability of inspiring their team members.",
+    "right": "Good leaders have the ability to inspire their team members."
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "topic": "Work",
+      "vi": "Những người lãnh đạo giỏi có khả năng truyền cảm hứng cho các thành viên trong nhóm trong những giai đoạn khó khăn.",
+      "en": "Good leaders have the ability to inspire their team members during difficult times.",
+      "accept": [
+        "Good leaders have the ability to motivate their team members during difficult times.",
+        "Strong leaders have the ability to inspire their team members in difficult times.",
+        "Effective leaders have the ability to inspire team members during tough periods."
+      ],
+      "hints": [
+        {
+          "en": "good leaders",
+          "vi": "những người lãnh đạo giỏi"
+        },
+        {
+          "en": "inspire",
+          "vi": "truyền cảm hứng"
+        },
+        {
+          "en": "their team members",
+          "vi": "các thành viên trong nhóm"
+        },
+        {
+          "en": "during difficult times",
+          "vi": "trong những giai đoạn khó khăn"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Chủ ngữ số nhiều 'Good leaders' đi với 'have'. Luôn dùng 'the ability to Vo', tuyệt đối không viết 'ability of inspiring'."
+    },
+    {
+      "id": 2,
+      "topic": "Education",
+      "vi": "Một giáo viên tận tâm có khả năng giải thích những khái niệm phức tạp theo cách đơn giản và rõ ràng.",
+      "en": "A dedicated teacher has the ability to explain complex concepts in a simple and clear way.",
+      "accept": [
+        "A devoted teacher has the ability to explain complex concepts in a simple, clear way.",
+        "A dedicated teacher has the ability to explain complicated ideas in a clear and simple way.",
+        "A passionate teacher has the ability to explain difficult concepts simply and clearly."
+      ],
+      "hints": [
+        {
+          "en": "a dedicated teacher",
+          "vi": "một giáo viên tận tâm"
+        },
+        {
+          "en": "explain",
+          "vi": "giải thích"
+        },
+        {
+          "en": "complex concepts",
+          "vi": "những khái niệm phức tạp"
+        },
+        {
+          "en": "in a simple and clear way",
+          "vi": "theo cách đơn giản và rõ ràng"
+        }
+      ],
+      "structureCue": "S (số ít) + has + the ability + to Vo",
+      "note": "Chủ ngữ số ít 'A dedicated teacher' chia động từ là 'has'. Cụm 'in a simple and clear way' rất tự nhiên ở trình độ B2."
+    },
+    {
+      "id": 3,
+      "topic": "Technology",
+      "vi": "Trí tuệ nhân tạo có khả năng phân tích lượng lớn dữ liệu trong vài giây.",
+      "en": "Artificial intelligence has the ability to analyze large amounts of data within a few seconds.",
+      "accept": [
+        "Artificial intelligence has the ability to analyze huge amounts of data in a few seconds.",
+        "AI has the ability to process large amounts of data within seconds.",
+        "Artificial intelligence has the ability to analyse large amounts of data in just a few seconds."
+      ],
+      "hints": [
+        {
+          "en": "artificial intelligence",
+          "vi": "trí tuệ nhân tạo"
+        },
+        {
+          "en": "analyze",
+          "vi": "phân tích"
+        },
+        {
+          "en": "large amounts of data",
+          "vi": "lượng lớn dữ liệu"
+        },
+        {
+          "en": "within a few seconds",
+          "vi": "trong vài giây"
+        }
+      ],
+      "structureCue": "S (không đếm được) + has + the ability + to Vo",
+      "note": "'Artificial intelligence' là danh từ không đếm được nên dùng 'has'. Nhớ dùng 'large amounts of' trước danh từ không đếm được 'data'."
+    },
+    {
+      "id": 4,
+      "topic": "Health",
+      "vi": "Các bác sĩ giàu kinh nghiệm có khả năng nhận biết các dấu hiệu sớm của nhiều căn bệnh nghiêm trọng.",
+      "en": "Experienced doctors have the ability to recognize the early signs of many serious diseases.",
+      "accept": [
+        "Experienced doctors have the ability to identify early signs of many serious illnesses.",
+        "Experienced doctors have the ability to detect the early symptoms of many serious diseases.",
+        "Skilled doctors have the ability to recognize early warning signs of serious diseases."
+      ],
+      "hints": [
+        {
+          "en": "experienced doctors",
+          "vi": "các bác sĩ giàu kinh nghiệm"
+        },
+        {
+          "en": "recognize",
+          "vi": "nhận biết"
+        },
+        {
+          "en": "the early signs",
+          "vi": "các dấu hiệu sớm"
+        },
+        {
+          "en": "many serious diseases",
+          "vi": "nhiều căn bệnh nghiêm trọng"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Dùng 'recognize + danh từ' sau 'to'. Chú ý 'the early signs of + tên/loại bệnh' để diễn đạt trôi chảy trong chủ đề Health."
+    },
+    {
+      "id": 5,
+      "topic": "Environment",
+      "vi": "Các khu rừng nhiệt đới có khả năng hấp thụ lượng lớn khí carbon từ bầu khí quyển mỗi năm.",
+      "en": "Tropical forests have the ability to absorb large amounts of carbon from the atmosphere every year.",
+      "accept": [
+        "Tropical rainforests have the ability to absorb huge amounts of carbon from the atmosphere each year.",
+        "Tropical forests have the ability to take in large quantities of carbon from the atmosphere every year.",
+        "Rainforests have the ability to absorb a lot of carbon from the atmosphere annually."
+      ],
+      "hints": [
+        {
+          "en": "tropical forests",
+          "vi": "các khu rừng nhiệt đới"
+        },
+        {
+          "en": "absorb",
+          "vi": "hấp thụ"
+        },
+        {
+          "en": "large amounts of carbon",
+          "vi": "lượng lớn khí carbon"
+        },
+        {
+          "en": "from the atmosphere",
+          "vi": "từ bầu khí quyển"
+        },
+        {
+          "en": "every year",
+          "vi": "mỗi năm"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Động từ 'absorb' (hấp thụ) là từ khóa chuẩn B2 cho chủ đề Environment. Nhớ dùng 'from the atmosphere' với mạo từ 'the'."
+    },
+    {
+      "id": 6,
+      "topic": "Family",
+      "vi": "Một môi trường gia đình ấm áp có khả năng giúp trẻ em xây dựng sự tự tin vững chắc từ khi còn nhỏ.",
+      "en": "A warm family environment has the ability to help children build strong self-confidence from an early age.",
+      "accept": [
+        "A loving family environment has the ability to help children develop strong self-confidence from an early age.",
+        "A warm family environment has the ability to help kids build strong confidence early in life.",
+        "A supportive home environment has the ability to help children develop lasting self-confidence from a young age."
+      ],
+      "hints": [
+        {
+          "en": "a warm family environment",
+          "vi": "một môi trường gia đình ấm áp"
+        },
+        {
+          "en": "help children build",
+          "vi": "giúp trẻ em xây dựng"
+        },
+        {
+          "en": "strong self-confidence",
+          "vi": "sự tự tin vững chắc"
+        },
+        {
+          "en": "from an early age",
+          "vi": "từ khi còn nhỏ"
+        }
+      ],
+      "structureCue": "S (số ít) + has + the ability + to Vo",
+      "note": "Sau 'help + O', em có thể dùng trực tiếp 'Vo' ('help children build') để câu gọn và tự nhiên hơn."
+    },
+    {
+      "id": 7,
+      "topic": "Media",
+      "vi": "Truyền thông đại chúng có khả năng định hình dư luận về các vấn đề xã hội quan trọng trên khắp cả nước.",
+      "en": "Mass media has the ability to shape public opinion on important social issues across the country.",
+      "accept": [
+        "The mass media has the ability to shape public opinion about important social issues nationwide.",
+        "Mass media has the ability to influence public opinion on major social issues across the country.",
+        "The media has the ability to form public opinion regarding important social issues all over the country."
+      ],
+      "hints": [
+        {
+          "en": "mass media",
+          "vi": "truyền thông đại chúng"
+        },
+        {
+          "en": "shape",
+          "vi": "định hình"
+        },
+        {
+          "en": "public opinion",
+          "vi": "dư luận"
+        },
+        {
+          "en": "on important social issues",
+          "vi": "về các vấn đề xã hội quan trọng"
+        },
+        {
+          "en": "across the country",
+          "vi": "trên khắp cả nước"
+        }
+      ],
+      "structureCue": "S (số ít) + has + the ability + to Vo",
+      "note": "Cụm 'shape public opinion on + N' (định hình dư luận về điều gì) ghi điểm rất tốt trong bài viết VSTEP B2."
+    },
+    {
+      "id": 8,
+      "topic": "Society",
+      "vi": "Các tổ chức tình nguyện địa phương đã có khả năng hỗ trợ hàng trăm gia đình bị ảnh hưởng bởi trận lũ.",
+      "en": "Local volunteer organizations had the ability to support hundreds of families affected by the flood.",
+      "accept": [
+        "Local volunteer groups had the ability to help hundreds of families affected by the flood.",
+        "Local charity organizations had the ability to support hundreds of families hit by the flood.",
+        "Local volunteer organizations had the ability to assist hundreds of families affected by flooding."
+      ],
+      "hints": [
+        {
+          "en": "local volunteer organizations",
+          "vi": "các tổ chức tình nguyện địa phương"
+        },
+        {
+          "en": "support",
+          "vi": "hỗ trợ"
+        },
+        {
+          "en": "hundreds of families",
+          "vi": "hàng trăm gia đình"
+        },
+        {
+          "en": "affected by the flood",
+          "vi": "bị ảnh hưởng bởi trận lũ"
+        }
+      ],
+      "structureCue": "S + had + the ability + to Vo (quá khứ đơn)",
+      "note": "Vì sự việc đã xảy ra trong quá khứ ('đã có khả năng'), ta chia 'had'. Phân từ 'affected by the flood' rút gọn mệnh đề quan hệ rất gọn."
+    },
+    {
+      "id": 9,
+      "topic": "Tourism",
+      "vi": "Du lịch sinh thái có khả năng tạo ra thu nhập ổn định cho người dân địa phương đồng thời bảo vệ thiên nhiên.",
+      "en": "Ecotourism has the ability to create steady income for local residents while protecting nature.",
+      "accept": [
+        "Ecotourism has the ability to generate stable income for local residents while protecting nature.",
+        "Eco-tourism has the ability to bring steady income to local people while conserving nature.",
+        "Ecotourism has the ability to provide reliable income for local communities while protecting the environment."
+      ],
+      "hints": [
+        {
+          "en": "ecotourism",
+          "vi": "du lịch sinh thái"
+        },
+        {
+          "en": "create steady income",
+          "vi": "tạo ra thu nhập ổn định"
+        },
+        {
+          "en": "for local residents",
+          "vi": "cho người dân địa phương"
+        },
+        {
+          "en": "while protecting nature",
+          "vi": "đồng thời bảo vệ thiên nhiên"
+        }
+      ],
+      "structureCue": "S (không đếm được) + has + the ability + to Vo",
+      "note": "'Ecotourism' là danh từ không đếm được nên đi với 'has'. Dùng 'while + V-ing' để diễn tả hai hành động diễn ra song song."
+    },
+    {
+      "id": 10,
+      "topic": "Urban Life",
+      "vi": "Các công viên đô thị hiện đại có khả năng cải thiện đáng kể sức khỏe tinh thần của cư dân thành phố.",
+      "en": "Modern urban parks have the ability to greatly improve the mental health of city residents.",
+      "accept": [
+        "Modern city parks have the ability to significantly improve the mental health of urban residents.",
+        "Modern urban parks have the ability to boost the mental well-being of city dwellers.",
+        "Well-designed urban parks have the ability to improve city residents' mental health greatly."
+      ],
+      "hints": [
+        {
+          "en": "modern urban parks",
+          "vi": "các công viên đô thị hiện đại"
+        },
+        {
+          "en": "greatly improve",
+          "vi": "cải thiện đáng kể"
+        },
+        {
+          "en": "the mental health",
+          "vi": "sức khỏe tinh thần"
+        },
+        {
+          "en": "of city residents",
+          "vi": "của cư dân thành phố"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Trạng từ 'greatly' có thể đứng trước động từ 'improve' hoặc đặt 'significantly' ở cuối câu đều chuẩn B2."
+    },
+    {
+      "id": 11,
+      "topic": "Finance",
+      "vi": "Những sinh viên học cách lập ngân sách từ sớm sẽ có khả năng quản lý tiền bạc khôn ngoan hơn trong tương lai.",
+      "en": "Students who learn budgeting early will have the ability to manage their money more wisely in the future.",
+      "accept": [
+        "Students who learn how to budget early will have the ability to manage money more wisely later.",
+        "Students who learn budgeting early will have the ability to handle their finances more wisely in the future.",
+        "Young people who learn budgeting early will have the ability to control their money more wisely in the future."
+      ],
+      "hints": [
+        {
+          "en": "students who learn budgeting early",
+          "vi": "những sinh viên học cách lập ngân sách từ sớm"
+        },
+        {
+          "en": "manage their money",
+          "vi": "quản lý tiền bạc của họ"
+        },
+        {
+          "en": "more wisely",
+          "vi": "khôn ngoan hơn"
+        },
+        {
+          "en": "in the future",
+          "vi": "trong tương lai"
+        }
+      ],
+      "structureCue": "S + will have + the ability + to Vo (tương lai đơn)",
+      "note": "Sau 'will' luôn là 'have' nguyên mẫu (không bao giờ viết 'will has'). Cụm 'manage their money wisely' rất thông dụng."
+    },
+    {
+      "id": 12,
+      "topic": "Culture",
+      "vi": "Âm nhạc truyền thống có khả năng kết nối các thế hệ khác nhau và giữ cho bản sắc dân tộc luôn sống động.",
+      "en": "Traditional music has the ability to connect different generations and keep national identity alive.",
+      "accept": [
+        "Traditional music has the ability to unite different generations and keep national identity alive.",
+        "Traditional music has the ability to bring different generations together and preserve national identity.",
+        "Folk music has the ability to connect different generations and keep cultural identity alive."
+      ],
+      "hints": [
+        {
+          "en": "traditional music",
+          "vi": "âm nhạc truyền thống"
+        },
+        {
+          "en": "connect different generations",
+          "vi": "kết nối các thế hệ khác nhau"
+        },
+        {
+          "en": "keep ... alive",
+          "vi": "giữ cho ... luôn sống động"
+        },
+        {
+          "en": "national identity",
+          "vi": "bản sắc dân tộc"
+        }
+      ],
+      "structureCue": "S (không đếm được) + has + the ability + to Vo + and + Vo",
+      "note": "Khi nối hai động từ sau 'to', động từ thứ hai ('keep') không cần lặp lại 'to'. Cụm 'keep + N + alive' rất tự nhiên."
+    },
+    {
+      "id": 13,
+      "topic": "Youth",
+      "vi": "Những người trẻ lớn lên cùng công nghệ số có khả năng thích nghi rất nhanh với các công cụ mới.",
+      "en": "Young people who grow up with digital technology have the ability to adapt very quickly to new tools.",
+      "accept": [
+        "Young people growing up with digital technology have the ability to adapt rapidly to new tools.",
+        "Youth who grow up with digital technology have the ability to adjust very quickly to new tools.",
+        "Young people raised with digital technology have the ability to adapt quickly to new devices."
+      ],
+      "hints": [
+        {
+          "en": "young people who grow up with",
+          "vi": "những người trẻ lớn lên cùng"
+        },
+        {
+          "en": "digital technology",
+          "vi": "công nghệ số"
+        },
+        {
+          "en": "adapt very quickly to",
+          "vi": "thích nghi rất nhanh với"
+        },
+        {
+          "en": "new tools",
+          "vi": "các công cụ mới"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Chú ý giới từ đi kèm: luôn dùng 'adapt to + N' (thích nghi với điều gì)."
+    },
+    {
+      "id": 14,
+      "topic": "Communication",
+      "vi": "Một người biết lắng nghe tốt có khả năng giảm hiểu lầm và xây dựng niềm tin trong mọi cuộc trò chuyện.",
+      "en": "A good listener has the ability to reduce misunderstandings and build trust in every conversation.",
+      "accept": [
+        "A good listener has the ability to minimize misunderstandings and build trust in all conversations.",
+        "An active listener has the ability to prevent misunderstandings and earn trust in every conversation.",
+        "A good listener has the ability to avoid misunderstandings and create trust during conversations."
+      ],
+      "hints": [
+        {
+          "en": "a good listener",
+          "vi": "một người biết lắng nghe tốt"
+        },
+        {
+          "en": "reduce misunderstandings",
+          "vi": "giảm hiểu lầm"
+        },
+        {
+          "en": "build trust",
+          "vi": "xây dựng niềm tin"
+        },
+        {
+          "en": "in every conversation",
+          "vi": "trong mọi cuộc trò chuyện"
+        }
+      ],
+      "structureCue": "S (số ít) + has + the ability + to Vo + and + Vo",
+      "note": "'Reduce misunderstandings' và 'build trust' là hai collocation ăn điểm trong chủ đề Communication."
+    },
+    {
+      "id": 15,
+      "topic": "Economy",
+      "vi": "Nhiều doanh nghiệp nhỏ đã có khả năng vượt qua cuộc khủng hoảng nhờ chuyển sang bán hàng trực tuyến.",
+      "en": "Many small businesses had the ability to survive the crisis by switching to online sales.",
+      "accept": [
+        "Many small companies had the ability to get through the crisis by moving to online sales.",
+        "Many small businesses had the ability to overcome the crisis by shifting to online selling.",
+        "A lot of small businesses had the ability to survive the downturn by turning to online sales."
+      ],
+      "hints": [
+        {
+          "en": "many small businesses",
+          "vi": "nhiều doanh nghiệp nhỏ"
+        },
+        {
+          "en": "survive the crisis",
+          "vi": "vượt qua / sống sót qua cuộc khủng hoảng"
+        },
+        {
+          "en": "by switching to",
+          "vi": "nhờ chuyển sang"
+        },
+        {
+          "en": "online sales",
+          "vi": "bán hàng trực tuyến"
+        }
+      ],
+      "structureCue": "S + had + the ability + to Vo (quá khứ đơn)",
+      "note": "Dùng 'by + V-ing' ('by switching to') để nêu cách thức giúp đạt được kết quả."
+    },
+    {
+      "id": 16,
+      "topic": "Transport",
+      "vi": "Các hệ thống tàu cao tốc có khả năng giảm mạnh thời gian di chuyển giữa các thành phố lớn.",
+      "en": "High-speed rail systems have the ability to sharply reduce travel time between major cities.",
+      "accept": [
+        "High-speed train systems have the ability to cut travel time sharply between large cities.",
+        "High-speed rail networks have the ability to significantly reduce travel time between major cities.",
+        "High-speed rail systems have the ability to greatly shorten journey times between big cities."
+      ],
+      "hints": [
+        {
+          "en": "high-speed rail systems",
+          "vi": "các hệ thống tàu cao tốc"
+        },
+        {
+          "en": "sharply reduce",
+          "vi": "giảm mạnh"
+        },
+        {
+          "en": "travel time",
+          "vi": "thời gian di chuyển"
+        },
+        {
+          "en": "between major cities",
+          "vi": "giữa các thành phố lớn"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Cụm 'high-speed rail systems' dùng dấu gạch nối ở tính từ ghép 'high-speed'. Động từ 'reduce' đi cùng trạng từ 'sharply' rất chuẩn."
+    },
+    {
+      "id": 17,
+      "topic": "Food",
+      "vi": "Một chế độ ăn giàu rau tươi có khả năng bảo vệ cơ thể khỏi nhiều vấn đề sức khỏe phổ biến.",
+      "en": "A diet rich in fresh vegetables has the ability to protect the body from many common health problems.",
+      "accept": [
+        "A diet high in fresh vegetables has the ability to protect the body against many common health issues.",
+        "A diet full of fresh vegetables has the ability to shield the body from common health problems.",
+        "Eating a diet rich in fresh vegetables has the ability to protect the body from many common illnesses."
+      ],
+      "hints": [
+        {
+          "en": "a diet rich in fresh vegetables",
+          "vi": "một chế độ ăn giàu rau tươi"
+        },
+        {
+          "en": "protect the body from",
+          "vi": "bảo vệ cơ thể khỏi"
+        },
+        {
+          "en": "many common",
+          "vi": "nhiều ... phổ biến"
+        },
+        {
+          "en": "health problems",
+          "vi": "vấn đề sức khỏe"
+        }
+      ],
+      "structureCue": "S (số ít) + has + the ability + to Vo",
+      "note": "Chủ ngữ chính là 'A diet' (số ít) chứ không phải 'vegetables', nên ta phải chia 'has'. Nhớ cụm 'rich in + N' (giàu chất gì)."
+    },
+    {
+      "id": 18,
+      "topic": "Lifestyle",
+      "vi": "Mọi người nên có khả năng cân bằng trách nhiệm công việc và thời gian nghỉ ngơi cá nhân một cách hiệu quả.",
+      "en": "Everyone should have the ability to balance work responsibilities and personal rest time effectively.",
+      "accept": [
+        "Everyone should have the ability to balance their work duties and personal free time effectively.",
+        "People should have the ability to keep a balance between work responsibilities and personal rest time.",
+        "Everyone ought to have the ability to balance job responsibilities with personal rest time effectively."
+      ],
+      "hints": [
+        {
+          "en": "everyone",
+          "vi": "mọi người"
+        },
+        {
+          "en": "balance",
+          "vi": "cân bằng"
+        },
+        {
+          "en": "work responsibilities",
+          "vi": "trách nhiệm công việc"
+        },
+        {
+          "en": "personal rest time",
+          "vi": "thời gian nghỉ ngơi cá nhân"
+        },
+        {
+          "en": "effectively",
+          "vi": "một cách hiệu quả"
+        }
+      ],
+      "structureCue": "S + should have + the ability + to Vo",
+      "note": "Sau động từ khuyết thiếu 'should', luôn dùng 'have' nguyên mẫu dù chủ ngữ là 'Everyone' (vốn là số ít)."
+    },
+    {
+      "id": 19,
+      "topic": "Education",
+      "vi": "Các hoạt động ngoại khóa có khả năng dạy cho học sinh kỹ năng làm việc nhóm và giải quyết vấn đề bên ngoài lớp học.",
+      "en": "Extracurricular activities have the ability to teach students teamwork and problem-solving skills outside the classroom.",
+      "accept": [
+        "Extracurricular activities have the ability to teach students teamwork and problem-solving skills beyond the classroom.",
+        "After-school activities have the ability to teach learners teamwork and problem-solving skills outside class.",
+        "Extracurricular programs have the ability to help students learn teamwork and problem-solving skills outside the classroom."
+      ],
+      "hints": [
+        {
+          "en": "extracurricular activities",
+          "vi": "các hoạt động ngoại khóa"
+        },
+        {
+          "en": "teach students",
+          "vi": "dạy cho học sinh"
+        },
+        {
+          "en": "teamwork",
+          "vi": "kỹ năng làm việc nhóm"
+        },
+        {
+          "en": "problem-solving skills",
+          "vi": "kỹ năng giải quyết vấn đề"
+        },
+        {
+          "en": "outside the classroom",
+          "vi": "bên ngoài lớp học"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "'Extracurricular activities' là từ vựng B2 đắt giá cho chủ đề Education. Lưu ý 'problem-solving' có dấu gạch nối khi làm tính từ."
+    },
+    {
+      "id": 20,
+      "topic": "Technology",
+      "vi": "Nhiều người cao tuổi không có khả năng sử dụng các ứng dụng ngân hàng trực tuyến mà không cần giúp đỡ.",
+      "en": "Many elderly people do not have the ability to use online banking apps without help.",
+      "accept": [
+        "Many older adults do not have the ability to use online banking apps on their own.",
+        "Many senior citizens don't have the ability to use online banking apps without assistance.",
+        "A lot of elderly people do not have the ability to handle online banking applications independently."
+      ],
+      "hints": [
+        {
+          "en": "many elderly people",
+          "vi": "nhiều người cao tuổi"
+        },
+        {
+          "en": "use",
+          "vi": "sử dụng"
+        },
+        {
+          "en": "online banking apps",
+          "vi": "các ứng dụng ngân hàng trực tuyến"
+        },
+        {
+          "en": "without help",
+          "vi": "mà không cần giúp đỡ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + do not have + the ability + to Vo",
+      "note": "Thể phủ định ở hiện tại đơn dùng 'do not have' (với chủ ngữ số nhiều). Trong bài viết học thuật VSTEP, nên viết đầy đủ 'do not' thay vì 'don't'."
+    },
+    {
+      "id": 21,
+      "topic": "Health",
+      "vi": "Tập thể dục đều đặn có khả năng giảm căng thẳng và cải thiện chất lượng giấc ngủ mỗi đêm.",
+      "en": "Regular exercise has the ability to lower stress levels and improve sleep quality every night.",
+      "accept": [
+        "Regular exercise has the ability to reduce stress and improve sleep quality every night.",
+        "Regular physical activity has the ability to decrease stress levels and enhance sleep quality.",
+        "Exercising regularly has the ability to lower stress and make sleep quality better every night."
+      ],
+      "hints": [
+        {
+          "en": "regular exercise",
+          "vi": "tập thể dục đều đặn"
+        },
+        {
+          "en": "lower stress levels",
+          "vi": "giảm mức độ căng thẳng"
+        },
+        {
+          "en": "improve sleep quality",
+          "vi": "cải thiện chất lượng giấc ngủ"
+        },
+        {
+          "en": "every night",
+          "vi": "mỗi đêm"
+        }
+      ],
+      "structureCue": "S (không đếm được) + has + the ability + to Vo + and + Vo",
+      "note": "'Regular exercise' là danh từ không đếm được nên chia 'has'. Em có thể dùng 'lower stress levels' hoặc 'reduce stress' đều rất hay."
+    },
+    {
+      "id": 22,
+      "topic": "Environment",
+      "vi": "Năng lượng mặt trời có khả năng cung cấp điện sạch cho hàng triệu hộ gia đình trên toàn thế giới.",
+      "en": "Solar energy has the ability to supply clean electricity to millions of households around the world.",
+      "accept": [
+        "Solar power has the ability to provide clean electricity for millions of homes worldwide.",
+        "Solar energy has the ability to deliver clean electricity to millions of households globally.",
+        "Solar power has the ability to supply clean energy to millions of families around the world."
+      ],
+      "hints": [
+        {
+          "en": "solar energy",
+          "vi": "năng lượng mặt trời"
+        },
+        {
+          "en": "supply clean electricity to",
+          "vi": "cung cấp điện sạch cho"
+        },
+        {
+          "en": "millions of households",
+          "vi": "hàng triệu hộ gia đình"
+        },
+        {
+          "en": "around the world",
+          "vi": "trên toàn thế giới"
+        }
+      ],
+      "structureCue": "S (không đếm được) + has + the ability + to Vo",
+      "note": "Lưu ý giới từ: 'supply sth to sb' hoặc 'provide sth for sb'. Dùng 'millions of' (có 's') khi mang nghĩa hàng triệu."
+    },
+    {
+      "id": 23,
+      "topic": "Work",
+      "vi": "Mỗi nhân viên có khả năng đóng góp những ý tưởng mới mẻ cho sự phát triển lâu dài của công ty.",
+      "en": "Every employee has the ability to contribute fresh ideas to the long-term growth of the company.",
+      "accept": [
+        "Every worker has the ability to contribute new ideas to the company's long-term growth.",
+        "Each employee has the ability to offer fresh ideas for the long-term development of the company.",
+        "Every staff member has the ability to bring fresh ideas to the company's future growth."
+      ],
+      "hints": [
+        {
+          "en": "every employee",
+          "vi": "mỗi nhân viên"
+        },
+        {
+          "en": "contribute fresh ideas to",
+          "vi": "đóng góp những ý tưởng mới mẻ cho"
+        },
+        {
+          "en": "the long-term growth",
+          "vi": "sự phát triển lâu dài"
+        },
+        {
+          "en": "of the company",
+          "vi": "của công ty"
+        }
+      ],
+      "structureCue": "Every + N (số ít) + has + the ability + to Vo",
+      "note": "'Every + danh từ số ít' luôn chia động từ số ít ('has'). Động từ 'contribute' đi với giới từ 'to'."
+    },
+    {
+      "id": 24,
+      "topic": "Family",
+      "vi": "Ông bà thường có khả năng chia sẻ những bài học cuộc sống quý giá với con cháu mình trong những buổi sum họp gia đình.",
+      "en": "Grandparents often have the ability to share valuable life lessons with their grandchildren during family gatherings.",
+      "accept": [
+        "Grandparents often have the ability to pass on valuable life lessons to their grandchildren at family gatherings.",
+        "Grandparents usually have the ability to share meaningful life lessons with their grandchildren during family get-togethers.",
+        "Grandparents often have the ability to offer useful life advice to their grandchildren during family reunions."
+      ],
+      "hints": [
+        {
+          "en": "grandparents",
+          "vi": "ông bà"
+        },
+        {
+          "en": "often",
+          "vi": "thường"
+        },
+        {
+          "en": "share valuable life lessons with",
+          "vi": "chia sẻ những bài học cuộc sống quý giá với"
+        },
+        {
+          "en": "their grandchildren",
+          "vi": "con cháu của họ"
+        },
+        {
+          "en": "during family gatherings",
+          "vi": "trong những buổi sum họp gia đình"
+        }
+      ],
+      "structureCue": "S (số nhiều) + often + have + the ability + to Vo",
+      "note": "Trạng từ tần suất 'often' đứng ngay trước động từ thường 'have'. Cụm 'share sth with sb' rất dễ áp dụng."
+    },
+    {
+      "id": 25,
+      "topic": "Media",
+      "vi": "Các bộ phim tài liệu ngắn có khả năng nâng cao nhận thức cộng đồng về nạn ô nhiễm nhựa đại dương rất hiệu quả.",
+      "en": "Short documentaries have the ability to raise public awareness of ocean plastic pollution very effectively.",
+      "accept": [
+        "Short documentary films have the ability to raise public awareness about ocean plastic pollution very effectively.",
+        "Short documentaries have the ability to increase public awareness of plastic pollution in the oceans effectively.",
+        "Brief documentaries have the ability to draw public attention to ocean plastic pollution effectively."
+      ],
+      "hints": [
+        {
+          "en": "short documentaries",
+          "vi": "các bộ phim tài liệu ngắn"
+        },
+        {
+          "en": "raise public awareness of",
+          "vi": "nâng cao nhận thức cộng đồng về"
+        },
+        {
+          "en": "ocean plastic pollution",
+          "vi": "nạn ô nhiễm nhựa đại dương"
+        },
+        {
+          "en": "very effectively",
+          "vi": "rất hiệu quả"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Cụm 'raise public awareness of/about + N' là cụm từ tủ không thể thiếu khi viết VSTEP B2."
+    },
+    {
+      "id": 26,
+      "topic": "Society",
+      "vi": "Một hệ thống pháp luật công bằng có khả năng bảo vệ quyền lợi cơ bản của mọi công dân trong xã hội.",
+      "en": "A fair legal system has the ability to protect the basic rights of every citizen in society.",
+      "accept": [
+        "A fair justice system has the ability to protect the basic rights of all citizens in society.",
+        "A just legal system has the ability to safeguard the fundamental rights of every citizen in society.",
+        "A fair legal system has the ability to defend the basic rights of each citizen in society."
+      ],
+      "hints": [
+        {
+          "en": "a fair legal system",
+          "vi": "một hệ thống pháp luật công bằng"
+        },
+        {
+          "en": "protect",
+          "vi": "bảo vệ"
+        },
+        {
+          "en": "the basic rights",
+          "vi": "quyền lợi cơ bản"
+        },
+        {
+          "en": "of every citizen",
+          "vi": "của mọi công dân"
+        },
+        {
+          "en": "in society",
+          "vi": "trong xã hội"
+        }
+      ],
+      "structureCue": "S (số ít) + has + the ability + to Vo",
+      "note": "Chú ý danh từ 'citizen' (công dân) đi sau 'every' phải ở dạng số ít, không thêm 's'."
+    },
+    {
+      "id": 27,
+      "topic": "Tourism",
+      "vi": "Các hướng dẫn viên chuyên nghiệp đã có khả năng giữ cho du khách bình tĩnh trong suốt cơn bão bất ngờ.",
+      "en": "Professional tour guides had the ability to keep tourists calm throughout the unexpected storm.",
+      "accept": [
+        "Professional guides had the ability to keep visitors calm during the sudden storm.",
+        "Experienced tour guides had the ability to keep the tourists calm through the unexpected storm.",
+        "Professional tour guides had the ability to help tourists stay calm during the sudden storm."
+      ],
+      "hints": [
+        {
+          "en": "professional tour guides",
+          "vi": "các hướng dẫn viên chuyên nghiệp"
+        },
+        {
+          "en": "keep tourists calm",
+          "vi": "giữ cho du khách bình tĩnh"
+        },
+        {
+          "en": "throughout",
+          "vi": "trong suốt"
+        },
+        {
+          "en": "the unexpected storm",
+          "vi": "cơn bão bất ngờ"
+        }
+      ],
+      "structureCue": "S + had + the ability + to Vo (quá khứ đơn)",
+      "note": "Cấu trúc 'keep + O + adj' ('keep tourists calm') diễn đạt ý giữ cho ai đó ở trạng thái nào rất gọn."
+    },
+    {
+      "id": 28,
+      "topic": "Urban Life",
+      "vi": "Quy hoạch đô thị thông minh có khả năng giảm ùn tắc giao thông tại các khu vực trung tâm đông đúc.",
+      "en": "Smart urban planning has the ability to reduce traffic congestion in crowded central areas.",
+      "accept": [
+        "Smart city planning has the ability to cut down traffic jams in busy central areas.",
+        "Effective urban planning has the ability to ease traffic congestion in crowded downtown areas.",
+        "Smart urban planning has the ability to lower traffic congestion in busy city centers."
+      ],
+      "hints": [
+        {
+          "en": "smart urban planning",
+          "vi": "quy hoạch đô thị thông minh"
+        },
+        {
+          "en": "reduce",
+          "vi": "giảm"
+        },
+        {
+          "en": "traffic congestion",
+          "vi": "ùn tắc giao thông"
+        },
+        {
+          "en": "in crowded central areas",
+          "vi": "tại các khu vực trung tâm đông đúc"
+        }
+      ],
+      "structureCue": "S (không đếm được) + has + the ability + to Vo",
+      "note": "'Traffic congestion' là cách nói trang trọng hơn của 'traffic jams', rất hợp văn viết B2."
+    },
+    {
+      "id": 29,
+      "topic": "Finance",
+      "vi": "Các nhà đầu tư cẩn trọng có khả năng nhận ra rủi ro tiềm ẩn trước khi ký vào bất kỳ hợp đồng tài chính nào.",
+      "en": "Careful investors have the ability to spot potential risks before signing any financial contract.",
+      "accept": [
+        "Cautious investors have the ability to notice hidden risks before they sign any financial contract.",
+        "Careful investors have the ability to identify potential risks before signing any financial contract.",
+        "Smart investors have the ability to recognize possible risks before signing a financial contract."
+      ],
+      "hints": [
+        {
+          "en": "careful investors",
+          "vi": "các nhà đầu tư cẩn trọng"
+        },
+        {
+          "en": "spot potential risks",
+          "vi": "nhận ra rủi ro tiềm ẩn"
+        },
+        {
+          "en": "before signing",
+          "vi": "trước khi ký"
+        },
+        {
+          "en": "any financial contract",
+          "vi": "bất kỳ hợp đồng tài chính nào"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Sau giới từ 'before', ta dùng V-ing ('before signing') khi hai hành động cùng chủ ngữ."
+    },
+    {
+      "id": 30,
+      "topic": "Culture",
+      "vi": "Các bảo tàng lịch sử có khả năng giúp thế hệ trẻ hiểu rõ hơn về cội nguồn của đất nước mình.",
+      "en": "History museums have the ability to help younger generations understand the roots of their country better.",
+      "accept": [
+        "Historical museums have the ability to help young people understand their country's roots better.",
+        "History museums have the ability to help the younger generation learn more about their nation's origins.",
+        "History museums have the ability to help young generations gain a better understanding of their heritage."
+      ],
+      "hints": [
+        {
+          "en": "history museums",
+          "vi": "các bảo tàng lịch sử"
+        },
+        {
+          "en": "help younger generations understand",
+          "vi": "giúp thế hệ trẻ hiểu"
+        },
+        {
+          "en": "the roots of their country",
+          "vi": "cội nguồn của đất nước mình"
+        },
+        {
+          "en": "better",
+          "vi": "rõ hơn / tốt hơn"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "'The roots of their country' (cội nguồn đất nước) là hình ảnh tự nhiên, dễ dùng ở bậc B2."
+    },
+    {
+      "id": 31,
+      "topic": "Youth",
+      "vi": "Những bạn trẻ học ngoại ngữ chăm chỉ sẽ có khả năng mở rộng cơ hội nghề nghiệp trong tương lai.",
+      "en": "Young people who study foreign languages seriously will have the ability to expand their career opportunities in the future.",
+      "accept": [
+        "Young people who study foreign languages hard will have the ability to broaden their job opportunities in the future.",
+        "Youth who learn foreign languages seriously will have the ability to open up more career options later.",
+        "Young learners who study languages seriously will have the ability to expand their future career prospects."
+      ],
+      "hints": [
+        {
+          "en": "young people who study foreign languages seriously",
+          "vi": "những bạn trẻ học ngoại ngữ chăm chỉ"
+        },
+        {
+          "en": "expand",
+          "vi": "mở rộng"
+        },
+        {
+          "en": "their career opportunities",
+          "vi": "cơ hội nghề nghiệp của họ"
+        },
+        {
+          "en": "in the future",
+          "vi": "trong tương lai"
+        }
+      ],
+      "structureCue": "S + will have + the ability + to Vo (tương lai đơn)",
+      "note": "Dùng 'will have' để nói về năng lực đạt được trong tương lai. Cụm 'expand career opportunities' rất đẹp cho bài Speaking & Writing."
+    },
+    {
+      "id": 32,
+      "topic": "Communication",
+      "vi": "Các ứng dụng dịch thuật hiện đại có khả năng hỗ trợ du khách giao tiếp cơ bản khi đi ra nước ngoài.",
+      "en": "Modern translation apps have the ability to help travelers handle basic communication when going abroad.",
+      "accept": [
+        "Modern translation apps have the ability to assist travelers with basic communication abroad.",
+        "Current translation applications have the ability to help tourists communicate basically when traveling abroad.",
+        "Modern translation apps have the ability to support travelers in basic communication while overseas."
+      ],
+      "hints": [
+        {
+          "en": "modern translation apps",
+          "vi": "các ứng dụng dịch thuật hiện đại"
+        },
+        {
+          "en": "help travelers handle",
+          "vi": "hỗ trợ du khách xử lý"
+        },
+        {
+          "en": "basic communication",
+          "vi": "giao tiếp cơ bản"
+        },
+        {
+          "en": "when going abroad",
+          "vi": "khi đi ra nước ngoài"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Không dùng giới từ 'to' trước 'abroad' — nói 'go abroad' hoặc 'travel abroad', không viết 'go to abroad'."
+    },
+    {
+      "id": 33,
+      "topic": "Economy",
+      "vi": "Thương mại điện tử có khả năng kết nối các nhà sản xuất địa phương với người mua trên khắp cả nước.",
+      "en": "E-commerce has the ability to connect local producers with buyers across the entire country.",
+      "accept": [
+        "E-commerce has the ability to link local producers with customers all over the country.",
+        "Online commerce has the ability to connect local makers with buyers nationwide.",
+        "E-commerce has the ability to bring local producers and buyers across the country together."
+      ],
+      "hints": [
+        {
+          "en": "e-commerce",
+          "vi": "thương mại điện tử"
+        },
+        {
+          "en": "connect ... with ...",
+          "vi": "kết nối ... với ..."
+        },
+        {
+          "en": "local producers",
+          "vi": "các nhà sản xuất địa phương"
+        },
+        {
+          "en": "buyers",
+          "vi": "người mua"
+        },
+        {
+          "en": "across the entire country",
+          "vi": "trên khắp cả nước"
+        }
+      ],
+      "structureCue": "S (không đếm được) + has + the ability + to Vo",
+      "note": "'E-commerce' là danh từ không đếm được nên chia 'has'. Cấu trúc 'connect A with B' rất gọn gàng."
+    },
+    {
+      "id": 34,
+      "topic": "Transport",
+      "vi": "Tuyến xe buýt điện mới đã có khả năng phục vụ hàng nghìn hành khách mỗi ngày ngay trong tháng đầu tiên.",
+      "en": "The new electric bus line had the ability to serve thousands of passengers daily during its first month.",
+      "accept": [
+        "The new electric bus route had the ability to carry thousands of passengers every day in its first month.",
+        "The new electric bus line had the ability to serve thousands of commuters each day in the first month.",
+        "This new electric bus line had the ability to transport thousands of passengers daily during its opening month."
+      ],
+      "hints": [
+        {
+          "en": "the new electric bus line",
+          "vi": "tuyến xe buýt điện mới"
+        },
+        {
+          "en": "serve",
+          "vi": "phục vụ"
+        },
+        {
+          "en": "thousands of passengers",
+          "vi": "hàng nghìn hành khách"
+        },
+        {
+          "en": "daily",
+          "vi": "mỗi ngày"
+        },
+        {
+          "en": "during its first month",
+          "vi": "trong tháng đầu tiên"
+        }
+      ],
+      "structureCue": "S + had + the ability + to Vo (quá khứ đơn)",
+      "note": "Mốc thời gian 'during its first month' báo hiệu quá khứ đơn, nên ta chia 'had'. Nhớ 'thousands of' luôn có 's'."
+    },
+    {
+      "id": 35,
+      "topic": "Food",
+      "vi": "Các đầu bếp sáng tạo có khả năng kết hợp nguyên liệu địa phương với phong cách nấu ăn hiện đại theo những cách thơm ngon.",
+      "en": "Creative chefs have the ability to combine local ingredients with modern cooking styles in delicious ways.",
+      "accept": [
+        "Creative chefs have the ability to mix local ingredients with modern cooking techniques in tasty ways.",
+        "Talented chefs have the ability to combine local ingredients and modern cooking styles in delicious ways.",
+        "Creative cooks have the ability to blend local ingredients with modern cooking methods deliciously."
+      ],
+      "hints": [
+        {
+          "en": "creative chefs",
+          "vi": "các đầu bếp sáng tạo"
+        },
+        {
+          "en": "combine ... with ...",
+          "vi": "kết hợp ... với ..."
+        },
+        {
+          "en": "local ingredients",
+          "vi": "nguyên liệu địa phương"
+        },
+        {
+          "en": "modern cooking styles",
+          "vi": "phong cách nấu ăn hiện đại"
+        },
+        {
+          "en": "in delicious ways",
+          "vi": "theo những cách thơm ngon"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Động từ 'combine A with B' (kết hợp A với B) rất hữu ích cho cả chủ đề Food lẫn Culture."
+    },
+    {
+      "id": 36,
+      "topic": "Lifestyle",
+      "vi": "Lối sống tối giản có khả năng giúp con người tập trung vào những gì thực sự quan trọng trong cuộc sống.",
+      "en": "A minimalist lifestyle has the ability to help people focus on what truly matters in life.",
+      "accept": [
+        "Minimalist living has the ability to help people focus on what really matters in life.",
+        "A simple lifestyle has the ability to help people concentrate on what is truly important in life.",
+        "A minimalist lifestyle has the ability to help individuals pay attention to what genuinely matters."
+      ],
+      "hints": [
+        {
+          "en": "a minimalist lifestyle",
+          "vi": "lối sống tối giản"
+        },
+        {
+          "en": "help people focus on",
+          "vi": "giúp con người tập trung vào"
+        },
+        {
+          "en": "what truly matters",
+          "vi": "những gì thực sự quan trọng"
+        },
+        {
+          "en": "in life",
+          "vi": "trong cuộc sống"
+        }
+      ],
+      "structureCue": "S (số ít) + has + the ability + to Vo",
+      "note": "Mệnh đề danh ngữ 'what truly matters' (những gì thực sự quan trọng) giúp câu tiếng Anh tự nhiên như người bản xứ."
+    },
+    {
+      "id": 37,
+      "topic": "Education",
+      "vi": "Thư viện trường học cũ đã có khả năng đáp ứng nhu cầu học tập của hàng trăm sinh viên mỗi tuần.",
+      "en": "The old school library had the ability to meet the study needs of hundreds of students every week.",
+      "accept": [
+        "The old campus library had the ability to satisfy the learning needs of hundreds of students each week.",
+        "The former school library had the ability to meet hundreds of students' study needs every week.",
+        "The old school library had the ability to support the academic needs of hundreds of students weekly."
+      ],
+      "hints": [
+        {
+          "en": "the old school library",
+          "vi": "thư viện trường học cũ"
+        },
+        {
+          "en": "meet the study needs of",
+          "vi": "đáp ứng nhu cầu học tập của"
+        },
+        {
+          "en": "hundreds of students",
+          "vi": "hàng trăm sinh viên"
+        },
+        {
+          "en": "every week",
+          "vi": "mỗi tuần"
+        }
+      ],
+      "structureCue": "S + had + the ability + to Vo (quá khứ đơn)",
+      "note": "Collocation 'meet the needs of sb' (đáp ứng nhu cầu của ai) dùng rất nhiều trong đề VSTEP."
+    },
+    {
+      "id": 38,
+      "topic": "Technology",
+      "vi": "Các thiết bị theo dõi sức khỏe đeo tay có khả năng đo nhịp tim và số bước đi hằng ngày khá chính xác.",
+      "en": "Wearable fitness trackers have the ability to measure heart rate and daily steps quite accurately.",
+      "accept": [
+        "Wearable health trackers have the ability to monitor heart rate and daily steps fairly accurately.",
+        "Fitness trackers have the ability to measure your heart rate and daily step count accurately.",
+        "Wearable fitness devices have the ability to track heart rates and daily steps quite accurately."
+      ],
+      "hints": [
+        {
+          "en": "wearable fitness trackers",
+          "vi": "các thiết bị theo dõi sức khỏe đeo tay"
+        },
+        {
+          "en": "measure",
+          "vi": "đo lường"
+        },
+        {
+          "en": "heart rate",
+          "vi": "nhịp tim"
+        },
+        {
+          "en": "daily steps",
+          "vi": "số bước đi hằng ngày"
+        },
+        {
+          "en": "quite accurately",
+          "vi": "khá chính xác"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Trạng từ 'accurately' bổ nghĩa cho động từ 'measure', không dùng tính từ 'accurate' ở vị trí này."
+    },
+    {
+      "id": 39,
+      "topic": "Work",
+      "vi": "Một ứng viên thiếu kinh nghiệm thực tế không có khả năng quản lý dự án lớn ngay lập tức.",
+      "en": "A candidate without practical experience does not have the ability to manage a large project immediately.",
+      "accept": [
+        "An applicant lacking practical experience does not have the ability to handle a big project right away.",
+        "A candidate with no hands-on experience doesn't have the ability to lead a large project immediately.",
+        "An inexperienced candidate does not have the ability to manage a major project immediately."
+      ],
+      "hints": [
+        {
+          "en": "a candidate without practical experience",
+          "vi": "một ứng viên thiếu kinh nghiệm thực tế"
+        },
+        {
+          "en": "manage",
+          "vi": "quản lý"
+        },
+        {
+          "en": "a large project",
+          "vi": "một dự án lớn"
+        },
+        {
+          "en": "immediately",
+          "vi": "ngay lập tức"
+        }
+      ],
+      "structureCue": "S (số ít) + does not have + the ability + to Vo",
+      "note": "Thể phủ định với chủ ngữ số ít dùng 'does not have' — nhớ đưa 'has' về nguyên mẫu 'have' sau 'does not'."
+    },
+    {
+      "id": 40,
+      "topic": "Health",
+      "vi": "Các chiến dịch tiêm chủng rộng rãi có khả năng ngăn chặn sự lây lan của nhiều bệnh truyền nhiễm nguy hiểm.",
+      "en": "Widespread vaccination campaigns have the ability to prevent the spread of many dangerous infectious diseases.",
+      "accept": [
+        "Broad vaccination campaigns have the ability to stop the spread of many dangerous contagious diseases.",
+        "Large-scale vaccination programs have the ability to prevent the spread of serious infectious diseases.",
+        "Widespread vaccine campaigns have the ability to halt the spread of many dangerous infectious illnesses."
+      ],
+      "hints": [
+        {
+          "en": "widespread vaccination campaigns",
+          "vi": "các chiến dịch tiêm chủng rộng rãi"
+        },
+        {
+          "en": "prevent the spread of",
+          "vi": "ngăn chặn sự lây lan của"
+        },
+        {
+          "en": "many dangerous",
+          "vi": "nhiều ... nguy hiểm"
+        },
+        {
+          "en": "infectious diseases",
+          "vi": "bệnh truyền nhiễm"
+        }
+      ],
+      "structureCue": "S (số nhiều) + have + the ability + to Vo",
+      "note": "Cụm 'prevent the spread of + N' (ngăn chặn sự lây lan của...) là cụm từ rất hay gặp trong bài đọc và viết chủ đề Health."
+    }
+  ]
+},
+{
+  "id": "b2-19",
+  "level": "B2",
+  "order": 19,
+  "title": "S + make(s) it possible + for O + to Vo",
+  "shortTitle": "S + make(s) it possible + for O + to Vo",
+  "viTitle": "Giúp việc ai đó làm gì trở nên khả thi",
+  "skills": [
+    "Speaking",
+    "Writing"
+  ],
+  "formula": "S + make(s) it possible + for O + to Vo",
+  "usage": "Cấu trúc tân ngữ giả `it` cực tự nhiên và ghi điểm ở bậc B2 khi nói về công nghệ, chính sách, cơ sở hạ tầng hay phương pháp học tập mở ra khả năng mới.",
+  "tips": [
+    "BẮT BUỘC phải có tân ngữ giả **it** ngay sau **make** (*make it possible*), tuyệt đối KHÔNG bỏ *it*.",
+    "Sau **for O** (đối tượng), động từ theo sau luôn dùng **to V₀** (KHÔNG bỏ *to*).",
+    {
+      "text": "Động từ **make** phải được chia theo chủ ngữ và thì của câu:",
+      "sub": [
+        "**Hiện tại đơn (số ít)**: He / She / It, Danh từ số ít, Danh từ không đếm được, V-ing (làm chủ ngữ) + `makes`.",
+        "**Hiện tại đơn (số nhiều)**: I / You / We / They, Danh từ số nhiều + `make`.",
+        "**Quá khứ đơn**: Tất cả các chủ ngữ + `made`.",
+        "**Sau động từ khuyết thiếu**: can, could, will, should, may... + `make` (nguyên mẫu)."
+      ]
+    }
+  ],
+  "example": {
+    "vi": "Internet tốc độ cao giúp việc nhân viên làm việc từ bất kỳ đâu trở nên khả thi.",
+    "en": "High-speed internet makes it possible for employees to work from anywhere."
+  },
+  "mistake": {
+    "wrong": "High-speed internet makes possible for employees to work remotely.",
+    "right": "High-speed internet makes it possible for employees to work remotely."
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "topic": "Technology",
+      "vi": "Internet tốc độ cao giúp việc nhân viên làm việc từ bất kỳ đâu trở nên khả thi.",
+      "en": "High-speed internet makes it possible for employees to work from anywhere.",
+      "accept": [
+        "Fast internet makes it possible for employees to work remotely from anywhere.",
+        "High-speed internet makes it possible for workers to do their jobs from anywhere.",
+        "High-speed internet makes it possible for staff to work from any location."
+      ],
+      "hints": [
+        {
+          "en": "high-speed internet",
+          "vi": "internet tốc độ cao"
+        },
+        {
+          "en": "employees",
+          "vi": "nhân viên"
+        },
+        {
+          "en": "work",
+          "vi": "làm việc"
+        },
+        {
+          "en": "from anywhere",
+          "vi": "từ bất kỳ đâu"
+        }
+      ],
+      "structureCue": "S (số ít) + makes it possible + for O + to Vo",
+      "note": "Tuyệt đối không bỏ tân ngữ giả 'it' sau 'makes' (sai: 'makes possible for...'). Chủ ngữ 'High-speed internet' không đếm được nên chia 'makes'."
+    },
+    {
+      "id": 2,
+      "topic": "Education",
+      "vi": "Các nền tảng học trực tuyến giúp việc sinh viên ở vùng sâu vùng xa tiếp cận các bài giảng chất lượng trở nên khả thi.",
+      "en": "Online learning platforms make it possible for students in remote areas to access quality lectures.",
+      "accept": [
+        "E-learning platforms make it possible for students in rural areas to access high-quality lectures.",
+        "Online education platforms make it possible for learners in remote regions to watch quality lessons.",
+        "Digital learning platforms make it possible for students in faraway areas to reach quality lectures."
+      ],
+      "hints": [
+        {
+          "en": "online learning platforms",
+          "vi": "các nền tảng học trực tuyến"
+        },
+        {
+          "en": "students in remote areas",
+          "vi": "sinh viên ở vùng sâu vùng xa"
+        },
+        {
+          "en": "access",
+          "vi": "tiếp cận"
+        },
+        {
+          "en": "quality lectures",
+          "vi": "các bài giảng chất lượng"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Chủ ngữ số nhiều 'Online learning platforms' đi với 'make'. Chú ý 'access' là ngoại động từ, không dùng 'access to' khi nó là động từ."
+    },
+    {
+      "id": 3,
+      "topic": "Health",
+      "vi": "Dịch vụ khám bệnh từ xa giúp việc bệnh nhân nhận lời khuyên y tế mà không cần rời khỏi nhà trở nên khả thi.",
+      "en": "Telemedicine makes it possible for patients to receive medical advice without leaving their homes.",
+      "accept": [
+        "Online medical consultations make it possible for patients to get medical advice without leaving home.",
+        "Telemedicine makes it possible for patients to obtain doctor's advice from home.",
+        "Remote healthcare makes it possible for patients to receive medical guidance without leaving their houses."
+      ],
+      "hints": [
+        {
+          "en": "telemedicine",
+          "vi": "dịch vụ khám bệnh từ xa"
+        },
+        {
+          "en": "patients",
+          "vi": "bệnh nhân"
+        },
+        {
+          "en": "receive medical advice",
+          "vi": "nhận lời khuyên y tế"
+        },
+        {
+          "en": "without leaving their homes",
+          "vi": "mà không cần rời khỏi nhà"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "'Advice' là danh từ không đếm được nên không dùng 'an advice' hay 'advices'. Sau 'without' luôn dùng V-ing ('leaving')."
+    },
+    {
+      "id": 4,
+      "topic": "Work",
+      "vi": "Giờ làm việc linh hoạt giúp việc các bậc phụ huynh đưa đón con cái sau giờ học trở nên khả thi.",
+      "en": "A flexible work schedule makes it possible for parents to pick up their children after school.",
+      "accept": [
+        "Flexible working hours make it possible for parents to collect their children after school.",
+        "A flexible work schedule makes it possible for working parents to pick up their kids after school.",
+        "Flexible scheduling makes it possible for parents to bring their children home after school."
+      ],
+      "hints": [
+        {
+          "en": "a flexible work schedule",
+          "vi": "giờ làm việc linh hoạt"
+        },
+        {
+          "en": "parents",
+          "vi": "các bậc phụ huynh"
+        },
+        {
+          "en": "pick up their children",
+          "vi": "đón con cái của họ"
+        },
+        {
+          "en": "after school",
+          "vi": "sau giờ học"
+        }
+      ],
+      "structureCue": "S (số ít) + makes it possible + for O + to Vo",
+      "note": "Cụm động từ 'pick up + sb' (đón ai) rất thông dụng. Nhớ giữ đúng cấu trúc 'for parents to pick up'."
+    },
+    {
+      "id": 5,
+      "topic": "Environment",
+      "vi": "Các trung tâm tái chế cộng đồng giúp việc các hộ gia đình phân loại và xử lý rác thải đúng cách trở nên khả thi.",
+      "en": "Community recycling centers make it possible for households to sort and dispose of waste properly.",
+      "accept": [
+        "Local recycling centers make it possible for families to separate and dispose of trash properly.",
+        "Community recycling stations make it possible for households to sort and handle waste correctly.",
+        "Neighborhood recycling centers make it possible for residents to sort and dispose of garbage properly."
+      ],
+      "hints": [
+        {
+          "en": "community recycling centers",
+          "vi": "các trung tâm tái chế cộng đồng"
+        },
+        {
+          "en": "households",
+          "vi": "các hộ gia đình"
+        },
+        {
+          "en": "sort and dispose of waste",
+          "vi": "phân loại và xử lý rác thải"
+        },
+        {
+          "en": "properly",
+          "vi": "đúng cách"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo + and + Vo",
+      "note": "Cụm 'dispose of + N' (xử lý/vứt bỏ rác) phải luôn đi kèm giới từ 'of'."
+    },
+    {
+      "id": 6,
+      "topic": "Family",
+      "vi": "Gọi video miễn phí giúp việc những người sống ở nước ngoài giữ liên lạc thường xuyên với gia đình trở nên khả thi.",
+      "en": "Free video calling makes it possible for people living abroad to stay in regular touch with their families.",
+      "accept": [
+        "Free video calls make it possible for people living overseas to keep in touch with their families regularly.",
+        "Free video calling makes it possible for people living abroad to contact their families often.",
+        "Free video chat makes it possible for people living abroad to stay connected with their families regularly."
+      ],
+      "hints": [
+        {
+          "en": "free video calling",
+          "vi": "gọi video miễn phí"
+        },
+        {
+          "en": "people living abroad",
+          "vi": "những người sống ở nước ngoài"
+        },
+        {
+          "en": "stay in regular touch with",
+          "vi": "giữ liên lạc thường xuyên với"
+        },
+        {
+          "en": "their families",
+          "vi": "gia đình của họ"
+        }
+      ],
+      "structureCue": "S (V-ing) + makes it possible + for O + to Vo",
+      "note": "Danh động từ 'Free video calling' làm chủ ngữ luôn chia động từ số ít ('makes'). Cụm 'stay in touch with sb' rất quen thuộc."
+    },
+    {
+      "id": 7,
+      "topic": "Media",
+      "vi": "Mạng xã hội đã giúp việc người dân bình thường chia sẻ tin tức địa phương theo thời gian thực trở nên khả thi.",
+      "en": "Social media made it possible for ordinary citizens to share local news in real time.",
+      "accept": [
+        "Social networks made it possible for everyday people to share local news immediately.",
+        "Social media made it possible for regular citizens to report local news in real time.",
+        "Social media platforms made it possible for ordinary people to post local news as it happens."
+      ],
+      "hints": [
+        {
+          "en": "social media",
+          "vi": "mạng xã hội"
+        },
+        {
+          "en": "ordinary citizens",
+          "vi": "người dân bình thường"
+        },
+        {
+          "en": "share local news",
+          "vi": "chia sẻ tin tức địa phương"
+        },
+        {
+          "en": "in real time",
+          "vi": "theo thời gian thực"
+        }
+      ],
+      "structureCue": "S + made it possible + for O + to Vo (quá khứ đơn)",
+      "note": "Ở quá khứ đơn, dùng 'made it possible' cho mọi chủ ngữ. Cụm 'in real time' (theo thời gian thực) cực chuẩn cho chủ đề Media/Tech."
+    },
+    {
+      "id": 8,
+      "topic": "Society",
+      "vi": "Các chương trình học bổng công lập giúp việc học sinh có hoàn cảnh thu nhập thấp theo học đại học trở nên khả thi.",
+      "en": "Public scholarship programs make it possible for students from low-income backgrounds to attend university.",
+      "accept": [
+        "Government scholarship programs make it possible for students from poor families to go to university.",
+        "Public scholarship schemes make it possible for disadvantaged students to enter college.",
+        "Public scholarships make it possible for low-income students to study at university."
+      ],
+      "hints": [
+        {
+          "en": "public scholarship programs",
+          "vi": "các chương trình học bổng công lập"
+        },
+        {
+          "en": "students from low-income backgrounds",
+          "vi": "học sinh có hoàn cảnh thu nhập thấp"
+        },
+        {
+          "en": "attend",
+          "vi": "theo học"
+        },
+        {
+          "en": "university",
+          "vi": "đại học"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "'From low-income backgrounds' là cách diễn đạt lịch sự và học thuật hơn so với 'poor' trong bài thi VSTEP."
+    },
+    {
+      "id": 9,
+      "topic": "Tourism",
+      "vi": "Việc đặt phòng trực tuyến giúp việc du khách so sánh giá khách sạn chỉ trong vài phút trở nên khả thi.",
+      "en": "Online booking makes it possible for travelers to compare hotel prices in just a few minutes.",
+      "accept": [
+        "Online booking systems make it possible for travelers to compare hotel prices within minutes.",
+        "An online booking platform makes it possible for tourists to compare hotel rates in just a few minutes.",
+        "Online reservation systems make it possible for visitors to compare room prices in a few minutes."
+      ],
+      "hints": [
+        {
+          "en": "online booking",
+          "vi": "việc đặt phòng trực tuyến"
+        },
+        {
+          "en": "travelers",
+          "vi": "du khách"
+        },
+        {
+          "en": "compare hotel prices",
+          "vi": "so sánh giá khách sạn"
+        },
+        {
+          "en": "in just a few minutes",
+          "vi": "chỉ trong vài phút"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "Danh động từ 'Online booking' chia động từ số ít 'makes'. Nhớ dùng 'compare + danh từ' sau 'to'."
+    },
+    {
+      "id": 10,
+      "topic": "Urban Life",
+      "vi": "Hệ thống chiếu sáng đường phố tốt hơn có thể giúp việc người dân đi bộ an toàn trong khu phố của họ vào ban đêm trở nên khả thi.",
+      "en": "Better street lighting can make it possible for residents to walk safely in their neighborhoods at night.",
+      "accept": [
+        "Improved street lighting can make it possible for residents to walk safely in their neighborhoods at night.",
+        "Better street lights can make it possible for local people to walk around their neighborhoods safely after dark.",
+        "Better street lighting can make it possible for citizens to walk through their neighborhoods safely at night."
+      ],
+      "hints": [
+        {
+          "en": "better street lighting",
+          "vi": "hệ thống chiếu sáng đường phố tốt hơn"
+        },
+        {
+          "en": "residents",
+          "vi": "người dân / cư dân"
+        },
+        {
+          "en": "walk safely",
+          "vi": "đi bộ an toàn"
+        },
+        {
+          "en": "in their neighborhoods",
+          "vi": "trong khu phố của họ"
+        },
+        {
+          "en": "at night",
+          "vi": "vào ban đêm"
+        }
+      ],
+      "structureCue": "S + can make it possible + for O + to Vo",
+      "note": "Sau động từ khuyết thiếu 'can', dùng 'make' nguyên mẫu. Trạng từ 'safely' bổ nghĩa cho động từ 'walk'."
+    },
+    {
+      "id": 11,
+      "topic": "Finance",
+      "vi": "Thanh toán không tiền mặt giúp việc người mua sắm thanh toán nhanh chóng mà không cần mang theo ví dày trở nên khả thi.",
+      "en": "Cashless payment makes it possible for shoppers to pay quickly without carrying a thick wallet.",
+      "accept": [
+        "Cashless payment makes it possible for customers to pay quickly without carrying cash around.",
+        "Digital payment makes it possible for buyers to pay fast without bringing a thick wallet.",
+        "Cashless payments make it possible for shoppers to pay quickly without carrying a heavy wallet."
+      ],
+      "hints": [
+        {
+          "en": "cashless payment",
+          "vi": "thanh toán không tiền mặt"
+        },
+        {
+          "en": "shoppers",
+          "vi": "người mua sắm"
+        },
+        {
+          "en": "pay quickly",
+          "vi": "thanh toán nhanh chóng"
+        },
+        {
+          "en": "without carrying a thick wallet",
+          "vi": "mà không cần mang theo ví dày"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "'Cashless payment' (thanh toán không tiền mặt) là từ vựng cực kỳ thời sự và dễ ghi điểm ở chủ đề Finance."
+    },
+    {
+      "id": 12,
+      "topic": "Culture",
+      "vi": "Các lễ hội văn hóa quốc tế giúp việc người dân địa phương trải nghiệm phong tục nước ngoài ngay tại quê nhà trở nên khả thi.",
+      "en": "International cultural festivals make it possible for local people to experience foreign customs in their hometown.",
+      "accept": [
+        "International cultural festivals make it possible for locals to explore foreign traditions at home.",
+        "Global cultural festivals make it possible for local residents to experience foreign customs right in their city.",
+        "International festivals make it possible for local people to learn about foreign cultures in their hometown."
+      ],
+      "hints": [
+        {
+          "en": "international cultural festivals",
+          "vi": "các lễ hội văn hóa quốc tế"
+        },
+        {
+          "en": "local people",
+          "vi": "người dân địa phương"
+        },
+        {
+          "en": "experience foreign customs",
+          "vi": "trải nghiệm phong tục nước ngoài"
+        },
+        {
+          "en": "in their hometown",
+          "vi": "ngay tại quê nhà"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Phân biệt 'customs' (phong tục) và 'costumes' (trang phục) để tránh nhầm chính tả đáng tiếc nhé."
+    },
+    {
+      "id": 13,
+      "topic": "Youth",
+      "vi": "Một chương trình cố vấn tốt giúp việc sinh viên mới ra trường tìm được định hướng nghề nghiệp rõ ràng từ sớm trở nên khả thi.",
+      "en": "A good mentoring program makes it possible for fresh graduates to find clear career direction early.",
+      "accept": [
+        "A good mentorship program makes it possible for new graduates to find a clear career path early.",
+        "A strong mentoring program makes it possible for recent graduates to discover clear career direction early on.",
+        "A good mentoring scheme makes it possible for fresh graduates to choose a clear career path early."
+      ],
+      "hints": [
+        {
+          "en": "a good mentoring program",
+          "vi": "một chương trình cố vấn tốt"
+        },
+        {
+          "en": "fresh graduates",
+          "vi": "sinh viên mới ra trường"
+        },
+        {
+          "en": "find clear career direction",
+          "vi": "tìm được định hướng nghề nghiệp rõ ràng"
+        },
+        {
+          "en": "early",
+          "vi": "từ sớm"
+        }
+      ],
+      "structureCue": "S (số ít) + makes it possible + for O + to Vo",
+      "note": "'Fresh graduates' hoặc 'recent graduates' đều dùng rất tự nhiên để chỉ sinh viên mới tốt nghiệp."
+    },
+    {
+      "id": 14,
+      "topic": "Communication",
+      "vi": "Email đã giúp việc các công ty toàn cầu trao đổi tài liệu ngay lập tức bất kể chênh lệch múi giờ trở nên khả thi.",
+      "en": "Email has made it possible for global companies to exchange documents instantly despite time zone differences.",
+      "accept": [
+        "Email has made it possible for international companies to share documents immediately across time zones.",
+        "Electronic mail has made it possible for global firms to send documents instantly despite time differences.",
+        "Email has made it possible for global businesses to exchange files immediately despite different time zones."
+      ],
+      "hints": [
+        {
+          "en": "email",
+          "vi": "thư điện tử / email"
+        },
+        {
+          "en": "global companies",
+          "vi": "các công ty toàn cầu"
+        },
+        {
+          "en": "exchange documents instantly",
+          "vi": "trao đổi tài liệu ngay lập tức"
+        },
+        {
+          "en": "despite time zone differences",
+          "vi": "bất kể chênh lệch múi giờ"
+        }
+      ],
+      "structureCue": "S (số ít) + has made it possible + for O + to Vo (hiện tại hoàn thành)",
+      "note": "Thì hiện tại hoàn thành 'has made it possible' nhấn mạnh thành tựu kéo dài từ trước đến hiện tại. Sau 'despite' là cụm danh từ, không dùng mệnh đề."
+    },
+    {
+      "id": 15,
+      "topic": "Economy",
+      "vi": "Các khoản vay lãi suất thấp giúp việc các doanh nhân trẻ mở rộng cửa hàng nhỏ của họ một cách an toàn trở nên khả thi.",
+      "en": "Low-interest loans make it possible for young entrepreneurs to expand their small shops safely.",
+      "accept": [
+        "Low-interest loans make it possible for young business owners to grow their small stores safely.",
+        "Affordable loans make it possible for young entrepreneurs to expand their small businesses safely.",
+        "Low-interest bank loans make it possible for young founders to enlarge their small shops safely."
+      ],
+      "hints": [
+        {
+          "en": "low-interest loans",
+          "vi": "các khoản vay lãi suất thấp"
+        },
+        {
+          "en": "young entrepreneurs",
+          "vi": "các doanh nhân trẻ"
+        },
+        {
+          "en": "expand their small shops",
+          "vi": "mở rộng cửa hàng nhỏ của họ"
+        },
+        {
+          "en": "safely",
+          "vi": "một cách an toàn"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Tính từ ghép 'low-interest' đứng trước danh từ 'loans' luôn có dấu gạch nối và không thêm 's'."
+    },
+    {
+      "id": 16,
+      "topic": "Transport",
+      "vi": "Cây cầu mới đã giúp việc người dân hai bên sông đi làm nhanh hơn nhiều trở nên khả thi.",
+      "en": "The new bridge made it possible for residents on both sides of the river to commute much faster.",
+      "accept": [
+        "The new bridge made it possible for people on both sides of the river to travel to work faster.",
+        "That new bridge made it possible for residents along both sides of the river to commute more quickly.",
+        "The new bridge made it possible for locals on either side of the river to get to work much faster."
+      ],
+      "hints": [
+        {
+          "en": "the new bridge",
+          "vi": "cây cầu mới"
+        },
+        {
+          "en": "residents on both sides of the river",
+          "vi": "người dân hai bên sông"
+        },
+        {
+          "en": "commute",
+          "vi": "đi làm / di chuyển hằng ngày"
+        },
+        {
+          "en": "much faster",
+          "vi": "nhanh hơn nhiều"
+        }
+      ],
+      "structureCue": "S + made it possible + for O + to Vo (quá khứ đơn)",
+      "note": "Động từ 'commute' (đi làm/đi học hằng ngày) gọn và chuẩn B2 hơn nhiều so với 'go to work every day'."
+    },
+    {
+      "id": 17,
+      "topic": "Food",
+      "vi": "Kho lạnh hiện đại giúp việc siêu thị cung cấp trái cây tươi quanh năm trở nên khả thi.",
+      "en": "Modern cold storage makes it possible for supermarkets to offer fresh fruit throughout the entire year.",
+      "accept": [
+        "Modern cold storage makes it possible for supermarkets to provide fresh fruit all year round.",
+        "Modern refrigeration makes it possible for grocery stores to sell fresh fruit year-round.",
+        "Modern cold storage makes it possible for supermarkets to supply fresh fruits all year long."
+      ],
+      "hints": [
+        {
+          "en": "modern cold storage",
+          "vi": "kho lạnh hiện đại"
+        },
+        {
+          "en": "supermarkets",
+          "vi": "siêu thị"
+        },
+        {
+          "en": "offer fresh fruit",
+          "vi": "cung cấp trái cây tươi"
+        },
+        {
+          "en": "throughout the entire year",
+          "vi": "quanh năm"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "'Storage' là danh từ không đếm được nên chia 'makes'. Em cũng có thể thay 'throughout the entire year' bằng 'all year round'."
+    },
+    {
+      "id": 18,
+      "topic": "Lifestyle",
+      "vi": "Các ứng dụng giao hàng tiện lợi giúp việc những nhân viên văn phòng bận rộn tiết kiệm hàng giờ mỗi tuần trở nên khả thi.",
+      "en": "Convenient delivery apps make it possible for busy office workers to save hours every single week.",
+      "accept": [
+        "Handy delivery apps make it possible for busy office staff to save several hours each week.",
+        "Convenient delivery services make it possible for busy workers to save hours every week.",
+        "Useful delivery applications make it possible for busy office workers to save a lot of time weekly."
+      ],
+      "hints": [
+        {
+          "en": "convenient delivery apps",
+          "vi": "các ứng dụng giao hàng tiện lợi"
+        },
+        {
+          "en": "busy office workers",
+          "vi": "những nhân viên văn phòng bận rộn"
+        },
+        {
+          "en": "save hours",
+          "vi": "tiết kiệm hàng giờ"
+        },
+        {
+          "en": "every single week",
+          "vi": "mỗi tuần"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Nhấn mạnh 'every single week' giúp câu văn giàu sắc thái hơn. Chú ý 'make' chia theo danh từ số nhiều 'apps'."
+    },
+    {
+      "id": 19,
+      "topic": "Education",
+      "vi": "Một thư viện số rộng lớn giúp việc học sinh tra cứu tài liệu tham khảo bất cứ lúc nào trở nên khả thi.",
+      "en": "A large digital library makes it possible for students to look up reference materials at any time.",
+      "accept": [
+        "A vast digital library makes it possible for learners to search for reference materials anytime.",
+        "A large online library makes it possible for students to find reference materials whenever they want.",
+        "A big digital library makes it possible for students to look up study materials at any time."
+      ],
+      "hints": [
+        {
+          "en": "a large digital library",
+          "vi": "một thư viện số rộng lớn"
+        },
+        {
+          "en": "students",
+          "vi": "học sinh / sinh viên"
+        },
+        {
+          "en": "look up reference materials",
+          "vi": "tra cứu tài liệu tham khảo"
+        },
+        {
+          "en": "at any time",
+          "vi": "bất cứ lúc nào"
+        }
+      ],
+      "structureCue": "S (số ít) + makes it possible + for O + to Vo",
+      "note": "Cụm động từ 'look up' (tra cứu thông tin/từ điển) đi trực tiếp với tân ngữ 'reference materials'."
+    },
+    {
+      "id": 20,
+      "topic": "Technology",
+      "vi": "Công nghệ pin tiên tiến sẽ giúp việc xe điện chạy quãng đường xa hơn nhiều trong một lần sạc trở nên khả thi.",
+      "en": "Advanced battery technology will make it possible for electric cars to travel much farther on a single charge.",
+      "accept": [
+        "Advanced battery technology will make it possible for electric vehicles to go much further on one charge.",
+        "Better battery technology will make it possible for electric cars to run longer distances on a single charge.",
+        "Improved battery tech will make it possible for EVs to travel much farther per charge."
+      ],
+      "hints": [
+        {
+          "en": "advanced battery technology",
+          "vi": "công nghệ pin tiên tiến"
+        },
+        {
+          "en": "electric cars",
+          "vi": "xe điện"
+        },
+        {
+          "en": "travel much farther",
+          "vi": "chạy quãng đường xa hơn nhiều"
+        },
+        {
+          "en": "on a single charge",
+          "vi": "trong một lần sạc"
+        }
+      ],
+      "structureCue": "S + will make it possible + for O + to Vo (tương lai đơn)",
+      "note": "Cụm 'on a single charge' (trên một lần sạc) dùng giới từ 'on'. Dùng 'much' trước so sánh hơn 'farther' để nhấn mạnh."
+    },
+    {
+      "id": 21,
+      "topic": "Health",
+      "vi": "Các trung tâm thể thao cộng đồng giá phải chăng giúp việc người lao động thu nhập thấp duy trì thể lực và khỏe mạnh trở nên khả thi.",
+      "en": "Affordable community sports centers make it possible for low-income workers to stay fit and healthy.",
+      "accept": [
+        "Low-cost community sports centers make it possible for low-income workers to keep fit and healthy.",
+        "Affordable local gyms make it possible for workers with low incomes to stay in shape and stay healthy.",
+        "Inexpensive community sports centers make it possible for low-income employees to stay fit and healthy."
+      ],
+      "hints": [
+        {
+          "en": "affordable community sports centers",
+          "vi": "các trung tâm thể thao cộng đồng giá phải chăng"
+        },
+        {
+          "en": "low-income workers",
+          "vi": "người lao động thu nhập thấp"
+        },
+        {
+          "en": "stay fit",
+          "vi": "duy trì thể lực"
+        },
+        {
+          "en": "healthy",
+          "vi": "khỏe mạnh"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "'Affordable' (giá cả phải chăng) hay hơn và chuẩn B2 hơn từ 'cheap' vốn đôi khi mang nghĩa kém chất lượng."
+    },
+    {
+      "id": 22,
+      "topic": "Work",
+      "vi": "Khóa đào tạo nội bộ đã giúp việc nhiều nhân viên mới nhanh chóng làm chủ phần mềm công ty trở nên khả thi.",
+      "en": "The internal training course made it possible for many new employees to master the company software quickly.",
+      "accept": [
+        "The in-house training course made it possible for many new hires to learn the company software fast.",
+        "The internal training program made it possible for new staff to master the firm's software quickly.",
+        "The company training course made it possible for many new workers to handle the software smoothly."
+      ],
+      "hints": [
+        {
+          "en": "the internal training course",
+          "vi": "khóa đào tạo nội bộ"
+        },
+        {
+          "en": "many new employees",
+          "vi": "nhiều nhân viên mới"
+        },
+        {
+          "en": "master the company software",
+          "vi": "làm chủ phần mềm công ty"
+        },
+        {
+          "en": "quickly",
+          "vi": "nhanh chóng"
+        }
+      ],
+      "structureCue": "S + made it possible + for O + to Vo (quá khứ đơn)",
+      "note": "Động từ 'master' (làm chủ, thành thạo) diễn đạt rất gọn ý 'sử dụng thành thạo một công cụ/kỹ năng'."
+    },
+    {
+      "id": 23,
+      "topic": "Environment",
+      "vi": "Chính sách thuế xanh giúp việc các nhà máy đầu tư vào thiết bị thân thiện với môi trường dễ dàng hơn trở nên khả thi.",
+      "en": "Green tax policy makes it possible for factories to invest in environmentally friendly equipment more easily.",
+      "accept": [
+        "Green tax policies make it possible for factories to invest in eco-friendly equipment more easily.",
+        "A green tax policy makes it possible for manufacturers to buy environmentally friendly machinery more easily.",
+        "Green tax incentives make it possible for factories to upgrade to eco-friendly equipment more easily."
+      ],
+      "hints": [
+        {
+          "en": "green tax policy",
+          "vi": "chính sách thuế xanh"
+        },
+        {
+          "en": "factories",
+          "vi": "các nhà máy"
+        },
+        {
+          "en": "invest in",
+          "vi": "đầu tư vào"
+        },
+        {
+          "en": "environmentally friendly equipment",
+          "vi": "thiết bị thân thiện với môi trường"
+        },
+        {
+          "en": "more easily",
+          "vi": "dễ dàng hơn"
+        }
+      ],
+      "structureCue": "S (số ít) + makes it possible + for O + to Vo",
+      "note": "Nhớ 'equipment' là danh từ không đếm được nên không thêm 's'. Động từ 'invest' luôn đi với giới từ 'in'."
+    },
+    {
+      "id": 24,
+      "topic": "Family",
+      "vi": "Các trung tâm giữ trẻ đáng tin cậy giúp việc cả cha lẫn mẹ tiếp tục theo đuổi sự nghiệp trở nên khả thi.",
+      "en": "Reliable childcare centers make it possible for both parents to continue pursuing their careers.",
+      "accept": [
+        "Trustworthy childcare centers make it possible for both parents to keep working on their careers.",
+        "Reliable daycare centers make it possible for both mothers and fathers to pursue their careers.",
+        "Dependable childcare facilities make it possible for both parents to continue their professional careers."
+      ],
+      "hints": [
+        {
+          "en": "reliable childcare centers",
+          "vi": "các trung tâm giữ trẻ đáng tin cậy"
+        },
+        {
+          "en": "both parents",
+          "vi": "cả cha lẫn mẹ"
+        },
+        {
+          "en": "continue pursuing",
+          "vi": "tiếp tục theo đuổi"
+        },
+        {
+          "en": "their careers",
+          "vi": "sự nghiệp của họ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Sau 'continue', ta có thể dùng 'V-ing' ('continue pursuing') để tránh lặp hai chữ 'to' liền nhau ('to continue to pursue')."
+    },
+    {
+      "id": 25,
+      "topic": "Media",
+      "vi": "Công nghệ phát trực tuyến giúp việc khán giả xem các bộ phim quốc tế có phụ đề tại nhà trở nên khả thi.",
+      "en": "Streaming technology makes it possible for viewers to watch international films with subtitles at home.",
+      "accept": [
+        "Streaming services make it possible for audiences to watch foreign movies with subtitles at home.",
+        "Online streaming makes it possible for viewers to enjoy international films with subtitles from home.",
+        "Streaming technology makes it possible for viewers to watch overseas movies with subtitles comfortably at home."
+      ],
+      "hints": [
+        {
+          "en": "streaming technology",
+          "vi": "công nghệ phát trực tuyến"
+        },
+        {
+          "en": "viewers",
+          "vi": "khán giả / người xem"
+        },
+        {
+          "en": "watch international films with subtitles",
+          "vi": "xem các bộ phim quốc tế có phụ đề"
+        },
+        {
+          "en": "at home",
+          "vi": "tại nhà"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "'With subtitles' (có phụ đề) luôn để ở dạng số nhiều 'subtitles'."
+    },
+    {
+      "id": 26,
+      "topic": "Society",
+      "vi": "Các lối đi dốc dành cho xe lăn có thể giúp việc người khuyết tật di chuyển độc lập trong thành phố trở nên khả thi.",
+      "en": "Wheelchair ramps can make it possible for people with disabilities to move independently around the city.",
+      "accept": [
+        "Wheelchair ramps can make it possible for disabled people to travel independently in the city.",
+        "Proper wheelchair ramps can make it possible for people with disabilities to get around the city on their own.",
+        "Wheelchair-friendly ramps can make it possible for citizens with disabilities to move freely around town."
+      ],
+      "hints": [
+        {
+          "en": "wheelchair ramps",
+          "vi": "các lối đi dốc dành cho xe lăn"
+        },
+        {
+          "en": "people with disabilities",
+          "vi": "người khuyết tật"
+        },
+        {
+          "en": "move independently",
+          "vi": "di chuyển độc lập"
+        },
+        {
+          "en": "around the city",
+          "vi": "trong thành phố"
+        }
+      ],
+      "structureCue": "S + can make it possible + for O + to Vo",
+      "note": "Cụm 'people with disabilities' là cách diễn đạt tôn trọng và chuẩn mực trong tiếng Anh học thuật."
+    },
+    {
+      "id": 27,
+      "topic": "Tourism",
+      "vi": "Các hãng hàng không giá rẻ giúp việc những gia đình có ngân sách hạn hẹp đi du lịch nước ngoài trong kỳ nghỉ trở nên khả thi.",
+      "en": "Budget airlines make it possible for families on a tight budget to travel abroad for vacation.",
+      "accept": [
+        "Low-cost airlines make it possible for families with limited budgets to go abroad on holiday.",
+        "Budget airlines make it possible for modest-income families to travel overseas for vacation.",
+        "Cheap airlines make it possible for families on a tight budget to take trips abroad for holidays."
+      ],
+      "hints": [
+        {
+          "en": "budget airlines",
+          "vi": "các hãng hàng không giá rẻ"
+        },
+        {
+          "en": "families on a tight budget",
+          "vi": "những gia đình có ngân sách hạn hẹp"
+        },
+        {
+          "en": "travel abroad",
+          "vi": "đi du lịch nước ngoài"
+        },
+        {
+          "en": "for vacation",
+          "vi": "trong kỳ nghỉ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Cụm 'on a tight budget' (ngân sách eo hẹp) rất tự nhiên và ghi điểm mạnh ở bài thi VSTEP B2."
+    },
+    {
+      "id": 28,
+      "topic": "Urban Life",
+      "vi": "Hệ thống tàu điện ngầm mở rộng đã giúp việc cư dân ngoại ô đến khu trung tâm thành phố đúng giờ trở nên khả thi.",
+      "en": "The expanded subway system made it possible for suburban residents to reach the city center on time.",
+      "accept": [
+        "The extended metro system made it possible for commuters from the suburbs to arrive downtown on time.",
+        "The expanded underground network made it possible for suburban residents to get to downtown punctually.",
+        "The wider subway system made it possible for people living in the suburbs to reach the center on time."
+      ],
+      "hints": [
+        {
+          "en": "the expanded subway system",
+          "vi": "hệ thống tàu điện ngầm mở rộng"
+        },
+        {
+          "en": "suburban residents",
+          "vi": "cư dân ngoại ô"
+        },
+        {
+          "en": "reach the city center",
+          "vi": "đến khu trung tâm thành phố"
+        },
+        {
+          "en": "on time",
+          "vi": "đúng giờ"
+        }
+      ],
+      "structureCue": "S + made it possible + for O + to Vo (quá khứ đơn)",
+      "note": "'Reach' không đi kèm giới từ 'to' — nói 'reach the city center', không viết 'reach to the city center'."
+    },
+    {
+      "id": 29,
+      "topic": "Finance",
+      "vi": "Các ứng dụng quản lý chi tiêu miễn phí giúp việc người trẻ theo dõi mọi khoản chi hằng ngày một cách chính xác trở nên khả thi.",
+      "en": "Free budgeting apps make it possible for young adults to track every daily expense accurately.",
+      "accept": [
+        "Free expense-tracking apps make it possible for young people to monitor their daily spending accurately.",
+        "Free budgeting apps make it possible for young adults to keep track of all daily expenses accurately.",
+        "Free finance apps make it possible for young users to record every daily purchase accurately."
+      ],
+      "hints": [
+        {
+          "en": "free budgeting apps",
+          "vi": "các ứng dụng quản lý chi tiêu miễn phí"
+        },
+        {
+          "en": "young adults",
+          "vi": "người trẻ"
+        },
+        {
+          "en": "track every daily expense",
+          "vi": "theo dõi mọi khoản chi hằng ngày"
+        },
+        {
+          "en": "accurately",
+          "vi": "một cách chính xác"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Sau 'every', danh từ 'expense' phải ở số ít. Động từ 'track' (theo dõi) rất gọn và hiện đại."
+    },
+    {
+      "id": 30,
+      "topic": "Culture",
+      "vi": "Công nghệ số hóa đã giúp việc các bảo tàng chia sẻ hiện vật quý hiếm với khán giả toàn cầu trở nên khả thi.",
+      "en": "Digital archiving has made it possible for museums to share rare artifacts with a global audience.",
+      "accept": [
+        "Digitization has made it possible for museums to show rare historical items to audiences worldwide.",
+        "Digital technology has made it possible for museums to display rare artifacts to people around the world.",
+        "Digital archiving has made it possible for museums to open rare collections to global viewers."
+      ],
+      "hints": [
+        {
+          "en": "digital archiving",
+          "vi": "công nghệ số hóa / lưu trữ số"
+        },
+        {
+          "en": "museums",
+          "vi": "các bảo tàng"
+        },
+        {
+          "en": "share rare artifacts with",
+          "vi": "chia sẻ hiện vật quý hiếm với"
+        },
+        {
+          "en": "a global audience",
+          "vi": "khán giả toàn cầu"
+        }
+      ],
+      "structureCue": "S (V-ing) + has made it possible + for O + to Vo (hiện tại hoàn thành)",
+      "note": "Chú ý danh từ 'audience' có thể dùng với mạo từ 'a' ('a global audience') để chỉ chung tập thể khán giả."
+    },
+    {
+      "id": 31,
+      "topic": "Youth",
+      "vi": "Các câu lạc bộ tình nguyện sinh viên giúp việc người trẻ đóng góp tích cực cho cộng đồng địa phương trở nên khả thi.",
+      "en": "Student volunteer clubs make it possible for young people to contribute positively to their local communities.",
+      "accept": [
+        "University volunteer clubs make it possible for youth to make a positive contribution to local communities.",
+        "Student volunteer groups make it possible for young people to help their local communities actively.",
+        "Campus volunteer clubs make it possible for students to give back positively to their communities."
+      ],
+      "hints": [
+        {
+          "en": "student volunteer clubs",
+          "vi": "các câu lạc bộ tình nguyện sinh viên"
+        },
+        {
+          "en": "young people",
+          "vi": "người trẻ"
+        },
+        {
+          "en": "contribute positively to",
+          "vi": "đóng góp tích cực cho"
+        },
+        {
+          "en": "their local communities",
+          "vi": "cộng đồng địa phương của họ"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "'Contribute + adv + to + N' ('contribute positively to their local communities') rất mạch lạc và dễ dùng."
+    },
+    {
+      "id": 32,
+      "topic": "Communication",
+      "vi": "Phần mềm dịch trực tiếp giúp việc các đối tác kinh doanh hiểu nhau rõ ràng trong các cuộc họp trở nên khả thi.",
+      "en": "Live translation software makes it possible for business partners to understand each other clearly during meetings.",
+      "accept": [
+        "Real-time translation software makes it possible for business partners to understand one another clearly in meetings.",
+        "Live translation tools make it possible for business partners to communicate clearly during meetings.",
+        "Instant translation software makes it possible for partners to follow each other clearly in meetings."
+      ],
+      "hints": [
+        {
+          "en": "live translation software",
+          "vi": "phần mềm dịch trực tiếp"
+        },
+        {
+          "en": "business partners",
+          "vi": "các đối tác kinh doanh"
+        },
+        {
+          "en": "understand each other clearly",
+          "vi": "hiểu nhau rõ ràng"
+        },
+        {
+          "en": "during meetings",
+          "vi": "trong các cuộc họp"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "'Software' là danh từ không đếm được (không thêm 's'), nên động từ chia là 'makes'."
+    },
+    {
+      "id": 33,
+      "topic": "Economy",
+      "vi": "Hiệp định thương mại mới đã giúp việc nông dân xuất khẩu nông sản sang nhiều thị trường nước ngoài trở nên khả thi.",
+      "en": "The new trade agreement made it possible for farmers to export agricultural products to many foreign markets.",
+      "accept": [
+        "The new trade deal made it possible for local farmers to sell farm products to foreign markets.",
+        "This new trade agreement made it possible for farmers to export farm produce to overseas markets.",
+        "The new trade pact made it possible for farmers to ship agricultural goods to many international markets."
+      ],
+      "hints": [
+        {
+          "en": "the new trade agreement",
+          "vi": "hiệp định thương mại mới"
+        },
+        {
+          "en": "farmers",
+          "vi": "nông dân"
+        },
+        {
+          "en": "export agricultural products to",
+          "vi": "xuất khẩu nông sản sang"
+        },
+        {
+          "en": "many foreign markets",
+          "vi": "nhiều thị trường nước ngoài"
+        }
+      ],
+      "structureCue": "S + made it possible + for O + to Vo (quá khứ đơn)",
+      "note": "Động từ 'export' đi với giới từ 'to' ('export sth to + nơi chốn'). Cụm 'agricultural products' là từ chuẩn B2 cho 'nông sản'."
+    },
+    {
+      "id": 34,
+      "topic": "Transport",
+      "vi": "Dịch vụ chia sẻ xe đạp công cộng giúp việc người đi làm di chuyển những quãng đường ngắn mà không gây ô nhiễm không khí trở nên khả thi.",
+      "en": "Public bike-sharing makes it possible for commuters to cover short distances without producing air pollution.",
+      "accept": [
+        "Public bike-sharing schemes make it possible for commuters to travel short distances without polluting the air.",
+        "A public bike-sharing service makes it possible for daily travelers to go short distances without causing air pollution.",
+        "Public bike-sharing makes it possible for city commuters to make short trips without producing air pollution."
+      ],
+      "hints": [
+        {
+          "en": "public bike-sharing",
+          "vi": "dịch vụ chia sẻ xe đạp công cộng"
+        },
+        {
+          "en": "commuters",
+          "vi": "người đi làm hằng ngày"
+        },
+        {
+          "en": "cover short distances",
+          "vi": "di chuyển những quãng đường ngắn"
+        },
+        {
+          "en": "without producing air pollution",
+          "vi": "mà không gây ô nhiễm không khí"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "Cụm 'cover short distances' (di chuyển qua những quãng đường ngắn) dùng rất tự nhiên khi viết về giao thông."
+    },
+    {
+      "id": 35,
+      "topic": "Food",
+      "vi": "Nhãn dinh dưỡng rõ ràng giúp việc người tiêu dùng chọn lựa thực phẩm lành mạnh hơn tại siêu thị trở nên khả thi.",
+      "en": "Clear nutrition labels make it possible for consumers to choose healthier food options at the supermarket.",
+      "accept": [
+        "Clear food labels make it possible for shoppers to pick healthier products in the supermarket.",
+        "Detailed nutrition labels make it possible for consumers to select healthier foods at supermarkets.",
+        "Clear nutrition labels make it possible for buyers to make healthier food choices at the store."
+      ],
+      "hints": [
+        {
+          "en": "clear nutrition labels",
+          "vi": "nhãn dinh dưỡng rõ ràng"
+        },
+        {
+          "en": "consumers",
+          "vi": "người tiêu dùng"
+        },
+        {
+          "en": "choose healthier food options",
+          "vi": "chọn lựa thực phẩm lành mạnh hơn"
+        },
+        {
+          "en": "at the supermarket",
+          "vi": "tại siêu thị"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "So sánh hơn của 'healthy' đổi 'y' thành 'i' rồi thêm 'er' -> 'healthier'. Cụm 'nutrition labels' rất hữu ích."
+    },
+    {
+      "id": 36,
+      "topic": "Lifestyle",
+      "vi": "Tuần làm việc bốn ngày sẽ giúp việc người lao động dành nhiều thời gian chất lượng hơn cho sở thích cá nhân trở nên khả thi.",
+      "en": "A four-day workweek will make it possible for workers to spend more quality time on personal hobbies.",
+      "accept": [
+        "A four-day working week will make it possible for employees to devote more time to their personal hobbies.",
+        "A four-day workweek will make it possible for staff to enjoy more quality time for hobbies.",
+        "Having a four-day workweek will make it possible for workers to spend more time on personal interests."
+      ],
+      "hints": [
+        {
+          "en": "a four-day workweek",
+          "vi": "tuần làm việc bốn ngày"
+        },
+        {
+          "en": "workers",
+          "vi": "người lao động"
+        },
+        {
+          "en": "spend more quality time on",
+          "vi": "dành nhiều thời gian chất lượng hơn cho"
+        },
+        {
+          "en": "personal hobbies",
+          "vi": "sở thích cá nhân"
+        }
+      ],
+      "structureCue": "S + will make it possible + for O + to Vo (tương lai đơn)",
+      "note": "Tính từ ghép 'four-day' không thêm 's' ở 'day'. Nhớ cấu trúc 'spend time on + N'."
+    },
+    {
+      "id": 37,
+      "topic": "Education",
+      "vi": "Phòng thí nghiệm mới đã giúp việc học sinh trung học thực hành các thí nghiệm khoa học một cách an toàn trở nên khả thi.",
+      "en": "The new laboratory made it possible for high school students to conduct science experiments safely.",
+      "accept": [
+        "The new science lab made it possible for high school students to do experiments safely.",
+        "The new laboratory made it possible for secondary students to carry out science experiments safely.",
+        "The new lab made it possible for high schoolers to perform science experiments safely."
+      ],
+      "hints": [
+        {
+          "en": "the new laboratory",
+          "vi": "phòng thí nghiệm mới"
+        },
+        {
+          "en": "high school students",
+          "vi": "học sinh trung học"
+        },
+        {
+          "en": "conduct science experiments",
+          "vi": "thực hành các thí nghiệm khoa học"
+        },
+        {
+          "en": "safely",
+          "vi": "một cách an toàn"
+        }
+      ],
+      "structureCue": "S + made it possible + for O + to Vo (quá khứ đơn)",
+      "note": "Collocation 'conduct experiments' (hoặc 'carry out experiments') học thuật hơn hẳn so với 'do experiments'."
+    },
+    {
+      "id": 38,
+      "topic": "Technology",
+      "vi": "Lưu trữ đám mây giúp việc các nhóm làm việc chỉnh sửa cùng một tài liệu từ nhiều thành phố khác nhau trở nên khả thi.",
+      "en": "Cloud storage makes it possible for work teams to edit the same document from different cities.",
+      "accept": [
+        "Cloud storage makes it possible for project teams to edit one shared document from different cities.",
+        "Cloud technology makes it possible for teams to work on the same file from various cities.",
+        "Cloud storage makes it possible for coworkers to update the same document from separate cities."
+      ],
+      "hints": [
+        {
+          "en": "cloud storage",
+          "vi": "lưu trữ đám mây"
+        },
+        {
+          "en": "work teams",
+          "vi": "các nhóm làm việc"
+        },
+        {
+          "en": "edit the same document",
+          "vi": "chỉnh sửa cùng một tài liệu"
+        },
+        {
+          "en": "from different cities",
+          "vi": "từ nhiều thành phố khác nhau"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "Luôn dùng mạo từ 'the' trước 'same' ('the same document'). 'Cloud storage' là danh từ không đếm được nên chia 'makes'."
+    },
+    {
+      "id": 39,
+      "topic": "Work",
+      "vi": "Các cuộc họp trực tuyến giúp việc các nhà quản lý điều phối dự án quốc tế mà không phải bay thường xuyên trở nên khả thi.",
+      "en": "Online meetings make it possible for managers to coordinate international projects without flying frequently.",
+      "accept": [
+        "Virtual meetings make it possible for managers to run international projects without frequent flights.",
+        "Online meetings make it possible for team leaders to organize global projects without traveling by air often.",
+        "Video conferences make it possible for managers to oversee international projects without flying so often."
+      ],
+      "hints": [
+        {
+          "en": "online meetings",
+          "vi": "các cuộc họp trực tuyến"
+        },
+        {
+          "en": "managers",
+          "vi": "các nhà quản lý"
+        },
+        {
+          "en": "coordinate international projects",
+          "vi": "điều phối dự án quốc tế"
+        },
+        {
+          "en": "without flying frequently",
+          "vi": "mà không phải bay thường xuyên"
+        }
+      ],
+      "structureCue": "S (số nhiều) + make it possible + for O + to Vo",
+      "note": "Động từ 'coordinate' (điều phối) rất hay cho chủ đề Work. Sau 'without' nhớ chia động từ dạng V-ing ('flying')."
+    },
+    {
+      "id": 40,
+      "topic": "Health",
+      "vi": "Công nghệ y tế hiện đại giúp việc các bác sĩ phẫu thuật thực hiện những ca mổ phức tạp với độ chính xác cao trở nên khả thi.",
+      "en": "Modern medical technology makes it possible for surgeons to perform complex operations with high precision.",
+      "accept": [
+        "Advanced medical technology makes it possible for surgeons to carry out difficult surgeries with great accuracy.",
+        "Modern medical equipment makes it possible for doctors to perform complex surgeries very accurately.",
+        "Modern medical technology makes it possible for surgeons to do complicated operations with high accuracy."
+      ],
+      "hints": [
+        {
+          "en": "modern medical technology",
+          "vi": "công nghệ y tế hiện đại"
+        },
+        {
+          "en": "surgeons",
+          "vi": "các bác sĩ phẫu thuật"
+        },
+        {
+          "en": "perform complex operations",
+          "vi": "thực hiện những ca mổ phức tạp"
+        },
+        {
+          "en": "with high precision",
+          "vi": "với độ chính xác cao"
+        }
+      ],
+      "structureCue": "S (không đếm được) + makes it possible + for O + to Vo",
+      "note": "Collocation 'perform operations' (thực hiện ca phẫu thuật) và 'with high precision' (với độ chính xác cao) rất tự nhiên ở mức B2."
+    }
+  ]
+},
+{
+  "id": "b2-20",
+  "level": "B2",
+  "order": 20,
+  "title": "By + V-ing, S + can + Vo",
+  "shortTitle": "By + V-ing, S + can + Vo",
+  "viTitle": "Bằng cách làm gì, ai đó có thể ...",
+  "skills": [
+    "Speaking",
+    "Writing"
+  ],
+  "formula": "By + V-ing, S + can + Vo",
+  "usage": "Khung câu Phương pháp → Kết quả mở đầu bằng cụm giới từ `By + V-ing`, giúp bài viết B2 đa dạng cấu trúc câu và lập luận giải pháp cực chặt chẽ.",
+  "tips": [
+    "Sau giới từ **By**, động từ BẮT BUỘC chia ở dạng **V-ing** (KHÔNG dùng *V₀* hay *to V₀*), và ngăn cách với mệnh đề chính bằng **dấu phẩy (,)**.",
+    "Chủ ngữ của mệnh đề chính (**S**) cũng chính là người thực hiện hành động **V-ing** ở đầu câu để tránh lỗi câu lơ lửng.",
+    {
+      "text": "Động từ khuyết thiếu ở mệnh đề chính có thể linh hoạt theo ngữ cảnh:",
+      "sub": [
+        "**Nêu khả năng / lợi ích**: `S + can + Vo` (*city residents can reduce pollution*).",
+        "**Dự đoán kết quả tương lai**: `S + will + Vo` (*students will improve their fluency*).",
+        "**Kể kinh nghiệm quá khứ**: `S + could / managed to + Vo` (*she could save a lot of money*)."
+      ]
+    }
+  ],
+  "example": {
+    "vi": "Bằng cách sử dụng phương tiện công cộng thường xuyên, người dân thành phố có thể giảm ô nhiễm không khí và tiết kiệm tiền.",
+    "en": "By using public transport regularly, city residents can reduce air pollution and save money."
+  },
+  "mistake": {
+    "wrong": "By use public transport regularly, people can reduce air pollution.",
+    "right": "By using public transport regularly, people can reduce air pollution."
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "topic": "Transport",
+      "vi": "Bằng cách sử dụng phương tiện công cộng thường xuyên, người dân thành phố có thể giảm ô nhiễm không khí và tiết kiệm tiền.",
+      "en": "By using public transport regularly, city residents can reduce air pollution and save money.",
+      "accept": [
+        "By using public transportation regularly, city dwellers can reduce air pollution and save money.",
+        "By taking public transport regularly, urban residents can cut down on air pollution and save money.",
+        "By using public transport on a regular basis, city residents can lower air pollution and save money."
+      ],
+      "hints": [
+        {
+          "en": "using public transport regularly",
+          "vi": "sử dụng phương tiện công cộng thường xuyên"
+        },
+        {
+          "en": "city residents",
+          "vi": "người dân thành phố"
+        },
+        {
+          "en": "reduce air pollution",
+          "vi": "giảm ô nhiễm không khí"
+        },
+        {
+          "en": "save money",
+          "vi": "tiết kiệm tiền"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Dùng 'By + V-ing' ở đầu câu để nêu cách thức đạt được kết quả; chú ý chủ ngữ 'city residents' phải khớp với hành động 'using'."
+    },
+    {
+      "id": 2,
+      "topic": "Education",
+      "vi": "Bằng cách xem lại ghi chú ngay sau giờ học, học sinh có thể ghi nhớ thông tin mới lâu hơn và hiểu bài tốt hơn.",
+      "en": "By reviewing notes right after class, students can remember new information longer and understand lessons better.",
+      "accept": [
+        "By reviewing their notes right after class, students can retain new information longer and understand lessons better.",
+        "By going over notes right after class, students can remember new information for longer and understand the lessons better.",
+        "By revising notes immediately after class, students can remember new information longer and understand lessons more clearly."
+      ],
+      "hints": [
+        {
+          "en": "reviewing notes right after class",
+          "vi": "xem lại ghi chú ngay sau giờ học"
+        },
+        {
+          "en": "students",
+          "vi": "học sinh"
+        },
+        {
+          "en": "remember new information longer",
+          "vi": "ghi nhớ thông tin mới lâu hơn"
+        },
+        {
+          "en": "understand lessons better",
+          "vi": "hiểu bài tốt hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Sau 'can' là động từ nguyên mẫu không 'to' (Vo); khi nối hai động từ bằng 'and', cả hai đều giữ dạng nguyên mẫu ('remember... and understand...')."
+    },
+    {
+      "id": 3,
+      "topic": "Technology",
+      "vi": "Bằng cách sử dụng mật khẩu mạnh cho mọi tài khoản, người dùng internet có thể bảo vệ dữ liệu cá nhân khỏi tin tặc.",
+      "en": "By using strong passwords for every account, internet users can protect their personal data from hackers.",
+      "accept": [
+        "By using strong passwords for all accounts, internet users can protect personal data from hackers.",
+        "By creating strong passwords for every account, online users can keep their personal data safe from hackers.",
+        "By using strong passwords for each account, internet users can safeguard their personal information from hackers."
+      ],
+      "hints": [
+        {
+          "en": "using strong passwords for every account",
+          "vi": "sử dụng mật khẩu mạnh cho mọi tài khoản"
+        },
+        {
+          "en": "internet users",
+          "vi": "người dùng internet"
+        },
+        {
+          "en": "protect their personal data",
+          "vi": "bảo vệ dữ liệu cá nhân"
+        },
+        {
+          "en": "from hackers",
+          "vi": "khỏi tin tặc"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cụm 'protect sth from sb/sth' (bảo vệ cái gì khỏi ai/cái gì) rất thông dụng trong chủ đề Technology ở VSTEP B2."
+    },
+    {
+      "id": 4,
+      "topic": "Health",
+      "vi": "Bằng cách đi bộ ba mươi phút mỗi ngày, nhân viên văn phòng có thể cải thiện sức khỏe tim mạch và giảm căng thẳng.",
+      "en": "By walking for thirty minutes every day, office workers can improve their heart health and reduce stress.",
+      "accept": [
+        "By walking thirty minutes every day, office workers can improve heart health and lower stress.",
+        "By walking for 30 minutes a day, office workers can boost their heart health and relieve stress.",
+        "By taking a thirty-minute walk every day, office workers can improve their heart health and reduce stress."
+      ],
+      "hints": [
+        {
+          "en": "walking for thirty minutes every day",
+          "vi": "đi bộ ba mươi phút mỗi ngày"
+        },
+        {
+          "en": "office workers",
+          "vi": "nhân viên văn phòng"
+        },
+        {
+          "en": "improve their heart health",
+          "vi": "cải thiện sức khỏe tim mạch"
+        },
+        {
+          "en": "reduce stress",
+          "vi": "giảm căng thẳng"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Dùng 'for + khoảng thời gian' sau 'walking' để chỉ thời lượng; có thể thay 'every day' bằng 'daily'."
+    },
+    {
+      "id": 5,
+      "topic": "Environment",
+      "vi": "Bằng cách phân loại rác thải sinh hoạt tại nhà, các gia đình sẽ giúp các nhà máy tái chế hoạt động hiệu quả hơn.",
+      "en": "By sorting household waste at home, families will help recycling plants work more efficiently.",
+      "accept": [
+        "By separating household waste at home, families will help recycling centers work more efficiently.",
+        "By sorting household rubbish at home, families will help recycling plants operate more effectively.",
+        "By sorting domestic waste at home, families will help recycling facilities run more efficiently."
+      ],
+      "hints": [
+        {
+          "en": "sorting household waste at home",
+          "vi": "phân loại rác thải sinh hoạt tại nhà"
+        },
+        {
+          "en": "families",
+          "vi": "các gia đình"
+        },
+        {
+          "en": "help recycling plants",
+          "vi": "giúp các nhà máy tái chế"
+        },
+        {
+          "en": "work more efficiently",
+          "vi": "hoạt động hiệu quả hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + will + Vo...",
+      "note": "Dùng 'will + Vo' để nhấn mạnh kết quả chắc chắn trong tương lai; sau 'help + O' có thể dùng 'Vo' trực tiếp ('help recycling plants work')."
+    },
+    {
+      "id": 6,
+      "topic": "Work",
+      "vi": "Bằng cách lập danh sách công việc rõ ràng mỗi sáng, nhân viên có thể quản lý thời gian hiệu quả và tránh trễ hạn.",
+      "en": "By making a clear to-do list every morning, employees can effectively manage their time and avoid missing deadlines.",
+      "accept": [
+        "By creating a clear to-do list every morning, employees can manage their time effectively and avoid missing deadlines.",
+        "By making a clear task list every morning, workers can manage time effectively and avoid missing deadlines.",
+        "By writing a clear to-do list each morning, staff members can effectively manage their time and meet deadlines."
+      ],
+      "hints": [
+        {
+          "en": "making a clear to-do list every morning",
+          "vi": "lập danh sách công việc rõ ràng mỗi sáng"
+        },
+        {
+          "en": "employees",
+          "vi": "nhân viên"
+        },
+        {
+          "en": "effectively manage their time",
+          "vi": "quản lý thời gian hiệu quả"
+        },
+        {
+          "en": "avoid missing deadlines",
+          "vi": "tránh trễ hạn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + adv + Vo...",
+      "note": "Sau 'avoid' luôn dùng V-ing ('avoid missing deadlines'), và trạng từ 'effectively' có thể đặt giữa 'can' và 'Vo'."
+    },
+    {
+      "id": 7,
+      "topic": "Family",
+      "vi": "Bằng cách cùng nhau ăn tối không dùng điện thoại, cha mẹ và con cái có thể trò chuyện cởi mở và xây dựng niềm tin.",
+      "en": "By eating dinner together without phones, parents and children can talk openly and build trust.",
+      "accept": [
+        "By having dinner together without phones, parents and children can talk openly and build trust.",
+        "By eating dinner together without using phones, parents and kids can communicate openly and build trust.",
+        "By sharing dinner together without phones, parents and children can speak openly and strengthen trust."
+      ],
+      "hints": [
+        {
+          "en": "eating dinner together without phones",
+          "vi": "cùng nhau ăn tối không dùng điện thoại"
+        },
+        {
+          "en": "parents and children",
+          "vi": "cha mẹ và con cái"
+        },
+        {
+          "en": "talk openly",
+          "vi": "trò chuyện cởi mở"
+        },
+        {
+          "en": "build trust",
+          "vi": "xây dựng niềm tin"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Dùng 'without + danh từ' ('without phones') để diễn đạt ý 'không dùng / không có cái gì' rất gọn và tự nhiên."
+    },
+    {
+      "id": 8,
+      "topic": "Media",
+      "vi": "Bằng cách kiểm tra tin tức từ nhiều nguồn đáng tin cậy, độc giả có thể tránh bị đánh lừa bởi những câu chuyện giả mạo.",
+      "en": "By checking news from several reliable sources, readers could avoid being misled by fake stories.",
+      "accept": [
+        "By checking news from multiple reliable sources, readers could avoid being misled by fake news.",
+        "By verifying news from several trusted sources, readers could avoid being fooled by fake stories.",
+        "By checking information from several reliable sources, readers can avoid being misled by false stories."
+      ],
+      "hints": [
+        {
+          "en": "checking news from several reliable sources",
+          "vi": "kiểm tra tin tức từ nhiều nguồn đáng tin cậy"
+        },
+        {
+          "en": "readers",
+          "vi": "độc giả"
+        },
+        {
+          "en": "avoid being misled",
+          "vi": "tránh bị đánh lừa"
+        },
+        {
+          "en": "by fake stories",
+          "vi": "bởi những câu chuyện giả mạo"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + could + Vo...",
+      "note": "Dùng 'could' để diễn đạt khả năng một cách nhẹ nhàng, thận trọng; chú ý cấu trúc bị động sau 'avoid': 'avoid being + V3/ed'."
+    },
+    {
+      "id": 9,
+      "topic": "Society",
+      "vi": "Bằng cách tham gia tình nguyện tại các trung tâm cộng đồng địa phương, người dân có thể hỗ trợ người cao tuổi và gặp gỡ hàng xóm mới.",
+      "en": "By volunteering at local community centers, citizens can support elderly people and meet new neighbors.",
+      "accept": [
+        "By volunteering at local community centres, residents can support elderly people and meet new neighbours.",
+        "By doing volunteer work at local community centers, citizens can help older people and meet new neighbors.",
+        "By volunteering at neighborhood community centers, citizens can assist elderly residents and meet new neighbors."
+      ],
+      "hints": [
+        {
+          "en": "volunteering at local community centers",
+          "vi": "tham gia tình nguyện tại các trung tâm cộng đồng địa phương"
+        },
+        {
+          "en": "citizens",
+          "vi": "người dân"
+        },
+        {
+          "en": "support elderly people",
+          "vi": "hỗ trợ người cao tuổi"
+        },
+        {
+          "en": "meet new neighbors",
+          "vi": "gặp gỡ hàng xóm mới"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "'Volunteer' vừa là danh từ vừa là động từ, nên có thể chia thẳng 'By volunteering...' rất gọn và tự nhiên ở mức B2."
+    },
+    {
+      "id": 10,
+      "topic": "Tourism",
+      "vi": "Bằng cách đặt vé máy bay trước vài tháng, khách du lịch có thể tìm được giá tốt hơn và lên kế hoạch chuyến đi dễ dàng hơn.",
+      "en": "By booking flight tickets several months in advance, tourists can find better prices and plan trips more easily.",
+      "accept": [
+        "By booking flights several months in advance, travelers can get better prices and plan their trips more easily.",
+        "By booking plane tickets a few months in advance, tourists can find cheaper prices and organize trips more easily.",
+        "By reserving flight tickets several months ahead, tourists can find better deals and plan trips more easily."
+      ],
+      "hints": [
+        {
+          "en": "booking flight tickets",
+          "vi": "đặt vé máy bay"
+        },
+        {
+          "en": "several months in advance",
+          "vi": "trước vài tháng"
+        },
+        {
+          "en": "tourists",
+          "vi": "khách du lịch"
+        },
+        {
+          "en": "find better prices",
+          "vi": "tìm được giá tốt hơn"
+        },
+        {
+          "en": "plan trips more easily",
+          "vi": "lên kế hoạch chuyến đi dễ dàng hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cụm 'in advance' (trước) đặt ngay sau khoảng thời gian ('several months in advance') là cách diễn đạt chuẩn mực trong chủ đề Tourism."
+    },
+    {
+      "id": 11,
+      "topic": "Urban Life",
+      "vi": "Bằng cách trồng thêm cây xanh dọc theo các con phố đông đúc, chính quyền thành phố có thể làm mát khu vực đô thị và cải thiện chất lượng không khí.",
+      "en": "By planting more trees along busy streets, city authorities can cool urban areas and improve air quality.",
+      "accept": [
+        "By planting more trees along crowded streets, local authorities can cool down urban areas and improve air quality.",
+        "By planting extra trees along busy roads, city governments can cool urban areas and enhance air quality.",
+        "By planting more trees along main streets, city officials can cool urban areas and improve air quality."
+      ],
+      "hints": [
+        {
+          "en": "planting more trees along busy streets",
+          "vi": "trồng thêm cây xanh dọc theo các con phố đông đúc"
+        },
+        {
+          "en": "city authorities",
+          "vi": "chính quyền thành phố"
+        },
+        {
+          "en": "cool urban areas",
+          "vi": "làm mát khu vực đô thị"
+        },
+        {
+          "en": "improve air quality",
+          "vi": "cải thiện chất lượng không khí"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "'Cool' là động từ có nghĩa 'làm mát' ('cool urban areas'); lưu ý chủ ngữ 'city authorities' khớp trực tiếp với hành động 'planting'."
+    },
+    {
+      "id": 12,
+      "topic": "Finance",
+      "vi": "Bằng cách theo dõi các khoản chi tiêu hàng tháng trên ứng dụng điện thoại, người trẻ sẽ nhận ra mình tiêu tiền vào đâu và tiết kiệm được nhiều hơn.",
+      "en": "By tracking monthly expenses on a phone app, young adults will see where their money goes and save more.",
+      "accept": [
+        "By tracking their monthly spending on a mobile app, young people will see where their money goes and save more.",
+        "By recording monthly expenses on a phone app, young adults will notice where they spend money and save more.",
+        "By monitoring monthly expenses with a phone app, young adults will understand where their money goes and save more."
+      ],
+      "hints": [
+        {
+          "en": "tracking monthly expenses",
+          "vi": "theo dõi các khoản chi tiêu hàng tháng"
+        },
+        {
+          "en": "on a phone app",
+          "vi": "trên ứng dụng điện thoại"
+        },
+        {
+          "en": "young adults",
+          "vi": "người trẻ"
+        },
+        {
+          "en": "see where their money goes",
+          "vi": "nhận ra mình tiêu tiền vào đâu"
+        },
+        {
+          "en": "save more",
+          "vi": "tiết kiệm được nhiều hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + will + Vo...",
+      "note": "Trong mệnh đề danh ngữ 'where their money goes', giữ trật tự xuôi (chủ ngữ + động từ), không đảo trợ động từ như câu hỏi."
+    },
+    {
+      "id": 13,
+      "topic": "Culture",
+      "vi": "Bằng cách tham quan bảo tàng và các di tích lịch sử, học sinh có thể hiểu sâu sắc hơn về truyền thống địa phương.",
+      "en": "By visiting museums and historical sites, students can gain a deeper understanding of local traditions.",
+      "accept": [
+        "By visiting museums and historic sites, students can develop a deeper understanding of local traditions.",
+        "By going to museums and historical places, students can understand local traditions more deeply.",
+        "By visiting museums and heritage sites, students can get a better understanding of local traditions."
+      ],
+      "hints": [
+        {
+          "en": "visiting museums and historical sites",
+          "vi": "tham quan bảo tàng và các di tích lịch sử"
+        },
+        {
+          "en": "students",
+          "vi": "học sinh"
+        },
+        {
+          "en": "gain a deeper understanding of",
+          "vi": "hiểu sâu sắc hơn về"
+        },
+        {
+          "en": "local traditions",
+          "vi": "truyền thống địa phương"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cụm 'gain a deeper understanding of + N' là cách diễn đạt ăn điểm B2 rất tốt thay cho cách nói đơn giản 'know more about'."
+    },
+    {
+      "id": 14,
+      "topic": "Youth",
+      "vi": "Bằng cách làm công việc bán thời gian trong kỳ nghỉ hè, thanh thiếu niên có thể học kỹ năng sống thực tế và trở nên tự lập hơn.",
+      "en": "By taking part-time jobs during summer holidays, teenagers can learn practical life skills and become more independent.",
+      "accept": [
+        "By doing part-time jobs during the summer break, teenagers can learn practical life skills and become more independent.",
+        "By working part-time during summer holidays, teens can gain practical life skills and become more independent.",
+        "By taking on part-time jobs over the summer vacation, teenagers can develop practical life skills and grow more independent."
+      ],
+      "hints": [
+        {
+          "en": "taking part-time jobs",
+          "vi": "làm công việc bán thời gian"
+        },
+        {
+          "en": "during summer holidays",
+          "vi": "trong kỳ nghỉ hè"
+        },
+        {
+          "en": "teenagers",
+          "vi": "thanh thiếu niên"
+        },
+        {
+          "en": "learn practical life skills",
+          "vi": "học kỹ năng sống thực tế"
+        },
+        {
+          "en": "become more independent",
+          "vi": "trở nên tự lập hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Ghi nhớ cụm 'become more independent' (trở nên tự lập hơn) và đừng quên dấu gạch nối trong tính từ ghép 'part-time'."
+    },
+    {
+      "id": 15,
+      "topic": "Communication",
+      "vi": "Bằng cách lắng nghe cẩn thận trước khi trả lời, đồng nghiệp có thể tránh những hiểu lầm không đáng có trong các cuộc họp nhóm.",
+      "en": "By listening carefully before replying, colleagues could avoid unnecessary misunderstandings during their team meetings.",
+      "accept": [
+        "By listening carefully before answering, coworkers could avoid unnecessary misunderstandings during team meetings.",
+        "By listening attentively before responding, colleagues could prevent unnecessary misunderstandings in team meetings.",
+        "By listening carefully before replying, colleagues can avoid unnecessary misunderstandings in their team meetings."
+      ],
+      "hints": [
+        {
+          "en": "listening carefully before replying",
+          "vi": "lắng nghe cẩn thận trước khi trả lời"
+        },
+        {
+          "en": "colleagues",
+          "vi": "đồng nghiệp"
+        },
+        {
+          "en": "avoid unnecessary misunderstandings",
+          "vi": "tránh những hiểu lầm không đáng có"
+        },
+        {
+          "en": "during their team meetings",
+          "vi": "trong các cuộc họp nhóm"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + could + Vo...",
+      "note": "Sau giới từ 'before' cũng dùng V-ing ('before replying') khi cùng chủ ngữ với mệnh đề chính."
+    },
+    {
+      "id": 16,
+      "topic": "Economy",
+      "vi": "Bằng cách hỗ trợ các doanh nghiệp địa phương nhỏ, người tiêu dùng có thể tạo thêm việc làm và thúc đẩy nền kinh tế cộng đồng.",
+      "en": "By supporting small local businesses, consumers can create more jobs and boost the community economy.",
+      "accept": [
+        "By supporting small local shops, consumers can create more jobs and strengthen the local economy.",
+        "By backing small local businesses, shoppers can generate more jobs and boost the community economy.",
+        "By buying from small local businesses, consumers can create new jobs and support the community economy."
+      ],
+      "hints": [
+        {
+          "en": "supporting small local businesses",
+          "vi": "hỗ trợ các doanh nghiệp địa phương nhỏ"
+        },
+        {
+          "en": "consumers",
+          "vi": "người tiêu dùng"
+        },
+        {
+          "en": "create more jobs",
+          "vi": "tạo thêm việc làm"
+        },
+        {
+          "en": "boost the community economy",
+          "vi": "thúc đẩy nền kinh tế cộng đồng"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "'Boost the economy' (thúc đẩy nền kinh tế) là collocation chuẩn B2 rất hữu ích cho cả Writing và Speaking."
+    },
+    {
+      "id": 17,
+      "topic": "Food",
+      "vi": "Bằng cách nấu những bữa ăn đơn giản tại nhà vào các ngày trong tuần, sinh viên có thể ăn uống lành mạnh hơn và cắt giảm chi phí ăn uống.",
+      "en": "By cooking simple meals at home on weekdays, students can eat more healthily and cut down on food costs.",
+      "accept": [
+        "By cooking simple meals at home during the week, students can eat healthier and cut food costs.",
+        "By preparing simple home-cooked meals on weekdays, students can eat more healthily and reduce food expenses.",
+        "By making simple meals at home on weekdays, students can have a healthier diet and save on food costs."
+      ],
+      "hints": [
+        {
+          "en": "cooking simple meals at home",
+          "vi": "nấu những bữa ăn đơn giản tại nhà"
+        },
+        {
+          "en": "on weekdays",
+          "vi": "vào các ngày trong tuần"
+        },
+        {
+          "en": "students",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "eat more healthily",
+          "vi": "ăn uống lành mạnh hơn"
+        },
+        {
+          "en": "cut down on food costs",
+          "vi": "cắt giảm chi phí ăn uống"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cụm động từ 'cut down on + N' (cắt giảm cái gì) và trạng từ 'healthily' bổ nghĩa cho 'eat' giúp câu tự nhiên, đúng ngữ pháp."
+    },
+    {
+      "id": 18,
+      "topic": "Lifestyle",
+      "vi": "Bằng cách tắt màn hình một giờ trước khi đi ngủ, mọi người có thể dễ dàng đi vào giấc ngủ nhanh hơn và thức dậy sảng khoái.",
+      "en": "By turning off screens an hour before bed, people can easily fall asleep faster and wake up refreshed.",
+      "accept": [
+        "By switching off screens an hour before bedtime, people can easily fall asleep faster and wake up feeling refreshed.",
+        "By turning off their screens one hour before sleep, people can fall asleep more easily and wake up refreshed.",
+        "By avoiding screens an hour before going to bed, people can easily fall asleep quicker and wake up refreshed."
+      ],
+      "hints": [
+        {
+          "en": "turning off screens",
+          "vi": "tắt màn hình"
+        },
+        {
+          "en": "an hour before bed",
+          "vi": "một giờ trước khi đi ngủ"
+        },
+        {
+          "en": "people",
+          "vi": "mọi người"
+        },
+        {
+          "en": "easily fall asleep faster",
+          "vi": "dễ dàng đi vào giấc ngủ nhanh hơn"
+        },
+        {
+          "en": "wake up refreshed",
+          "vi": "thức dậy sảng khoái"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + adv + Vo...",
+      "note": "Cụm 'wake up + adj' ('wake up refreshed') diễn tả trạng thái khi thức dậy; đặt 'easily' ngay sau 'can' để nhấn mạnh mức độ dễ dàng."
+    },
+    {
+      "id": 19,
+      "topic": "Transport",
+      "vi": "Bằng cách mở rộng làn đường dành cho xe đạp trên toàn thành phố, chính quyền sẽ khuyến khích nhiều người đi làm bằng xe đạp hơn.",
+      "en": "By expanding bike lanes across the city, the government will encourage more people to cycle to work.",
+      "accept": [
+        "By building more bike lanes across the city, the government will encourage more residents to bike to work.",
+        "By expanding cycling lanes throughout the city, authorities will encourage more people to ride bicycles to work.",
+        "By adding more bicycle lanes across the city, the government will motivate more commuters to cycle to work."
+      ],
+      "hints": [
+        {
+          "en": "expanding bike lanes across the city",
+          "vi": "mở rộng làn đường dành cho xe đạp trên toàn thành phố"
+        },
+        {
+          "en": "the government",
+          "vi": "chính quyền"
+        },
+        {
+          "en": "encourage more people",
+          "vi": "khuyến khích nhiều người"
+        },
+        {
+          "en": "to cycle to work",
+          "vi": "đi làm bằng xe đạp"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + will + Vo...",
+      "note": "Nhớ cấu trúc 'encourage + sb + to Vo' (khuyến khích ai làm gì); 'cycle to work' ngắn gọn hơn 'go to work by bike'."
+    },
+    {
+      "id": 20,
+      "topic": "Education",
+      "vi": "Bằng cách luyện nói tiếng Anh với bạn học mỗi ngày, người học có thể cải thiện phát âm và xây dựng sự tự tin.",
+      "en": "By practicing spoken English with classmates every day, learners can improve their pronunciation and build confidence.",
+      "accept": [
+        "By practising speaking English with classmates daily, learners can improve pronunciation and gain confidence.",
+        "By practicing speaking English with classmates every day, students can improve their pronunciation and build confidence.",
+        "By speaking English with classmates every day, learners can sharpen their pronunciation and feel more confident."
+      ],
+      "hints": [
+        {
+          "en": "practicing spoken English with classmates",
+          "vi": "luyện nói tiếng Anh với bạn học"
+        },
+        {
+          "en": "every day",
+          "vi": "mỗi ngày"
+        },
+        {
+          "en": "learners",
+          "vi": "người học"
+        },
+        {
+          "en": "improve their pronunciation",
+          "vi": "cải thiện phát âm"
+        },
+        {
+          "en": "build confidence",
+          "vi": "xây dựng sự tự tin"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Có thể dùng 'practicing spoken English' hoặc 'practicing speaking English' (sau 'practice' luôn là danh từ hoặc V-ing)."
+    },
+    {
+      "id": 21,
+      "topic": "Technology",
+      "vi": "Bằng cách sử dụng các ứng dụng học tập trực tuyến, học sinh ở vùng sâu vùng xa có thể tiếp cận các bài giảng chất lượng cao miễn phí.",
+      "en": "By using online learning apps, students in remote areas can access high-quality lessons for free.",
+      "accept": [
+        "By using online study apps, students in rural areas can access high-quality lessons free of charge.",
+        "By using digital learning applications, students in remote regions can get access to quality lessons for free.",
+        "By using online education apps, students in remote areas can reach high-quality classes for free."
+      ],
+      "hints": [
+        {
+          "en": "using online learning apps",
+          "vi": "sử dụng các ứng dụng học tập trực tuyến"
+        },
+        {
+          "en": "students in remote areas",
+          "vi": "học sinh ở vùng sâu vùng xa"
+        },
+        {
+          "en": "access high-quality lessons",
+          "vi": "tiếp cận các bài giảng chất lượng cao"
+        },
+        {
+          "en": "for free",
+          "vi": "miễn phí"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Động từ 'access' đi trực tiếp với tân ngữ, không thêm giới từ 'to' ('access high-quality lessons'; chỉ dùng 'to' với danh từ 'access to')."
+    },
+    {
+      "id": 22,
+      "topic": "Health",
+      "vi": "Bằng cách uống đủ nước suốt cả ngày, mọi người có thể ngăn ngừa đau đầu và duy trì sự tập trung tốt hơn.",
+      "en": "By drinking enough water throughout the day, people could prevent headaches and stay focused better.",
+      "accept": [
+        "By drinking enough water all day, people could prevent headaches and maintain better focus.",
+        "By staying hydrated throughout the day, people could avoid headaches and keep their concentration better.",
+        "By drinking plenty of water during the day, people can prevent headaches and stay focused longer."
+      ],
+      "hints": [
+        {
+          "en": "drinking enough water",
+          "vi": "uống đủ nước"
+        },
+        {
+          "en": "throughout the day",
+          "vi": "suốt cả ngày"
+        },
+        {
+          "en": "people",
+          "vi": "mọi người"
+        },
+        {
+          "en": "prevent headaches",
+          "vi": "ngăn ngừa đau đầu"
+        },
+        {
+          "en": "stay focused better",
+          "vi": "duy trì sự tập trung tốt hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + could + Vo...",
+      "note": "Cụm 'stay focused' (giữ tập trung) dùng tính từ 'focused' sau 'stay'; giới từ 'throughout' nhấn mạnh xuyên suốt cả ngày."
+    },
+    {
+      "id": 23,
+      "topic": "Environment",
+      "vi": "Bằng cách mang theo túi tái sử dụng khi đi siêu thị, người mua sắm có thể cắt giảm đáng kể rác thải nhựa dùng một lần.",
+      "en": "By bringing reusable bags to the supermarket, shoppers can significantly reduce single-use plastic waste.",
+      "accept": [
+        "By bringing reusable bags to the supermarket, shoppers can greatly cut down on single-use plastic waste.",
+        "By taking reusable bags when shopping at the supermarket, customers can significantly reduce single-use plastic waste.",
+        "By carrying reusable bags to the supermarket, shoppers can reduce single-use plastic waste significantly."
+      ],
+      "hints": [
+        {
+          "en": "bringing reusable bags to the supermarket",
+          "vi": "mang theo túi tái sử dụng khi đi siêu thị"
+        },
+        {
+          "en": "shoppers",
+          "vi": "người mua sắm"
+        },
+        {
+          "en": "significantly reduce",
+          "vi": "cắt giảm đáng kể"
+        },
+        {
+          "en": "single-use plastic waste",
+          "vi": "rác thải nhựa dùng một lần"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + adv + Vo...",
+      "note": "'Single-use plastic waste' (rác thải nhựa dùng một lần) là cụm từ vựng B2 ghi điểm cao trong chủ đề Environment."
+    },
+    {
+      "id": 24,
+      "topic": "Work",
+      "vi": "Bằng cách cho phép giờ làm việc linh hoạt, các công ty có thể thu hút nhân tài và giảm tình trạng kiệt sức ở nhân viên.",
+      "en": "By offering flexible working hours, companies can attract skilled workers and reduce employee burnout.",
+      "accept": [
+        "By allowing flexible working hours, companies can attract talented staff and lower employee burnout.",
+        "By providing flexible work schedules, businesses can attract skilled employees and reduce staff burnout.",
+        "By offering flexible hours, employers can attract talented workers and prevent employee burnout."
+      ],
+      "hints": [
+        {
+          "en": "offering flexible working hours",
+          "vi": "cho phép giờ làm việc linh hoạt"
+        },
+        {
+          "en": "companies",
+          "vi": "các công ty"
+        },
+        {
+          "en": "attract skilled workers",
+          "vi": "thu hút nhân tài"
+        },
+        {
+          "en": "reduce employee burnout",
+          "vi": "giảm tình trạng kiệt sức ở nhân viên"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "'Employee burnout' (tình trạng kiệt sức ở nhân viên) và 'flexible working hours' là hai cụm từ rất hay gặp trong chủ đề Work."
+    },
+    {
+      "id": 25,
+      "topic": "Family",
+      "vi": "Bằng cách chia sẻ việc nhà một cách công bằng, các thành viên trong gia đình có thể giảm mâu thuẫn và có thêm thời gian nghỉ ngơi.",
+      "en": "By sharing household chores fairly, family members can reduce conflicts and have more time to rest.",
+      "accept": [
+        "By dividing household chores fairly, family members can reduce arguments and have more time to relax.",
+        "By sharing housework fairly, family members can avoid conflicts and enjoy more free time.",
+        "By splitting household duties fairly, family members can lessen conflicts and get more time to rest."
+      ],
+      "hints": [
+        {
+          "en": "sharing household chores fairly",
+          "vi": "chia sẻ việc nhà một cách công bằng"
+        },
+        {
+          "en": "family members",
+          "vi": "các thành viên trong gia đình"
+        },
+        {
+          "en": "reduce conflicts",
+          "vi": "giảm mâu thuẫn"
+        },
+        {
+          "en": "have more time to rest",
+          "vi": "có thêm thời gian nghỉ ngơi"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Dùng 'household chores' (đếm được, số nhiều) hoặc 'housework' (không đếm được); sau 'time' dùng 'to Vo' ('time to rest')."
+    },
+    {
+      "id": 26,
+      "topic": "Media",
+      "vi": "Bằng cách giới hạn thời gian lướt mạng xã hội xuống ba mươi phút mỗi ngày, học sinh sẽ có nhiều thời gian hơn cho việc đọc sách và học tập.",
+      "en": "By limiting social media use to thirty minutes daily, students will have more time for reading and studying.",
+      "accept": [
+        "By limiting social media time to thirty minutes a day, students will have more time to read and study.",
+        "By restricting social media use to 30 minutes per day, students will gain more time for reading and studying.",
+        "By keeping social media use under thirty minutes daily, students will have extra time for reading and studying."
+      ],
+      "hints": [
+        {
+          "en": "limiting social media use",
+          "vi": "giới hạn thời gian lướt mạng xã hội"
+        },
+        {
+          "en": "to thirty minutes daily",
+          "vi": "xuống ba mươi phút mỗi ngày"
+        },
+        {
+          "en": "students",
+          "vi": "học sinh"
+        },
+        {
+          "en": "have more time for",
+          "vi": "có nhiều thời gian hơn cho"
+        },
+        {
+          "en": "reading and studying",
+          "vi": "việc đọc sách và học tập"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + will + Vo...",
+      "note": "Cấu trúc 'limit sth to + mức giới hạn' ('limit social media use to thirty minutes') dùng giới từ 'to', không dùng 'until'."
+    },
+    {
+      "id": 27,
+      "topic": "Society",
+      "vi": "Bằng cách đầu tư nhiều hơn vào các thư viện công cộng miễn phí, thành phố có thể khuyến khích thói quen đọc sách ở mọi lứa tuổi.",
+      "en": "By investing more in free public libraries, cities can encourage reading habits among people of all ages.",
+      "accept": [
+        "By investing more money in free public libraries, cities can promote reading habits for people of all ages.",
+        "By putting more funding into free public libraries, local governments can encourage reading habits across all age groups.",
+        "By spending more on free public libraries, cities can support reading habits among residents of all ages."
+      ],
+      "hints": [
+        {
+          "en": "investing more in",
+          "vi": "đầu tư nhiều hơn vào"
+        },
+        {
+          "en": "free public libraries",
+          "vi": "các thư viện công cộng miễn phí"
+        },
+        {
+          "en": "cities",
+          "vi": "thành phố"
+        },
+        {
+          "en": "encourage reading habits",
+          "vi": "khuyến khích thói quen đọc sách"
+        },
+        {
+          "en": "among people of all ages",
+          "vi": "ở mọi lứa tuổi"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Động từ 'invest' luôn đi với giới từ 'in' ('invest in sth'); cụm 'people of all ages' rất tự nhiên để chỉ 'mọi lứa tuổi'."
+    },
+    {
+      "id": 28,
+      "topic": "Tourism",
+      "vi": "Bằng cách tôn trọng phong tục địa phương và giữ sạch điểm tham quan, du khách có thể giúp bảo tồn các địa danh văn hóa.",
+      "en": "By respecting local customs and keeping attractions clean, visitors can help preserve cultural landmarks.",
+      "accept": [
+        "By respecting local traditions and keeping tourist sites clean, travelers can help preserve cultural landmarks.",
+        "By following local customs and keeping attractions clean, tourists can help protect cultural heritage sites.",
+        "By showing respect for local customs and keeping sights clean, visitors can help maintain cultural landmarks."
+      ],
+      "hints": [
+        {
+          "en": "respecting local customs",
+          "vi": "tôn trọng phong tục địa phương"
+        },
+        {
+          "en": "keeping attractions clean",
+          "vi": "giữ sạch điểm tham quan"
+        },
+        {
+          "en": "visitors",
+          "vi": "du khách"
+        },
+        {
+          "en": "help preserve cultural landmarks",
+          "vi": "giúp bảo tồn các địa danh văn hóa"
+        }
+      ],
+      "structureCue": "By + V-ing and V-ing..., S + can + Vo...",
+      "note": "Khi nối hai hành động sau 'By', cả hai đều chia V-ing song song ('By respecting... and keeping...'); dùng 'keep + O + adj' ('keep attractions clean')."
+    },
+    {
+      "id": 29,
+      "topic": "Urban Life",
+      "vi": "Bằng cách xây dựng thêm nhà ở giá phải chăng gần các ga tàu, các nhà quy hoạch có thể giảm áp lực giao thông vào giờ cao điểm.",
+      "en": "By building more affordable housing near train stations, urban planners could reduce rush-hour traffic pressure.",
+      "accept": [
+        "By constructing more affordable housing near train stations, city planners could lower traffic pressure during rush hour.",
+        "By developing more affordable homes close to train stations, urban planners could ease rush-hour traffic.",
+        "By building affordable housing near railway stations, urban planners can reduce traffic congestion during peak hours."
+      ],
+      "hints": [
+        {
+          "en": "building more affordable housing",
+          "vi": "xây dựng thêm nhà ở giá phải chăng"
+        },
+        {
+          "en": "near train stations",
+          "vi": "gần các ga tàu"
+        },
+        {
+          "en": "urban planners",
+          "vi": "các nhà quy hoạch"
+        },
+        {
+          "en": "reduce rush-hour traffic pressure",
+          "vi": "giảm áp lực giao thông vào giờ cao điểm"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + could + Vo...",
+      "note": "'Housing' là danh từ không đếm được (không thêm 's'); dùng tính từ ghép 'rush-hour' trước 'traffic pressure' giúp câu gọn gàng."
+    },
+    {
+      "id": 30,
+      "topic": "Finance",
+      "vi": "Bằng cách so sánh giá trước khi mua sắm trực tuyến, khách hàng có thể tránh chi tiêu quá mức và tìm được ưu đãi tốt.",
+      "en": "By comparing prices before shopping online, customers can avoid overspending and find good deals.",
+      "accept": [
+        "By comparing prices before buying online, shoppers can avoid spending too much and find great deals.",
+        "By checking prices before shopping online, consumers can prevent overspending and get good bargains.",
+        "By comparing prices before making online purchases, customers can avoid overspending and find better deals."
+      ],
+      "hints": [
+        {
+          "en": "comparing prices before shopping online",
+          "vi": "so sánh giá trước khi mua sắm trực tuyến"
+        },
+        {
+          "en": "customers",
+          "vi": "khách hàng"
+        },
+        {
+          "en": "avoid overspending",
+          "vi": "tránh chi tiêu quá mức"
+        },
+        {
+          "en": "find good deals",
+          "vi": "tìm được ưu đãi tốt"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "'Overspend' (chi tiêu quá mức) khi đứng sau 'avoid' chuyển thành V-ing ('avoid overspending'); tương tự dùng V-ing sau 'before'."
+    },
+    {
+      "id": 31,
+      "topic": "Culture",
+      "vi": "Bằng cách tổ chức các lễ hội ẩm thực truyền thống hàng năm, cộng đồng có thể gìn giữ công thức gia truyền và thu hút du khách.",
+      "en": "By organizing annual traditional food festivals, communities can keep family recipes alive and attract tourists.",
+      "accept": [
+        "By holding traditional food festivals every year, communities can preserve family recipes and attract visitors.",
+        "By organizing yearly traditional food festivals, local communities can pass down family recipes and draw tourists.",
+        "By hosting annual traditional food festivals, communities can keep traditional recipes alive and welcome tourists."
+      ],
+      "hints": [
+        {
+          "en": "organizing annual traditional food festivals",
+          "vi": "tổ chức các lễ hội ẩm thực truyền thống hàng năm"
+        },
+        {
+          "en": "communities",
+          "vi": "cộng đồng"
+        },
+        {
+          "en": "keep family recipes alive",
+          "vi": "gìn giữ công thức gia truyền"
+        },
+        {
+          "en": "attract tourists",
+          "vi": "thu hút du khách"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cụm 'keep sth alive' (giữ gìn cái gì không bị mai một) rất tự nhiên và giàu sức biểu đạt khi nói về văn hóa và truyền thống."
+    },
+    {
+      "id": 32,
+      "topic": "Youth",
+      "vi": "Bằng cách tham gia các câu lạc bộ thể thao ở trường, thanh thiếu niên sẽ giữ dáng tốt hơn và kết bạn mới ngoài lớp học.",
+      "en": "By joining school sports clubs, teenagers will stay in better shape and make new friends outside class.",
+      "accept": [
+        "By joining sports clubs at school, teenagers will keep fit better and make new friends outside the classroom.",
+        "By taking part in school sports clubs, teens will stay healthier and make new friends outside class.",
+        "By participating in school sports clubs, young people will stay in good shape and meet new friends outside class."
+      ],
+      "hints": [
+        {
+          "en": "joining school sports clubs",
+          "vi": "tham gia các câu lạc bộ thể thao ở trường"
+        },
+        {
+          "en": "teenagers",
+          "vi": "thanh thiếu niên"
+        },
+        {
+          "en": "stay in better shape",
+          "vi": "giữ dáng tốt hơn"
+        },
+        {
+          "en": "make new friends outside class",
+          "vi": "kết bạn mới ngoài lớp học"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + will + Vo...",
+      "note": "Động từ 'join' đi trực tiếp với danh từ câu lạc bộ ('join school sports clubs'), không thêm giới từ 'in'."
+    },
+    {
+      "id": 33,
+      "topic": "Communication",
+      "vi": "Bằng cách sử dụng ngôn ngữ đơn giản và rõ ràng trong email công việc, nhân viên có thể tiết kiệm thời gian và nhận phản hồi nhanh hơn.",
+      "en": "By using simple and clear language in work emails, employees can save time and get faster replies.",
+      "accept": [
+        "By using clear and simple language in work emails, staff can save time and receive quicker responses.",
+        "By writing simple, clear work emails, employees can save time and get faster responses.",
+        "By using plain and clear language in business emails, workers can save time and receive faster replies."
+      ],
+      "hints": [
+        {
+          "en": "using simple and clear language",
+          "vi": "sử dụng ngôn ngữ đơn giản và rõ ràng"
+        },
+        {
+          "en": "in work emails",
+          "vi": "trong email công việc"
+        },
+        {
+          "en": "employees",
+          "vi": "nhân viên"
+        },
+        {
+          "en": "save time",
+          "vi": "tiết kiệm thời gian"
+        },
+        {
+          "en": "get faster replies",
+          "vi": "nhận phản hồi nhanh hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "'Language' ở nghĩa chung (ngôn từ) là danh từ không đếm được, không dùng 'a language' trong cụm này."
+    },
+    {
+      "id": 34,
+      "topic": "Economy",
+      "vi": "Bằng cách đào tạo công nhân các kỹ năng số mới, các doanh nghiệp có thể tăng năng suất và cạnh tranh trên thị trường toàn cầu.",
+      "en": "By training workers in new digital skills, businesses can increase productivity and compete in global markets.",
+      "accept": [
+        "By training employees in new digital skills, companies can boost productivity and compete in the global market.",
+        "By teaching workers new digital skills, businesses can raise productivity and stay competitive globally.",
+        "By equipping workers with new digital skills, firms can improve productivity and compete in international markets."
+      ],
+      "hints": [
+        {
+          "en": "training workers in new digital skills",
+          "vi": "đào tạo công nhân các kỹ năng số mới"
+        },
+        {
+          "en": "businesses",
+          "vi": "các doanh nghiệp"
+        },
+        {
+          "en": "increase productivity",
+          "vi": "tăng năng suất"
+        },
+        {
+          "en": "compete in global markets",
+          "vi": "cạnh tranh trên thị trường toàn cầu"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cấu trúc 'train sb in sth' (đào tạo ai về kỹ năng/lĩnh vực nào đó) rất chính xác và trang trọng cho chủ đề Economy."
+    },
+    {
+      "id": 35,
+      "topic": "Food",
+      "vi": "Bằng cách đọc kỹ nhãn thực phẩm trước khi mua, các bậc phụ huynh sẽ chọn được bữa ăn nhẹ lành mạnh hơn cho con mình.",
+      "en": "By reading food labels carefully before buying, parents will choose healthier snacks for their children.",
+      "accept": [
+        "By carefully reading food labels before shopping, parents will pick healthier snacks for their kids.",
+        "By checking food labels closely before buying, parents will select healthier snacks for their children.",
+        "By reading nutrition labels carefully before purchasing, parents will choose healthier snacks for their children."
+      ],
+      "hints": [
+        {
+          "en": "reading food labels carefully",
+          "vi": "đọc kỹ nhãn thực phẩm"
+        },
+        {
+          "en": "before buying",
+          "vi": "trước khi mua"
+        },
+        {
+          "en": "parents",
+          "vi": "các bậc phụ huynh"
+        },
+        {
+          "en": "choose healthier snacks",
+          "vi": "chọn được bữa ăn nhẹ lành mạnh hơn"
+        },
+        {
+          "en": "for their children",
+          "vi": "cho con mình"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + will + Vo...",
+      "note": "So sánh hơn của tính từ 2 âm tiết tận cùng bằng '-y' ('healthy') đổi '-y' thành '-ier' ('healthier')."
+    },
+    {
+      "id": 36,
+      "topic": "Lifestyle",
+      "vi": "Bằng cách dành hai mươi phút mỗi cuối tuần để dọn dẹp phòng, người bận rộn có thể giữ không gian sống gọn gàng và cảm thấy bình tĩnh hơn.",
+      "en": "By spending twenty minutes cleaning their room every weekend, busy people can keep their living space tidy and feel calmer.",
+      "accept": [
+        "By spending 20 minutes tidying their room each weekend, busy people can keep their living space neat and feel calmer.",
+        "By taking twenty minutes every weekend to clean their room, busy people can keep their space tidy and feel more relaxed.",
+        "By spending twenty minutes cleaning up every weekend, busy people can maintain a tidy living space and feel calmer."
+      ],
+      "hints": [
+        {
+          "en": "spending twenty minutes cleaning their room",
+          "vi": "dành hai mươi phút dọn dẹp phòng"
+        },
+        {
+          "en": "every weekend",
+          "vi": "mỗi cuối tuần"
+        },
+        {
+          "en": "busy people",
+          "vi": "người bận rộn"
+        },
+        {
+          "en": "keep their living space tidy",
+          "vi": "giữ không gian sống gọn gàng"
+        },
+        {
+          "en": "feel calmer",
+          "vi": "cảm thấy bình tĩnh hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Nhớ cấu trúc 'spend + thời gian + V-ing' ('spending twenty minutes cleaning'), không dùng 'to Vo' sau 'spend'."
+    },
+    {
+      "id": 37,
+      "topic": "Transport",
+      "vi": "Bằng cách đi chung xe với đồng nghiệp sống gần nhà, người đi làm có thể chia sẻ chi phí nhiên liệu và giảm tắc đường.",
+      "en": "By sharing rides with coworkers who live nearby, commuters could split fuel costs and reduce traffic jams.",
+      "accept": [
+        "By carpooling with colleagues who live nearby, commuters could share fuel costs and reduce traffic jams.",
+        "By sharing a car with coworkers living nearby, commuters could divide gas costs and ease traffic congestion.",
+        "By sharing rides with colleagues who live close by, commuters can split petrol costs and cut traffic jams."
+      ],
+      "hints": [
+        {
+          "en": "sharing rides with coworkers",
+          "vi": "đi chung xe với đồng nghiệp"
+        },
+        {
+          "en": "who live nearby",
+          "vi": "sống gần nhà"
+        },
+        {
+          "en": "commuters",
+          "vi": "người đi làm"
+        },
+        {
+          "en": "split fuel costs",
+          "vi": "chia sẻ chi phí nhiên liệu"
+        },
+        {
+          "en": "reduce traffic jams",
+          "vi": "giảm tắc đường"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + could + Vo...",
+      "note": "'Commuters' (người đi làm/đi học hằng ngày bằng phương tiện) và 'split fuel costs' (chia tiền xăng) là từ vựng rất tự nhiên ở chủ đề Transport."
+    },
+    {
+      "id": 38,
+      "topic": "Education",
+      "vi": "Bằng cách kết hợp bài tập nhóm với các dự án thực tế, giáo viên có thể giúp học sinh phát triển kỹ năng giải quyết vấn đề.",
+      "en": "By combining group work with practical projects, teachers can help students develop problem-solving skills.",
+      "accept": [
+        "By combining teamwork with practical projects, teachers can help students build problem-solving skills.",
+        "By mixing group activities with real-life projects, teachers can help students develop problem-solving skills.",
+        "By pairing group work with hands-on projects, teachers can assist students in developing problem-solving skills."
+      ],
+      "hints": [
+        {
+          "en": "combining group work with practical projects",
+          "vi": "kết hợp bài tập nhóm với các dự án thực tế"
+        },
+        {
+          "en": "teachers",
+          "vi": "giáo viên"
+        },
+        {
+          "en": "help students develop",
+          "vi": "giúp học sinh phát triển"
+        },
+        {
+          "en": "problem-solving skills",
+          "vi": "kỹ năng giải quyết vấn đề"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cụm 'combine A with B' (kết hợp A với B) đi với giới từ 'with'; tính từ ghép 'problem-solving' luôn có dấu gạch nối trước danh từ."
+    },
+    {
+      "id": 39,
+      "topic": "Technology",
+      "vi": "Bằng cách sao lưu các tệp quan trọng lên dịch vụ lưu trữ đám mây, người lao động có thể tránh mất dữ liệu khi máy tính gặp sự cố.",
+      "en": "By backing up important files to cloud storage, workers can avoid losing data when computers crash.",
+      "accept": [
+        "By backing up important files on cloud storage, employees can avoid losing data if their computers crash.",
+        "By saving important files to cloud storage, workers can prevent data loss when computers break down.",
+        "By backing up key documents to the cloud, workers can avoid losing their data when computers fail."
+      ],
+      "hints": [
+        {
+          "en": "backing up important files",
+          "vi": "sao lưu các tệp quan trọng"
+        },
+        {
+          "en": "to cloud storage",
+          "vi": "lên dịch vụ lưu trữ đám mây"
+        },
+        {
+          "en": "workers",
+          "vi": "người lao động"
+        },
+        {
+          "en": "avoid losing data",
+          "vi": "tránh mất dữ liệu"
+        },
+        {
+          "en": "when computers crash",
+          "vi": "khi máy tính gặp sự cố"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + can + Vo...",
+      "note": "Cụm động từ 'back up' (sao lưu dữ liệu) đổi thành 'backing up' sau 'By', và 'crash' là từ chuẩn chỉ máy tính bị treo/hỏng đột ngột."
+    },
+    {
+      "id": 40,
+      "topic": "Health",
+      "vi": "Bằng cách đi khám sức khỏe định kỳ mỗi năm một lần, người trưởng thành sẽ phát hiện sớm các vấn đề y tế và điều trị hiệu quả hơn.",
+      "en": "By getting regular health check-ups once a year, adults will detect medical problems early and treat them more effectively.",
+      "accept": [
+        "By having regular health checkups once a year, adults will catch medical issues early and treat them more effectively.",
+        "By going for regular medical check-ups every year, adults will spot health problems early and treat them more effectively.",
+        "By getting an annual health check-up, adults will discover medical problems early and treat them better."
+      ],
+      "hints": [
+        {
+          "en": "getting regular health check-ups",
+          "vi": "đi khám sức khỏe định kỳ"
+        },
+        {
+          "en": "once a year",
+          "vi": "mỗi năm một lần"
+        },
+        {
+          "en": "adults",
+          "vi": "người trưởng thành"
+        },
+        {
+          "en": "detect medical problems early",
+          "vi": "phát hiện sớm các vấn đề y tế"
+        },
+        {
+          "en": "treat them more effectively",
+          "vi": "điều trị hiệu quả hơn"
+        }
+      ],
+      "structureCue": "By + V-ing..., S + will + Vo...",
+      "note": "Dùng 'detect medical problems early' (phát hiện sớm vấn đề y tế) kèm đại từ 'them' ở vế sau để tránh lặp từ."
+    }
+  ]
 }
 );

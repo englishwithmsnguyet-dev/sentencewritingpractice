@@ -699,7 +699,8 @@
     if (/^N$/i.test(clean)) return { cls: 'fb-verb', role: 'Danh từ' };
     if (/^difficulty$/i.test(clean)) return { cls: 'fb-obj', role: 'Danh từ' };
     if (/^N \/ V-ing \/ the fact/i.test(clean)) return { cls: 'fb-obj', role: 'Danh từ / V-ing / Mệnh đề' };
-    if (/^(a chance|a chance \/ an opportunity)$/i.test(clean)) return { cls: 'fb-obj', role: 'Cụm danh từ' };
+    if (/^(a chance|a chance \/ an opportunity|the ability)$/i.test(clean)) return { cls: 'fb-obj', role: 'Cụm danh từ' };
+    if (/^access to$/i.test(clean)) return { cls: 'fb-obj', role: 'Danh từ + Giới từ' };
     if (/^a (positive|negative|positive \/ negative) impact on$/i.test(clean)) return { cls: 'fb-obj', role: 'Cụm danh từ + Giới từ' };
 
     // 4. Tính từ / So sánh
@@ -710,10 +711,10 @@
 
     // 5. Động từ chính & Cụm động từ chính
     if (/^be$/i.test(clean)) return { cls: 'fb-key', role: 'Động từ to be' };
-    if (/^(help\(s\)|allow\(s\)|give\(s\)|have \/ has|spend\(s\)|prefer\(s\)|make\(s\)|avoid\(s\)|encourage\(s\)|prevent\(s\)|enable\(s\)|provide\(s\)|cause\(s\)|struggle\(s\)|require\(s\)|encourage \/ advise \/ motivate|prevent \/ stop \/ discourage)$/i.test(clean)) {
+    if (/^(help\(s\)|allow\(s\)|give\(s\)|have \/ has|spend\(s\)|prefer\(s\)|make\(s\)|avoid\(s\)|fail\(s\)|encourage\(s\)|prevent\(s\)|enable\(s\)|provide\(s\)|cause\(s\)|struggle\(s\)|require\(s\)|encourage \/ advise \/ motivate|prevent \/ stop \/ discourage)$/i.test(clean)) {
       return { cls: 'fb-key', role: 'Động từ chính' };
     }
-    if (/^(find\(s\) it|make\(s\) it easier|make\(s\) it difficult|lead\(s\) to|contribute\(s\) to|tend\(s\) to|take\(s\) advantage of|play\(s\) an important)/i.test(clean)) {
+    if (/^(find\(s\) it|make\(s\) it easier|make\(s\) it difficult|make\(s\) it possible|lead\(s\) to|contribute\(s\) to|tend\(s\) to|take\(s\) advantage of|play\(s\) an important)/i.test(clean)) {
       return { cls: 'fb-key', role: 'Cụm động từ chính' };
     }
 
@@ -721,7 +722,7 @@
     if (/^Aux$/i.test(clean)) return { cls: 'fb-link', role: 'Trợ động từ' };
     if (/^(can|will|should|would|should \/ can|would \/ could)$/i.test(clean)) return { cls: 'fb-link', role: 'Động từ khuyết thiếu' };
     if (/^(If|Although|Not only|but also|so that|While|While \/ Whereas|that|the fact that)$/i.test(clean)) return { cls: 'fb-link', role: 'Liên từ' };
-    if (/^(Despite|Despite \/ In spite of|Instead of|Compared to|Compared to\/with|from|on|to|with)$/i.test(clean)) return { cls: 'fb-link', role: 'Giới từ' };
+    if (/^(By|Despite|Despite \/ In spite of|Instead of|Compared to|Compared to\/with|from|on|to|with)$/i.test(clean)) return { cls: 'fb-link', role: 'Giới từ' };
     if (/^which$/i.test(clean)) return { cls: 'fb-link', role: 'Đại từ quan hệ' };
     if (/^but S$/i.test(clean)) return { cls: 'fb-link', role: 'Liên từ + Chủ ngữ' };
     if (/^(also|too)$/i.test(clean)) return { cls: 'fb-link', role: 'Trạng từ' };
