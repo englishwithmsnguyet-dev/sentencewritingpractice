@@ -28,8 +28,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Các khóa học trực tuyến tạo điều kiện cho người đi làm học thêm kỹ năng mới theo lịch trình linh hoạt.",
-    "en": "Online courses enable working adults to learn new skills on a flexible schedule."
+    "vi": "Các ứng dụng dịch thuật hiện đại tạo điều kiện cho du khách giao tiếp dễ dàng hơn khi đi nước ngoài.",
+    "en": "Modern translation apps enable travelers to communicate more easily when visiting foreign countries."
   },
   "mistake": {
     "wrong": "The internet enables people work from home easily.",
@@ -1362,8 +1362,8 @@ window.SENTENCE_DATA.B2.push(
   ],
   "synonymNote": "Có thể thay **an important** bằng **a crucial / a vital / a key / an essential** để nâng cấp từ vựng B2.",
   "example": {
-    "vi": "Giáo viên đóng vai trò thiết yếu trong việc truyền cảm hứng cho học sinh và giúp các em phát triển tư duy phản biện.",
-    "en": "Teachers play a vital role in inspiring students and helping them develop critical thinking skills."
+    "vi": "Thư viện địa phương đóng vai trò quan trọng trong việc nuôi dưỡng thói quen đọc sách cho trẻ nhỏ.",
+    "en": "Local libraries play an important role in building lifelong reading habits among young children."
   },
   "mistake": {
     "wrong": "Education plays an important role to reduce poverty.",
@@ -2627,8 +2627,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Thảo luận nhóm trong lớp học góp phần đáng kể vào việc cải thiện kỹ năng giao tiếp và tư duy phản biện của học sinh.",
-    "en": "Group discussions in the classroom contribute significantly to improving students' communication and critical thinking skills."
+    "vi": "Đầu tư vào năng lượng mặt trời góp phần đáng kể vào việc giảm lượng khí thải carbon mỗi năm.",
+    "en": "Investing in solar energy contributes significantly to reducing annual carbon emissions."
   },
   "mistake": {
     "wrong": "Public transport contributes to reduce air pollution.",
@@ -3921,8 +3921,8 @@ window.SENTENCE_DATA.B2.push(
   ],
   "synonymNote": "Có thể thay **lead(s) to** bằng **result(s) in** (*S + result(s) in + N / V-ing*) hoàn toàn đồng nghĩa ở bậc B2.",
   "example": {
-    "vi": "Dành quá nhiều thời gian trước màn hình điện thoại thường dẫn đến mỏi mắt và chất lượng giấc ngủ kém.",
-    "en": "Spending too much time in front of phone screens often leads to eye strain and poor sleep quality."
+    "vi": "Thiếu vận động trong thời gian dài thường dẫn đến tăng cân và nhiều vấn đề về cột sống.",
+    "en": "A long-term lack of physical activity often leads to weight gain and spinal problems."
   },
   "mistake": {
     "wrong": "Lack of sleep leads to feel tired at work.",
@@ -5197,8 +5197,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Học trực tuyến cho phép sinh viên học theo tốc độ riêng của mình, điều này giúp họ hiểu bài tốt hơn.",
-    "en": "Online learning allows students to study at their own pace, which helps them understand lessons better."
+    "vi": "Nhiều công ty áp dụng giờ làm việc linh hoạt, điều này giúp nhân viên cân bằng tốt hơn giữa công việc và gia đình.",
+    "en": "Many companies offer flexible working hours, which helps employees balance work and family life better."
   },
   "mistake": {
     "wrong": "Online learning saves travel time, which help students focus better.",
@@ -6555,8 +6555,8 @@ window.SENTENCE_DATA.B2.push(
   ],
   "synonymNote": "Có thể thay **provide(s)** bằng **equip(s)** (*S + equip(s) + O + with + N*) khi nói về việc trang bị kiến thức, kỹ năng.",
   "example": {
-    "vi": "Trường đại học cung cấp cho sinh viên kiến thức thực tế và các kỹ năng nghề nghiệp thiết yếu.",
-    "en": "Universities provide students with practical knowledge and essential career skills."
+    "vi": "Các chương trình thực tập cung cấp cho sinh viên năm cuối kinh nghiệm thực tiễn quý giá trước khi tốt nghiệp.",
+    "en": "Internship programs provide final-year students with valuable hands-on experience before graduation."
   },
   "mistake": {
     "wrong": "Schools should provide students practical skills for future jobs.",
@@ -7908,8 +7908,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Người trẻ sống ở các thành phố lớn có xu hướng đặt đồ ăn trực tuyến thay vì tự nấu tại nhà.",
-    "en": "Young people living in big cities tend to order food online instead of cooking at home."
+    "vi": "Người tiêu dùng hiện đại có xu hướng đọc đánh giá trực tuyến trước khi quyết định mua sản phẩm mới.",
+    "en": "Modern consumers tend to read online reviews before deciding to buy a new product."
   },
   "mistake": {
     "wrong": "Many young people tend buying things online.",
@@ -9285,8 +9285,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Những học sinh ngủ đủ giấc mỗi đêm có khả năng cao tập trung tốt hơn trong giờ học.",
-    "en": "Students who get enough sleep every night are likely to focus better in class."
+    "vi": "Những nhân viên chủ động học kỹ năng mới có khả năng cao được thăng tiến nhanh hơn trong sự nghiệp.",
+    "en": "Employees who actively learn new skills are likely to advance faster in their careers."
   },
   "mistake": {
     "wrong": "Busy workers likely to skip breakfast in the morning.",

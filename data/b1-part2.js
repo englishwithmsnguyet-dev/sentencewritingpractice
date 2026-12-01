@@ -6650,8 +6650,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Tôi thường dành khoảng hai tiếng mỗi tối làm bài tập về nhà.",
-    "en": "I usually spend about two hours every evening doing my homework."
+    "vi": "Mỗi cuối tuần, anh ấy dành ba tiếng luyện đàn guitar tại câu lạc bộ âm nhạc.",
+    "en": "Every weekend, he spends three hours practicing the guitar at the music club."
   },
   "exercises": [
     {
@@ -7944,8 +7944,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Chị gái tôi dành khá nhiều tiền cho quần áo và mỹ phẩm mỗi tháng.",
-    "en": "My older sister spends quite a lot of money on clothes and cosmetics every month."
+    "vi": "Nhiều gia đình chi một khoản tiền lớn cho các chuyến du lịch biển vào mùa hè.",
+    "en": "Many families spend a large amount of money on beach trips during the summer."
   },
   "exercises": [
     {
@@ -9226,8 +9226,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Nhiều sinh viên thích học trực tuyến hơn là đến lớp học truyền thống.",
-    "en": "Many students prefer studying online to going to traditional classrooms."
+    "vi": "Nhiều người lớn tuổi thích đi bộ trong công viên hơn là tập luyện ở phòng gym ồn ào.",
+    "en": "Many older people prefer walking in the park to exercising in a noisy gym."
   },
   "exercises": [
     {
@@ -10518,8 +10518,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Căn hộ ở trung tâm thành phố quá đắt đối với sinh viên mới ra trường để mua.",
-    "en": "Apartments in the city center are too expensive for fresh graduates to buy."
+    "vi": "Chiếc vali này quá nặng đối với em gái tôi để tự mang lên cầu thang.",
+    "en": "This suitcase is too heavy for my younger sister to carry up the stairs alone."
   },
   "mistake": {
     "wrong": "The weather is too hot for us not to go outside.",
@@ -11842,8 +11842,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Nhiều bậc cha mẹ làm việc chăm chỉ để con cái của họ có thể nhận được nền giáo dục tốt hơn.",
-    "en": "Many parents work hard so that their children can receive a better education."
+    "vi": "Tôi ghi chú lại từ vựng mới vào sổ tay để có thể ôn tập dễ dàng trước kỳ thi.",
+    "en": "I write down new vocabulary in a notebook so that I can review easily before the exam."
   },
   "mistake": {
     "wrong": "I learn English every day so that to get a good job.",
@@ -13115,8 +13115,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Nghe nhạc nhẹ sau giờ làm việc khiến tôi cảm thấy thư giãn và vui vẻ hơn.",
-    "en": "Listening to soft music after work makes me more relaxed and happier."
+    "vi": "Một tách trà ấm vào buổi sáng lạnh khiến tôi tỉnh táo và thoải mái hơn.",
+    "en": "A cup of warm tea on a cold morning makes me more awake and comfortable."
   },
   "mistake": {
     "wrong": "Listening to music makes me happily after a long day.",
@@ -14396,8 +14396,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Học sinh nên tránh thức quá khuya trước một kỳ thi quan trọng.",
-    "en": "Students should avoid staying up too late before an important exam."
+    "vi": "Người lái xe nên tránh sử dụng điện thoại khi đang di chuyển trên đường cao tốc.",
+    "en": "Drivers should avoid using their phones while driving on the highway."
   },
   "mistake": {
     "wrong": "Students should avoid to stay up late before exams.",
@@ -15612,8 +15612,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Học sinh nên đọc sách vào buổi tối thay vì chơi game trên điện thoại.",
-    "en": "Students should read books in the evening instead of playing games on their phones."
+    "vi": "Mọi người nên mang theo bình nước cá nhân thay vì mua chai nhựa dùng một lần.",
+    "en": "People should bring reusable water bottles instead of buying single-use plastic ones."
   },
   "mistake": {
     "wrong": "Students should read books instead of play phone games.",

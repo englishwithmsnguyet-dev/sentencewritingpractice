@@ -33,8 +33,8 @@ window.SENTENCE_DATA.B1.push(
     }
   ],
   "example": {
-    "vi": "Đọc sách mỗi ngày giúp học sinh cải thiện vốn từ vựng và kỹ năng viết.",
-    "en": "Reading books every day helps students improve their vocabulary and writing skills."
+    "vi": "Nghe podcast tiếng Anh mỗi sáng giúp tôi cải thiện kỹ năng nghe nhanh chóng.",
+    "en": "Listening to English podcasts every morning helps me improve my listening skills quickly."
   },
   "exercises": [
     {
@@ -2621,8 +2621,8 @@ window.SENTENCE_DATA.B1.push(
     "right": "Exercise has a positive impact on health."
   },
   "example": {
-    "vi": "Tập thể dục thường xuyên có ảnh hưởng tích cực đến cả sức khỏe thể chất và tinh thần.",
-    "en": "Regular exercise has a positive impact on both physical and mental health."
+    "vi": "Trồng nhiều cây xanh quanh khu dân cư có ảnh hưởng tích cực đến chất lượng không khí.",
+    "en": "Planting more green trees around residential areas has a positive impact on air quality."
   },
   "exercises": [
     {
@@ -3812,8 +3812,8 @@ window.SENTENCE_DATA.B1.push(
     "right": "Fast food has a negative impact on health."
   },
   "example": {
-    "vi": "Ăn quá nhiều đồ ăn nhanh có ảnh hưởng tiêu cực đến sức khỏe của trẻ em.",
-    "en": "Eating too much fast food has a negative impact on children's health."
+    "vi": "Thức quá khuya mỗi tối có ảnh hưởng tiêu cực đến trí nhớ và khả năng tập trung.",
+    "en": "Staying up too late every night has a negative impact on memory and concentration."
   },
   "exercises": [
     {

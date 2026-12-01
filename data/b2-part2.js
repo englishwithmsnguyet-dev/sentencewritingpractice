@@ -28,8 +28,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Áp lực công việc kéo dài khiến nhiều nhân viên cảm thấy kiệt sức và mất động lực làm việc.",
-    "en": "Long-term work pressure causes many employees to feel exhausted and lose motivation at work."
+    "vi": "Thời tiết khắc nghiệt đã khiến nhiều chuyến bay quốc tế phải hoãn lại nhiều giờ liền.",
+    "en": "Severe weather conditions caused many international flights to be delayed for several hours."
   },
   "mistake": {
     "wrong": "Heavy rain caused many flights delay for hours.",
@@ -1385,8 +1385,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Nhiều sinh viên mới ra trường gặp khó khăn trong việc tìm một công việc phù hợp với chuyên ngành.",
-    "en": "Many fresh graduates struggle to find a job that matches their major."
+    "vi": "Nhiều doanh nghiệp nhỏ gặp khó khăn trong việc cạnh tranh với các sàn thương mại điện tử lớn.",
+    "en": "Many small local businesses struggle to compete with major e-commerce platforms."
   },
   "mistake": {
     "wrong": "Many elderly people struggle using modern banking apps.",
@@ -2671,8 +2671,8 @@ window.SENTENCE_DATA.B2.push(
   ],
   "synonymNote": "Có thể viết thêm giới từ **in** (*have difficulty in + V-ing*) hoặc thay **difficulty** bằng **trouble** (*have trouble + V-ing*).",
   "example": {
-    "vi": "Nhiều người học tiếng Anh gặp khó khăn khi phát âm các âm cuối một cách rõ ràng.",
-    "en": "Many English learners have difficulty pronouncing final sounds clearly."
+    "vi": "Người lớn tuổi thường gặp khó khăn khi thích nghi với các dịch vụ ngân hàng số hoàn toàn mới.",
+    "en": "Older adults often have difficulty adapting to completely new digital banking services."
   },
   "mistake": {
     "wrong": "Many learners have difficulty to pronounce final sounds.",
@@ -4036,8 +4036,8 @@ window.SENTENCE_DATA.B2.push(
   ],
   "synonymNote": "Có thể thay **Although** bằng **Even though** (nhấn mạnh hơn) hoặc **Though** (tự nhiên trong Speaking).",
   "example": {
-    "vi": "Mặc dù sống ở thành phố lớn khá đắt đỏ, nhiều bạn trẻ vẫn muốn làm việc ở đó để có cơ hội tốt hơn.",
-    "en": "Although living in a big city is quite expensive, many young people still want to work there for better opportunities."
+    "vi": "Mặc dù làm việc từ xa giúp tiết kiệm thời gian đi lại, một số nhân viên vẫn cảm thấy thiếu sự kết nối với đồng nghiệp.",
+    "en": "Although remote work saves daily commuting time, some employees still feel disconnected from their colleagues."
   },
   "mistake": {
     "wrong": "Although the city is expensive, but many young people want to live there.",
@@ -5441,8 +5441,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Chính phủ chịu trách nhiệm xây dựng hạ tầng giao thông công cộng an toàn và thuận tiện cho người dân.",
-    "en": "The government is responsible for building safe and convenient public transport infrastructure for citizens."
+    "vi": "Các nhà sản xuất phải chịu trách nhiệm đảm bảo tiêu chuẩn an toàn cho mọi sản phẩm bán ra thị trường.",
+    "en": "Manufacturers are responsible for ensuring safety standards for every product sold on the market."
   },
   "mistake": {
     "wrong": "Parents are responsible to teach children good manners.",
@@ -6766,8 +6766,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Tập thể dục thường xuyên không chỉ cải thiện sức khỏe thể chất mà còn giảm căng thẳng hằng ngày.",
-    "en": "Regular exercise not only improves physical health but also reduces daily stress."
+    "vi": "Học ngoại ngữ không chỉ mở rộng cơ hội việc làm mà còn giúp bạn hiểu sâu hơn về các nền văn hóa khác.",
+    "en": "Learning a foreign language not only broadens career opportunities but also helps you understand other cultures better."
   },
   "mistake": {
     "wrong": "Regular exercise not only improves physical health but also reduce stress.",
@@ -8067,8 +8067,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Các công việc hiện đại đòi hỏi nhân viên phải thường xuyên cập nhật kỹ năng số của mình.",
-    "en": "Modern jobs require employees to update their digital skills regularly."
+    "vi": "Nhiều trường đại học yêu cầu sinh viên hoàn thành một kỳ thực tập thực tế trước khi nhận bằng tốt nghiệp.",
+    "en": "Many universities require students to complete a practical internship before receiving their degree."
   },
   "mistake": {
     "wrong": "Modern jobs require employees updating their digital skills regularly.",
@@ -9392,8 +9392,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Nhiều bậc cha mẹ bận rộn không thể dành đủ thời gian chất lượng cho con cái của họ.",
-    "en": "Many busy parents fail to spend enough quality time with their children."
+    "vi": "Nhiều chiến dịch quảng cáo không thể thu hút khách hàng trẻ vì nội dung thiếu tính chân thực.",
+    "en": "Many advertising campaigns fail to attract young customers because their content lacks authenticity."
   },
   "mistake": {
     "wrong": "Many busy parents fail spending enough time with their children.",
@@ -10669,8 +10669,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Học sinh ở vùng nông thôn hiện nay có điều kiện tiếp cận với các khóa học trực tuyến miễn phí qua internet.",
-    "en": "Students in rural areas now have access to free online courses through the internet."
+    "vi": "Nhờ hệ thống y tế công cộng được mở rộng, người dân vùng sâu nay đã có điều kiện tiếp cận dịch vụ khám chữa bệnh chất lượng.",
+    "en": "Thanks to an expanded public healthcare system, residents in remote regions now have access to quality medical services."
   },
   "mistake": {
     "wrong": "Students in rural areas now have an access with online courses.",
@@ -11946,8 +11946,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Những người lãnh đạo giỏi có khả năng truyền cảm hứng cho các thành viên trong nhóm trong những giai đoạn khó khăn.",
-    "en": "Good leaders have the ability to inspire their team members during difficult times."
+    "vi": "Công nghệ trí tuệ nhân tạo có khả năng xử lý khối lượng dữ liệu khổng lồ chỉ trong vài giây.",
+    "en": "Artificial intelligence technology has the ability to process massive amounts of data within seconds."
   },
   "mistake": {
     "wrong": "Good leaders have the ability of inspiring their team members.",
@@ -13263,8 +13263,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Internet tốc độ cao giúp việc nhân viên làm việc từ bất kỳ đâu trở nên khả thi.",
-    "en": "High-speed internet makes it possible for employees to work from anywhere."
+    "vi": "Các nền tảng gọi video trực tuyến giúp việc các chuyên gia từ nhiều quốc gia họp nhóm cùng lúc trở nên khả thi.",
+    "en": "Online video conferencing platforms make it possible for experts from different countries to collaborate in real time."
   },
   "mistake": {
     "wrong": "High-speed internet makes possible for employees to work remotely.",
@@ -14547,8 +14547,8 @@ window.SENTENCE_DATA.B2.push(
     }
   ],
   "example": {
-    "vi": "Bằng cách sử dụng phương tiện công cộng thường xuyên, người dân thành phố có thể giảm ô nhiễm không khí và tiết kiệm tiền.",
-    "en": "By using public transport regularly, city residents can reduce air pollution and save money."
+    "vi": "Bằng cách lập kế hoạch chi tiêu rõ ràng mỗi tháng, các gia đình trẻ có thể tiết kiệm nhiều tiền hơn cho tương lai.",
+    "en": "By creating a clear monthly budget, young families can save much more money for the future."
   },
   "mistake": {
     "wrong": "By use public transport regularly, people can reduce air pollution.",
