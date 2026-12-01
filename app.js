@@ -812,8 +812,10 @@
     var show = !!appState.isTeacher;
     var sbWrap = document.getElementById('teacherManageSidebarWrap');
     var tbBtn = document.getElementById('btnTeacherManageTopbar');
+    var editNameBtn = document.getElementById('btnEditStudentName');
     if (sbWrap) sbWrap.classList.toggle('hidden', !show);
     if (tbBtn) tbBtn.classList.toggle('hidden', !show);
+    if (editNameBtn) editNameBtn.classList.toggle('hidden', !show);
   }
 
   function renderLevelTabs() {
@@ -2056,7 +2058,66 @@
     }
   };
 
-  // ==================== LOGIN GATE (STUDENT PASSWORD / TEACHER FREE ACCESS) ====================
+  // ==================== LOGIN GATE (STRICT OFFICIAL ROSTER / TEACHER FREE ACCESS) ====================
+  var STUDENT_ROSTER = {
+    CB206: [
+      'Văn Như Anh', 'Nguyễn Thị Vân Anh', 'Nguyễn Thị Hồng Duyên', 'Nguyễn Thị Thúy Hồng',
+      'Trương Ngọc Nhi', 'Nguyễn Phạm Như Quỳnh', 'Trần Lê Quỳnh', 'Thị Mỹ Tâm', 'Ông Lê Thành',
+      'Trần Nguyễn Thanh Thảo', 'Phan Nhật Thiện', 'Nguyễn Mỹ Tiên', 'Trần Thị Cẩm Tiên',
+      'Võ Trần Bảo Tính', 'Trương Thanh Toàn', 'Phạm Ngọc Trâm', 'Nguyễn Võ Bảo Trân'
+    ],
+    CB210: [
+      'Nguyễn Võ Thành Đạt', 'Lê Huỳnh Thanh Duy', 'Nguyễn Cao Kỳ Duyên', 'Đào Ngọc Hân',
+      'Trần Văn Hữu', 'Trần Văn Kim Khoa', 'Nguyễn Thanh Nâng', 'Huỳnh Kỳ Nguyên',
+      'Võ Thị Kim Nguyên', 'Võ Hùng Sanh', 'Tiền Thị Thanh Thảo', 'Trần Thị Thanh Thảo',
+      'Đặng Thị Kim Thoa', 'Trần Thị Tiên Tiên', 'Lê Kim Tuyền'
+    ],
+    CB211: [
+      'Hồ Anh Quân', 'Lê Thành Nghiệp', 'Lê Khánh Lâm', 'Huỳnh Thị Ngọc Thắm',
+      'Mai Trần Xuân Mai', 'Lê Thị Uyển Nhi', 'Nguyễn Thụy Thanh Trúc'
+    ],
+    CB213: [
+      'Nguyễn Quốc Anh', 'Hoàng Hợp Minh Châu', 'Đặng Châu Gia Huy', 'Trần Minh Tuệ Mẩn',
+      'Đặng Thị Trúc Măng', 'Trương Thị Kha My', 'Ngô Diễm My', 'Chiêm Chúc Ngân',
+      'Huỳnh Thị Yến Nhi', 'Phạm Nguyễn Tâm Như', 'Phạm Nhựt Tiến', 'Lê Thị Tú Trinh',
+      'Trần Ngọc Vinh'
+    ],
+    CB219: [
+      'Lưu Thị Vân Anh', 'Nguyễn Tuấn Anh', 'Trần Thị Huỳnh Duy', 'Duy Thị Quỳnh Hân',
+      'Trần Thị Xuân Hoa', 'Nguyễn Phạm Khang', 'Đặng Văn Khánh', 'Chim Nhật Luân',
+      'Lư Vĩnh Phúc', 'Nguyễn Chí Thiện', 'Trần Thị Ngọc Thơ', 'Huỳnh Yến Trang',
+      'Thị Thu Trinh', 'Nguyễn Thị Mỹ Xuyên', 'Nguyễn Như Ý'
+    ],
+    CB220: [
+      'Lý Quốc Dũng', 'Phan Minh Khôi', 'Huỳnh Văn My', 'Mai Thúy Ngân',
+      'Võ Huỳnh Thảo Nguyên', 'Đặng Dũ Nguyên', 'Nguyễn Gia Nguyễn', 'Trương Thị Thảo Như',
+      'Huỳnh Nhật Phát', 'Nguyễn Huỳnh Thanh Sơn', 'Thái Nhựt Thịnh', 'Trần Nguyễn Huỳnh Trâm',
+      'Nguyễn Thị Tường Vi', 'Lê Tường Vy', 'Bùi Ngọc Như Ý'
+    ],
+    ONB103: [
+      'Nguyễn Thị Duy', 'Phạm Trần Mỹ Hân', 'Trịnh Thị Thu Hiền', 'Nguyễn Hoàng Kha',
+      'Phạm Thị Út Lụa', 'Lê Huỳnh Diễm My', 'Nguyễn Thị Ngọc Mỹ', 'Huỳnh Thị Kim Ngân',
+      'Trần Thị Kim Ngân', 'Nguyễn Thị Tiểu Phụng', 'Trần Yến Phụng', 'Phạm Ngọc Thạch',
+      'Cao Thị Thu Trang', 'Nguyễn Thị Thanh Tuyền', 'Trần Phạm Phương Uyên', 'Trần Ngô Mỹ Vy'
+    ],
+    B212: [
+      'Nguyễn Duy Hồng Anh', 'Nguyễn Ngọc Minh Anh', 'Nguyễn Lê Mỹ Hân', 'Nguyễn Hồng Minh Huy',
+      'Nguyễn Quốc Khải', 'Đoàn Nguyễn Đình Khang', 'Lê Nguyễn Gia Khánh', 'Nguyễn Hữu Khánh',
+      'Hồ Thị Ngọc Lan', 'Trần Thị Hồng Lỉnh', 'Võ Thị Triệu Minh', 'Hứa Đình Nghi',
+      'Võ Thị Bảo Ngọc', 'Lê Tiến Phát', 'Nguyễn Hoàng Thông', 'Trần Hoàng Thông',
+      'Nguyễn Kim Tiền', 'Lê Thị Bảo Trân', 'Võ Thị Diễm Trinh', 'Nguyễn Tấn Trung',
+      'Nguyễn Tiến Trung', 'Trần Thị Ánh Tuyết', 'Đặng Nguyễn Khánh Uyên', 'Nguyễn Thị Chúc Yến'
+    ]
+  };
+
+  // Accepted spelling variants mapped to official canonical student name in the same class
+  var STUDENT_NAME_ALIASES = {
+    CB213: {
+      'tran minh tuean': 'Trần Minh Tuệ Mẩn',
+      'pham nhat tien': 'Phạm Nhựt Tiến'
+    }
+  };
+
   function stripViTones(str) {
     return String(str || '')
       .normalize('NFD')
@@ -2067,26 +2128,87 @@
       .toLowerCase();
   }
 
+  function normalizeClassCode(classVal) {
+    var noTone = stripViTones(classVal).toUpperCase();
+    // Allow prefix like "Lớp CB210", "Lop CB210", "Class CB210"
+    noTone = noTone.replace(/^(LOP|CLASS)\s*[:.\-]?\s*/, '');
+    return noTone.replace(/[^A-Z0-9]/g, '');
+  }
+
+  function isLockedStudent(nameVal) {
+    var noTone = stripViTones(nameVal).replace(/\s+/g, ' ');
+    var compact = noTone.replace(/[^a-z0-9]/g, '');
+    return noTone.indexOf('gia tue') !== -1 || compact.indexOf('giatue') !== -1;
+  }
+
+  function isTeacherReservedClass(classVal) {
+    var upClass = normalizeClassCode(classVal);
+    return ['GV', 'TEACHER', 'ADMIN', 'GIAOVIEN', 'PTMN'].indexOf(upClass) !== -1;
+  }
+
+  // Strict teacher recognition: MUST match Miss Nguyet's authentic teacher identifier
+  // (Prevents students from bypassing login by typing class "GV" or name "teacher/admin")
   function isTeacherAccount(nameVal, classVal) {
     var noToneName = stripViTones(nameVal).replace(/\s+/g, ' ');
     var compactName = noToneName.replace(/[^a-z0-9]/g, '');
-    var upClass = stripViTones(classVal).replace(/[^a-z0-9]/g, '').toUpperCase();
+    if (!noToneName) return false;
 
-    var teacherClassCodes = ['GV', 'TEACHER', 'ADMIN', 'GIAOVIEN', 'PTMN'];
-    if (teacherClassCodes.indexOf(upClass) !== -1) return true;
-
-    var exactTeacherNames = ['ptmn', 'co nguyet', 'miss nguyet', 'pham thi minh nguyet', 'nguyet pham', 'giao vien', 'teacher', 'admin', 'gv'];
+    var exactTeacherNames = [
+      'ptmn',
+      'co nguyet',
+      'miss nguyet',
+      'ms nguyet',
+      'pham thi minh nguyet',
+      'nguyet pham',
+      'co minh nguyet',
+      'gv ptmn',
+      'co nguyet ptmn'
+    ];
     if (exactTeacherNames.indexOf(noToneName) !== -1) return true;
     if (
-      compactName.indexOf('ptmn') !== -1 ||
-      noToneName.indexOf('co nguyet') !== -1 ||
+      compactName === 'ptmn' ||
+      noToneName === 'minh nguyet' ||
+      noToneName.indexOf('pham thi minh nguyet') !== -1 ||
       noToneName.indexOf('miss nguyet') !== -1 ||
-      noToneName.indexOf('minh nguyet') !== -1 ||
-      noToneName.indexOf('nguyet pham') !== -1
+      noToneName.indexOf('co nguyet') !== -1
     ) {
       return true;
     }
     return false;
+  }
+
+  // Strict roster check: class must exist AND full name must match an official student in that exact class
+  function matchStudentInRoster(rawName, rawClass) {
+    var normClass = normalizeClassCode(rawClass);
+    if (!normClass || !STUDENT_ROSTER[normClass]) {
+      return { ok: false, reason: 'invalid_class', normClass: normClass };
+    }
+
+    var cleanInputNfc = String(rawName || '').normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
+    var cleanInputNoTone = stripViTones(rawName).replace(/\s+/g, ' ');
+    if (!cleanInputNoTone || cleanInputNoTone.split(' ').length < 2) {
+      return { ok: false, reason: 'invalid_name', normClass: normClass };
+    }
+
+    var rosterList = STUDENT_ROSTER[normClass];
+    // 1. Exact NFC full-name match
+    for (var i = 0; i < rosterList.length; i++) {
+      if (rosterList[i].normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase() === cleanInputNfc) {
+        return { ok: true, canonicalName: rosterList[i], canonicalClass: normClass };
+      }
+    }
+    // 2. Exact tone-stripped full-name match (every word must match 100% in exact order)
+    for (var j = 0; j < rosterList.length; j++) {
+      if (stripViTones(rosterList[j]).replace(/\s+/g, ' ') === cleanInputNoTone) {
+        return { ok: true, canonicalName: rosterList[j], canonicalClass: normClass };
+      }
+    }
+    // 3. Official spelling-variant aliases for this exact class
+    if (STUDENT_NAME_ALIASES[normClass] && STUDENT_NAME_ALIASES[normClass][cleanInputNoTone]) {
+      return { ok: true, canonicalName: STUDENT_NAME_ALIASES[normClass][cleanInputNoTone], canonicalClass: normClass };
+    }
+
+    return { ok: false, reason: 'invalid_name', normClass: normClass };
   }
 
   function syncTeacherHintUI() {
@@ -2116,11 +2238,20 @@
     var classEl = document.getElementById('loginClassInput');
     var pwdEl = document.getElementById('loginPasswordInput');
 
-    if (nameEl && appState.studentName && appState.studentName !== 'Mèo Chăm Chỉ') {
-      nameEl.value = appState.studentName;
-    }
-    if (classEl && appState.studentClass) {
-      classEl.value = appState.studentClass;
+    var cachedValid =
+      (appState.isTeacher && isTeacherAccount(appState.studentName, appState.studentClass)) ||
+      (!appState.isTeacher && !isLockedStudent(appState.studentName) && matchStudentInRoster(appState.studentName, appState.studentClass).ok);
+
+    if (cachedValid) {
+      if (nameEl && appState.studentName && appState.studentName !== 'Mèo Chăm Chỉ') {
+        nameEl.value = appState.studentName;
+      }
+      if (classEl && appState.studentClass) {
+        classEl.value = appState.studentClass;
+      }
+    } else {
+      if (nameEl) nameEl.value = '';
+      if (classEl) classEl.value = '';
     }
     syncTeacherHintUI();
 
@@ -2166,6 +2297,25 @@
     var loggedIn = false;
     try { loggedIn = sessionStorage.getItem(SESSION_LOGIN_KEY) === 'true'; } catch (e) {}
 
+    // Strict session re-verification: kick out any invalid / forged / legacy non-roster session
+    if (loggedIn) {
+      var sessionValid = false;
+      if (appState.isTeacher && isTeacherAccount(appState.studentName, appState.studentClass)) {
+        sessionValid = true;
+      } else if (!appState.isTeacher && !isLockedStudent(appState.studentName)) {
+        var check = matchStudentInRoster(appState.studentName, appState.studentClass);
+        if (check.ok) {
+          appState.studentName = check.canonicalName;
+          appState.studentClass = check.canonicalClass;
+          sessionValid = true;
+        }
+      }
+      if (!sessionValid) {
+        loggedIn = false;
+        try { sessionStorage.removeItem(SESSION_LOGIN_KEY); } catch (e) {}
+      }
+    }
+
     if (loggedIn) {
       overlay.classList.add('hidden');
       shell.style.display = 'flex';
@@ -2204,33 +2354,62 @@
     var overlay = document.getElementById('loginOverlay');
     var shell = document.getElementById('appShell');
 
-    var rawName = nameEl ? nameEl.value.trim() : '';
-    var rawClass = classEl ? classEl.value.trim().toUpperCase().replace(/\s+/g, '') : '';
+    var rawName = nameEl ? nameEl.value.trim().replace(/\s+/g, ' ') : '';
+    var rawClassDisplay = classEl ? classEl.value.trim() : '';
+    var normClass = normalizeClassCode(rawClassDisplay);
     var rawPwd = pwdEl ? pwdEl.value.trim() : '';
 
-    var isTeacher = isTeacherAccount(rawName, rawClass);
-
-    if (!rawName && !isTeacher) {
+    if (!rawName) {
       showLoginError('Vui lòng nhập đầy đủ Họ và tên học viên.');
       if (nameEl) nameEl.focus();
       return;
     }
+
+    // 1. Block locked student accounts immediately
+    if (isLockedStudent(rawName)) {
+      showLoginError('Tài khoản học viên "Gia Tuệ" hiện đã bị KHÓA! Vui lòng liên hệ Giáo viên (Cô Nguyệt).');
+      if (nameEl) { nameEl.focus(); nameEl.select(); }
+      return;
+    }
+
+    var isTeacher = isTeacherAccount(rawName, normClass);
 
     var targetName = '';
     var targetClass = '';
     var targetIsTeacher = false;
 
     if (isTeacher) {
-      targetName = rawName ? rawName : 'Cô Nguyệt (PTMN)';
-      targetClass = rawClass || 'GV';
+      targetName = rawName;
+      targetClass = normClass || 'GV';
       targetIsTeacher = true;
     } else {
-      if (!rawClass) {
-        showLoginError('Vui lòng nhập Mã lớp học của bạn.');
+      // 2. Block non-teachers trying to use teacher class codes (GV / TEACHER / ADMIN)
+      if (isTeacherReservedClass(rawClassDisplay)) {
+        showLoginError('Mã lớp "' + rawClassDisplay.toUpperCase() + '" chỉ dành riêng cho tài khoản Giáo viên! Học viên vui lòng nhập đúng Họ và tên và Mã lớp của mình.');
+        if (classEl) { classEl.focus(); classEl.select(); }
+        return;
+      }
+
+      if (!normClass) {
+        showLoginError('Vui lòng nhập đúng Mã lớp học của bạn.');
         if (classEl) classEl.focus();
         return;
       }
 
+      // 3. Strict Official Class & Full-Name Roster Validation
+      var match = matchStudentInRoster(rawName, rawClassDisplay);
+      if (!match.ok) {
+        if (match.reason === 'invalid_class') {
+          showLoginError('Mã lớp "' + rawClassDisplay.toUpperCase() + '" không tồn tại trong hệ thống! Vui lòng nhập đúng mã lớp học của bạn.');
+          if (classEl) { classEl.focus(); classEl.select(); }
+        } else {
+          showLoginError('Họ và tên "' + rawName + '" không có trong danh sách lớp ' + match.normClass + '! Vui lòng kiểm tra lại đầy đủ Họ và tên và đúng Mã lớp của bạn.');
+          if (nameEl) { nameEl.focus(); nameEl.select(); }
+        }
+        return;
+      }
+
+      // 4. Verify Student Access Password
       var cleanPwd = rawPwd.replace(/\s+/g, '').toUpperCase();
       if (!cleanPwd) {
         showLoginError('Vui lòng nhập Mật khẩu truy cập dành cho học viên.');
@@ -2247,8 +2426,9 @@
         return;
       }
 
-      targetName = rawName;
-      targetClass = rawClass;
+      // Use official canonical accented name & normalized class code from roster
+      targetName = match.canonicalName;
+      targetClass = match.canonicalClass;
       targetIsTeacher = false;
     }
 
@@ -2892,6 +3072,7 @@
   };
 
   window.openNameModal = function () {
+    if (!appState.isTeacher) return;
     var input = document.getElementById('studentNameInput');
     input.value = appState.studentName;
     document.getElementById('nameModal').classList.remove('hidden');
@@ -2903,6 +3084,10 @@
   };
 
   window.saveStudentName = function () {
+    if (!appState.isTeacher) {
+      closeNameModal();
+      return;
+    }
     var val = (document.getElementById('studentNameInput').value || '').trim();
     if (!val) {
       closeNameModal();

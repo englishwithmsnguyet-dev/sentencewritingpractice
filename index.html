@@ -52,14 +52,14 @@
         <label for="loginNameInput">
           <i class="fa-solid fa-user-pen" style="color: #E04F6D;"></i> HỌ VÀ TÊN HỌC VIÊN / GIÁO VIÊN:
         </label>
-        <input autocomplete="name" id="loginNameInput" type="text" placeholder="Nhập họ và tên..." spellcheck="false" required>
+        <input autocomplete="name" id="loginNameInput" type="text" placeholder="Nhập đúng đầy đủ họ và tên..." spellcheck="false" required>
       </div>
 
       <div class="input-group-custom">
         <label for="loginClassInput">
           <i class="fa-solid fa-chalkboard-user" style="color: #4B50D6;"></i> MÃ LỚP HỌC:
         </label>
-        <input autocomplete="off" id="loginClassInput" type="text" placeholder="Nhập mã lớp học..." spellcheck="false" required>
+        <input autocomplete="off" id="loginClassInput" type="text" placeholder="Nhập đúng mã lớp của bạn..." spellcheck="false" required>
       </div>
 
       <div class="input-group-custom" id="loginPasswordGroup">
@@ -124,7 +124,7 @@
           <div class="student-name-row">
             <span id="studentNameText" class="student-name">Mèo Chăm Chỉ</span>
             <span id="studentClassBadge" class="student-class-pill hidden">GV</span>
-            <button class="btn-icon-tiny" onclick="openNameModal()" title="Đổi tên hiển thị">
+            <button id="btnEditStudentName" class="btn-icon-tiny hidden" onclick="openNameModal()" title="Đổi tên hiển thị">
               <i class="fa-solid fa-pen"></i>
             </button>
             <button class="btn-icon-tiny btn-logout-tiny" onclick="logoutSession()" title="Đăng xuất / Đổi tài khoản">
@@ -761,6 +761,6 @@
   <script src="data/b1-part2.js?v=10.2"></script>
   <script src="data/b2-part1.js?v=10.2"></script>
   <script src="data/b2-part2.js?v=10.2"></script>
-  <script src="app.js?v=10.2"></script>
+  <script src="app.js?v=10.3"></script>
 </body>
 </html>
