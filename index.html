@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>Luyện Viết Câu B1 &amp; B2 — English with Miss Nguyet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,400;0,8..144,500;0,8..144,600;0,8..144,700;0,8..144,800;1,8..144,400;1,8..144,500&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8.1">
+</head>
+<body>
+  <!-- Subtle Paw Confetti Layer -->
+  <div id="pawConfettiLayer" class="paw-confetti-layer" aria-hidden="true"></div>
+
+  <!-- Cheering Cat Celebration Popup -->
+  <div id="catCheerOverlay" class="cat-cheer-overlay" aria-live="polite" aria-hidden="true">
+    <div class="cat-cheer-card">
+      <div class="cat-cheer-art" id="catCheerArt"></div>
+      <div class="cat-cheer-copy">
+        <div class="cat-cheer-title" id="catCheerTitle">Meow~ Xuất sắc quá!</div>
+        <div class="cat-cheer-sub" id="catCheerSub">+10 điểm dấu chân mèo 🐾</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="catToast" class="cat-toast" role="status" aria-live="polite"></div>
+
+  <!-- ==================== LOGIN GATE OVERLAY ==================== -->
+  <div id="loginOverlay" class="login-overlay" role="dialog" aria-modal="true" aria-label="Đăng nhập hệ thống">
+    <div class="login-card-custom">
+      <!-- Miss Nguyet Avatar Brand Ring -->
+      <div class="login-teacher-avatar-wrap">
+        <div class="login-teacher-halo">
+          <img src="miss_nguyet.jpg" alt="Miss Nguyet" class="login-teacher-avatar">
+        </div>
+        <span class="login-teacher-badge">
+          <i class="fa-solid fa-certificate"></i> LEAD INSTRUCTOR
+        </span>
+      </div>
+
+      <div class="login-brand-tag">
+        <i class="fa-solid fa-graduation-cap"></i> Welcome to Miss Nguyet's Class!
+      </div>
+      <div class="login-course-title">VSTEP SENTENCE WRITING – B1 &amp; B2</div>
+      <h2 class="login-title-custom">NHẬP THÔNG TIN<br>ĐỂ BẮT ĐẦU HỌC 🐾</h2>
+
+      <div class="input-group-custom">
+        <label for="loginNameInput">
+          <i class="fa-solid fa-user-pen" style="color: #E04F6D;"></i> HỌ VÀ TÊN HỌC VIÊN / GIÁO VIÊN:
+        </label>
+        <input autocomplete="name" id="loginNameInput" type="text" placeholder="Nhập họ và tên..." spellcheck="false" required>
+      </div>
+
+      <div class="input-group-custom">
+        <label for="loginClassInput">
+          <i class="fa-solid fa-chalkboard-user" style="color: #4B50D6;"></i> MÃ LỚP HỌC:
+        </label>
+        <input autocomplete="off" id="loginClassInput" type="text" placeholder="Nhập mã lớp học..." spellcheck="false" required>
+      </div>
+
+      <div class="input-group-custom" id="loginPasswordGroup">
+        <label for="loginPasswordInput">
+          <i class="fa-solid fa-key" style="color: #D97706;"></i> MẬT KHẨU TRUY CẬP:
+        </label>
+        <div class="login-password-wrap">
+          <input autocomplete="off" id="loginPasswordInput" type="password" placeholder="Nhập mật khẩu..." spellcheck="false">
+          <button type="button" class="btn-toggle-pwd" id="btnToggleLoginPwd" onclick="toggleLoginPassword()" title="Hiện/Ẩn mật khẩu" aria-label="Hiện/Ẩn mật khẩu">
+            <svg id="toggleLoginPwdIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <p id="loginError" class="login-error-custom" style="display: none;"></p>
+
+      <button type="button" class="btn-login-custom" id="btnLoginSubmit" onclick="handleLoginSubmit()">
+        <span>BẮT ĐẦU HỌC</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+
+      <div class="login-footer-signature">
+        <a href="https://www.facebook.com/nguyetpham28" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+          <span>ENGLISH WITH MISS NGUYET</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="sidebarBackdrop" class="sidebar-backdrop" onclick="toggleMobileSidebar(false)"></div>
+
+  <div class="app-shell" id="appShell" style="display: none;">
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <a href="https://www.facebook.com/nguyetpham28" target="_blank" rel="noopener noreferrer" class="brand-card" title="Facebook: English with Miss Nguyet">
+          <div class="brand-avatar-wrap">
+            <span class="mini-ear ear-l" aria-hidden="true"></span>
+            <span class="mini-ear ear-r" aria-hidden="true"></span>
+            <img src="miss_nguyet.jpg" alt="Miss Nguyet" class="brand-avatar">
+            <span class="online-dot" title="Miss Nguyet Online"></span>
+          </div>
+          <div class="brand-text">
+            <div class="brand-title">LUYỆN VIẾT CÂU B1–B2</div>
+            <div class="brand-sub">ENGLISH WITH MISS NGUYET</div>
+          </div>
+        </a>
+        <button class="sidebar-close-btn" onclick="toggleMobileSidebar(false)" aria-label="Đóng thanh menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Compact Student Strip -->
+      <div class="student-strip">
+        <div class="student-cat-avatar" id="sidebarMascot"></div>
+        <div class="student-strip-info">
+          <div class="student-name-row">
+            <span id="studentNameText" class="student-name">Mèo Chăm Chỉ</span>
+            <span id="studentClassBadge" class="student-class-pill hidden">GV</span>
+            <button class="btn-icon-tiny" onclick="openNameModal()" title="Đổi tên hiển thị">
+              <i class="fa-solid fa-pen"></i>
+            </button>
+            <button class="btn-icon-tiny btn-logout-tiny" onclick="logoutSession()" title="Đăng xuất / Đổi tài khoản">
+              <i class="fa-solid fa-right-from-bracket"></i>
+            </button>
+          </div>
+          <div class="student-strip-meta">
+            <span><span class="inline-paw-icon paw-rose" data-paw="13"></span> <strong id="sidebarPawPoints">0</strong> điểm</span>
+            <span class="meta-sep">•</span>
+            <span><strong id="sidebarMasteredTotal">0/1200</strong> câu</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Per-Name Cloud & File Backup Strip -->
+      <div class="sidebar-backup-bar">
+        <div class="backup-btn-row">
+          <button class="btn-backup-main" id="btnSidebarBackup" onclick="manualBackupProgress()" title="Sao lưu tiến độ học tập theo tên lên máy chủ">
+            <i class="fa-solid fa-cloud-arrow-up" id="sidebarBackupIcon"></i>
+            <span id="sidebarBackupText">Sao lưu tiến độ</span>
+          </button>
+          <button class="btn-backup-mini" onclick="exportProgressFile()" title="Tải tệp sao lưu (.json) về máy">
+            <i class="fa-solid fa-download"></i>
+          </button>
+          <button class="btn-backup-mini" onclick="triggerRestoreFile()" title="Khôi phục tiến độ từ tệp (.json)">
+            <i class="fa-solid fa-upload"></i>
+          </button>
+          <input type="file" id="restoreFileInput" accept=".json" class="hidden" onchange="handleRestoreFileChange(event)">
+        </div>
+        <div class="backup-status-line" id="backupStatusLine">
+          <i class="fa-solid fa-cloud"></i>
+          <span>Tự động sao lưu theo tên</span>
+        </div>
+      </div>
+
+      <!-- Level Switcher Segmented Control -->
+      <div class="level-switcher-wrap">
+        <div class="level-tabs" role="tablist" aria-label="Chọn trình độ B1 hoặc B2">
+          <button class="level-tab active" id="tabB1" role="tab" aria-selected="true" onclick="switchLevel('B1')">
+            <span class="level-tab-title">B1 LEVEL</span>
+            <span class="level-tab-sub" id="b1TabProgress">0/240 câu</span>
+          </button>
+          <button class="level-tab" id="tabB2" role="tab" aria-selected="false" onclick="switchLevel('B2')">
+            <span class="level-tab-title">B2 LEVEL</span>
+            <span class="level-tab-sub" id="b2TabProgress">0/240 câu</span>
+          </button>
+        </div>
+
+        <div class="sidebar-progress-box">
+          <div class="progress-label-row">
+            <span id="sidebarLevelLabel">TIẾN ĐỘ B1 LEVEL</span>
+            <strong id="sidebarLevelPercent">0%</strong>
+          </div>
+          <div class="paw-progress-track">
+            <div class="paw-progress-fill" id="sidebarLevelFill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div class="sidebar-search-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="structureSearch" placeholder="Tìm nhanh cấu trúc..." oninput="renderSidebarNav()">
+        </div>
+      </div>
+
+      <!-- Structures Navigation List -->
+      <nav class="structure-nav" id="structureNav" aria-label="Danh sách cấu trúc câu">
+        <!-- Generated by JS -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="https://www.facebook.com/nguyetpham28" target="_blank" rel="noopener noreferrer" class="hashtag-link">
+          #englishwithmissnguyet
+        </a>
+        <div class="footer-note" id="sidebarFooterCount">26 cấu trúc • 520 bài dịch câu</div>
+      </div>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="main-area">
+      <!-- Top Sticky Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" onclick="toggleMobileSidebar(true)" aria-label="Mở danh sách cấu trúc">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <button class="btn-home-pill" id="btnHomeNav" onclick="showWelcomeView()" title="Về trang tổng quan">
+            <span class="inline-paw-icon" data-paw="16"></span>
+            <span class="hide-xs">Tổng quan</span>
+          </button>
+          <div class="topbar-divider hide-xs"></div>
+          <div class="topbar-title-group">
+            <span class="topbar-level-chip" id="topbarLevelChip">VSTEP B1 &amp; B2</span>
+            <h1 class="topbar-title" id="topbarTitle">Hệ Thống Luyện Viết &amp; Dịch Câu</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="btn-topbar-backup" id="btnTopbarBackup" onclick="manualBackupProgress()" title="Sao lưu tiến độ theo tên học viên">
+            <i class="fa-solid fa-cloud-arrow-up" id="topbarBackupIcon"></i>
+            <span class="hide-sm" id="topbarBackupText">Sao lưu</span>
+          </button>
+          <button class="btn-voice-accent" id="btnVoiceAccent" onclick="toggleVoiceAccent()" title="Đổi giọng đọc mẫu tự nhiên: Anh - Mỹ (US) / Anh - Anh (UK)">
+            <i class="fa-solid fa-volume-high"></i>
+            <span id="voiceAccentLabel">Giọng US</span>
+          </button>
+          <button class="btn-theme-toggle" id="btnSfxToggle" onclick="toggleSoundFx()" title="Bật / Tắt âm thanh mèo hoan hô">
+            <i class="fa-solid fa-bell" id="sfxIcon"></i>
+          </button>
+          <div class="paw-score-chip" title="Điểm Dấu Chân Mèo (Paw Points)">
+            <span class="inline-paw-icon" data-paw="16"></span>
+            <strong id="topbarPawPoints">0</strong>
+            <span class="hide-sm">điểm</span>
+          </div>
+          <button class="btn-theme-toggle" onclick="confirmResetProgress()" title="Đặt lại tiến độ học tập">
+            <i class="fa-solid fa-rotate-left"></i>
+          </button>
+          <button class="btn-theme-toggle" id="themeToggleBtn" onclick="toggleTheme()" title="Chuyển chế độ Sáng / Tối">
+            <i class="fa-solid fa-moon" id="themeIcon"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- Scrollable Workspace -->
+      <div class="content-scroll" id="contentScroll">
+
+        <!-- ========== VIEW 1: WELCOME / OVERVIEW DASHBOARD ========== -->
+        <section id="welcomeView" class="welcome-view">
+          <!-- Hero Card -->
+          <div class="paw-frame has-cat-ears hero-card">
+            <div class="cat-ears-mount" data-ears="1"></div>
+            <span class="paw-corner pc-tr" data-paw="22"></span>
+            <span class="paw-corner pc-bl" data-paw="22"></span>
+
+            <div class="hero-layout">
+              <div class="hero-copy">
+                <div class="hero-kicker">
+                  <span class="inline-paw-icon" data-paw="14"></span>
+                  VSTEP SPEAKING &amp; WRITING • ENGLISH WITH MISS NGUYET
+                </div>
+                <h2 class="hero-heading">Phòng Luyện Viết &amp; Dịch Câu Chuẩn <span class="text-b1">B1</span> &amp; <span class="text-b2">B2</span></h2>
+                <p class="hero-desc" id="heroDescText">
+                  Rèn phản xạ đặt câu chuẩn xác qua <strong>35 cấu trúc phổ biến nhất</strong> trong Speaking &amp; Writing
+                  với <strong>1.400 câu luyện dịch Việt → Anh</strong> (<strong>20 cấu trúc B1 + 15 cấu trúc B2</strong>, mỗi cấu trúc <strong>40 câu</strong>).
+                  Mỗi bài tập đều có gợi ý từ vựng, khung câu, chấm lỗi từng từ và giọng đọc tiếng Anh tự nhiên.
+                </p>
+
+                <div class="hero-actions">
+                  <button class="btn-primary-b1" onclick="startFirstOrContinue('B1')">
+                    <span class="inline-paw-icon" data-paw="17"></span>
+                    Bắt đầu luyện B1 Level
+                  </button>
+                  <button class="btn-primary-b2" onclick="startFirstOrContinue('B2')">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Chinh phục B2 Level
+                  </button>
+                </div>
+              </div>
+
+              <div class="hero-side">
+                <div class="hero-mascot-ring" id="welcomeMascot"></div>
+                <div class="hero-kpi-strip">
+                  <div class="kpi-item">
+                    <strong id="homeTotalMastered">0/480</strong>
+                    <span>Câu đạt</span>
+                  </div>
+                  <div class="kpi-divider"></div>
+                  <div class="kpi-item">
+                    <strong id="homePawPoints">0</strong>
+                    <span>Điểm 🐾</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Two Level Roadmap Panels -->
+          <div class="level-overview-grid">
+            <div class="paw-frame level-panel panel-b1">
+              <div class="level-panel-header">
+                <div>
+                  <span class="level-pill pill-b1" id="homeB1PillCount">B1 LEVEL • 20 CẤU TRÚC</span>
+                  <h3>Khung Câu Nền Tảng VSTEP B1</h3>
+                  <p>800 câu thực chiến (40 câu/cấu trúc) giúp học viên lắp ý nhanh cho Speaking Part 1–3 &amp; Writing B1.</p>
+                </div>
+                <div class="level-stat-ring stat-b1">
+                  <strong id="homeB1Stat">0 / 240</strong>
+                  <span>hoàn thành</span>
+                </div>
+              </div>
+              <div class="paw-progress-track track-sm">
+                <div class="paw-progress-fill" id="homeB1Fill" style="width: 0%;"></div>
+              </div>
+              <div class="overview-struct-list" id="homeB1Grid"></div>
+            </div>
+
+            <div class="paw-frame level-panel panel-b2">
+              <div class="level-panel-header">
+                <div>
+                  <span class="level-pill pill-b2" id="homeB2PillCount">B2 LEVEL • 15 CẤU TRÚC</span>
+                  <h3>Cấu Trúc Ghi Điểm VSTEP B2</h3>
+                  <p>600 câu nâng cấp lập luận (40 câu/cấu trúc) với câu phức, mệnh đề mở rộng &amp; collocations học thuật B2.</p>
+                </div>
+                <div class="level-stat-ring stat-b2">
+                  <strong id="homeB2Stat">0 / 240</strong>
+                  <span>hoàn thành</span>
+                </div>
+              </div>
+              <div class="paw-progress-track track-sm">
+                <div class="paw-progress-fill fill-b2" id="homeB2Fill" style="width: 0%;"></div>
+              </div>
+              <div class="overview-struct-list" id="homeB2Grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== VIEW 2: PRACTICE WORKSPACE (SEPARATED FRAMES) ========== -->
+        <section id="practiceView" class="practice-view hidden">
+
+          <!-- Top Navigation & Badge Row -->
+          <div class="practice-top-bar">
+            <div class="practice-top-meta">
+              <span class="level-pill" id="structLevelTag">B1 LEVEL</span>
+              <span class="struct-order-chip" id="structOrderChip">Cấu trúc #1 / 12</span>
+              <span class="skill-chip"><i class="fa-solid fa-microphone-lines"></i> Speaking</span>
+              <span class="skill-chip"><i class="fa-solid fa-pen-nib"></i> Writing</span>
+            </div>
+            <div class="practice-top-nav">
+              <button class="btn-step-mini" id="btnPrevStruct" onclick="navigateStructure(-1)">
+                <i class="fa-solid fa-chevron-left"></i>
+                <span id="prevStructLabel">Cấu trúc trước</span>
+              </button>
+              <button class="btn-step-mini" id="btnNextStruct" onclick="navigateStructure(1)">
+                <span id="nextStructLabel">Cấu trúc tiếp</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- ========== KHUNG 1: KHUNG CẤU TRÚC CÂU (1 KHUNG DUY NHẤT + KHỐI HỘP 3D) ========== -->
+          <div class="paw-frame has-cat-ears structure-formula-frame">
+            <div class="cat-ears-mount" data-ears="1"></div>
+            <span class="paw-corner pc-tl" data-paw="20"></span>
+            <span class="paw-corner pc-br" data-paw="20"></span>
+
+            <div class="section-frame-head">
+              <div class="section-frame-label">
+                <span class="inline-paw-icon paw-rose" data-paw="17"></span>
+                CẤU TRÚC CÂU
+              </div>
+            </div>
+
+            <!-- Single-Frame 3D Grammar Building Blocks (no double frame, no duplicate title!) -->
+            <div class="formula-blocks-stage" id="structFormula"></div>
+
+            <div class="structure-meaning-pill">
+              <span class="meaning-tag"><span class="inline-paw-icon" data-paw="14"></span> Ý nghĩa</span>
+              <span class="meaning-text" id="structViTitle">... giúp ai làm gì</span>
+            </div>
+
+            <div class="structure-synonym-note hidden" id="structSynonymNote"></div>
+          </div>
+
+          <!-- ========== KHUNG 2: MÔ TẢ CẤU TRÚC & VÍ DỤ MẪU (2 BENTO CARDS ĐỘC LẬP, KHÔNG KHUNG LỒNG KHUNG) ========== -->
+          <div class="desc-section-wrap">
+            <div class="desc-section-bar">
+              <div class="section-frame-label">
+                <span class="inline-paw-icon paw-rose" data-paw="17"></span>
+                MÔ TẢ CẤU TRÚC &amp; VÍ DỤ MẪU
+              </div>
+              <button class="btn-collapse-desc" id="btnToggleFormula" onclick="toggleFormulaDetails()">
+                <i class="fa-solid fa-chevron-up"></i>
+                <span>Thu gọn mô tả</span>
+              </button>
+            </div>
+
+            <div id="formulaCollapsible" class="desc-grid">
+              <!-- Card A: Usage, Highlighted Key Rules & Wrong/Right Comparison -->
+              <div class="bento-card bento-usage">
+                <span class="paw-corner pc-br" data-paw="22"></span>
+                <div class="bento-head">
+                  <div class="bento-head-title">
+                    <span class="bento-icon-badge"><i class="fa-solid fa-lightbulb"></i></span>
+                    <h3>Lưu ý quan trọng</h3>
+                  </div>
+                </div>
+                <div class="bento-body usage-clean-body">
+                  <div class="usage-lead-row">
+                    <span class="usage-tag">KHI NÀO DÙNG</span>
+                    <p class="usage-text" id="structUsage"></p>
+                  </div>
+
+                  <div class="tips-clean-list" id="structTips"></div>
+
+                  <div class="mistake-compare-box" id="structMistakeBox">
+                    <div class="mistake-col mistake-wrong">
+                      <span class="mc-badge badge-wrong"><i class="fa-solid fa-xmark"></i> Tránh viết</span>
+                      <p class="mc-text" id="structMistakeWrong"></p>
+                    </div>
+                    <div class="mistake-col mistake-right">
+                      <span class="mc-badge badge-right"><i class="fa-solid fa-check"></i> Viết đúng</span>
+                      <p class="mc-text" id="structMistakeRight"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card B: Bilingual Model Example -->
+              <div class="bento-card bento-example">
+                <span class="paw-corner pc-br" data-paw="22"></span>
+                <div class="bento-head bento-head-ex">
+                  <div class="bento-head-title">
+                    <span class="bento-icon-badge icon-star"><i class="fa-solid fa-star"></i></span>
+                    <h3>Ví dụ minh họa</h3>
+                  </div>
+                  <button class="btn-speak-example" id="btnSpeakExample" onclick="speakStructureExample()" title="Nghe phát âm ví dụ mẫu">
+                    <i class="fa-solid fa-volume-high"></i> Nghe mẫu
+                  </button>
+                </div>
+                <div class="bento-body example-flow-body">
+                  <div class="ex-step-block ex-vi-block">
+                    <span class="ex-lang-pill pill-vi">TIẾNG VIỆT</span>
+                    <p class="example-vi" id="structExampleVi"></p>
+                  </div>
+                  <div class="ex-arrow-connector" aria-hidden="true">
+                    <i class="fa-solid fa-arrow-down"></i>
+                  </div>
+                  <div class="ex-step-block ex-en-block">
+                    <span class="ex-lang-pill pill-en">TIẾNG ANH CHUẨN</span>
+                    <p class="example-en" id="structExampleEn"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ========== KHUNG 3: KHUNG CHÂN MÈO LUYỆN DỊCH CÂU ========== -->
+          <div class="paw-frame has-cat-ears exercise-card" id="exerciseCard">
+            <div class="cat-ears-mount" data-ears="1"></div>
+            <span class="paw-corner pc-tl" data-paw="20"></span>
+            <span class="paw-corner pc-br" data-paw="20"></span>
+
+            <!-- Exercise Header -->
+            <div class="exercise-head">
+              <div class="exercise-meta-left">
+                <span class="q-badge" id="qNumberBadge">Câu 1 / 20</span>
+                <span class="topic-badge" id="qTopicBadge"><i class="fa-solid fa-tag"></i> Education</span>
+                <span class="status-badge hidden" id="qStatusBadge"></span>
+              </div>
+              <div class="exercise-nav-mini">
+                <button class="btn-nav-circle" id="btnPrevEx" onclick="navigateExercise(-1)" title="Câu trước (Alt + ←)">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="btn-nav-circle" id="btnNextEx" onclick="navigateExercise(1)" title="Câu tiếp theo (Alt + →)">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Prompt Stage -->
+            <div class="prompt-stage">
+              <div class="practice-mascot-wrap">
+                <div id="practiceMascot"></div>
+                <div class="mascot-mood-caption" id="mascotCaption">Dịch câu nhé!</div>
+              </div>
+              <div class="vi-prompt-box">
+                <div class="vi-prompt-label">
+                  <span class="inline-paw-icon" data-paw="14"></span>
+                  DỊCH CÂU SAU SANG TIẾNG ANH
+                </div>
+                <p class="vi-prompt-text" id="viPromptText">...</p>
+              </div>
+            </div>
+
+            <!-- Hints Toolbar -->
+            <div class="hints-toolbar">
+              <button class="btn-hint-chip" id="btnVocabHint" onclick="toggleVocabHint()">
+                <i class="fa-solid fa-book-open"></i> Gợi ý từ vựng
+              </button>
+              <button class="btn-hint-chip" id="btnCueHint" onclick="toggleCueHint()">
+                <i class="fa-solid fa-shapes"></i> Khung câu gợi ý
+              </button>
+              <button class="btn-hint-chip btn-reveal-chip" id="btnRevealAnswer" onclick="revealModelAnswer()">
+                <i class="fa-solid fa-eye"></i> Xem đáp án mẫu
+              </button>
+            </div>
+
+            <!-- Hint Panels -->
+            <div id="vocabHintPanel" class="hint-panel hidden">
+              <div class="hint-panel-title"><i class="fa-solid fa-paw"></i> Từ vựng gợi ý</div>
+              <div class="vocab-chips-wrap" id="vocabChipsWrap"></div>
+            </div>
+
+            <div id="cueHintPanel" class="hint-panel cue-panel hidden">
+              <div class="hint-panel-title"><i class="fa-solid fa-wand-magic-sparkles"></i> Gợi ý khung câu</div>
+              <div class="cue-text" id="cueText"></div>
+            </div>
+
+            <!-- Typing Input Area -->
+            <div class="answer-input-section">
+              <label for="userTranslationInput" class="input-label">
+                <span>Bài dịch tiếng Anh của bạn</span>
+                <span class="shortcut-hint">Nhấn <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>Enter</kbd> để kiểm tra nhanh</span>
+              </label>
+              <div class="textarea-paw-wrap">
+                <textarea
+                  id="userTranslationInput"
+                  class="translation-textarea"
+                  rows="3"
+                  placeholder="Nhập câu dịch tiếng Anh của bạn tại đây..."
+                  spellcheck="false"
+                  autocomplete="off"
+                ></textarea>
+                <div class="textarea-footer-bar">
+                  <span id="wordCountText" class="word-count">0 từ</span>
+                  <button class="btn-clear-text" onclick="clearUserInput()" title="Xóa nội dung đang gõ">
+                    <i class="fa-solid fa-eraser"></i> Xóa nội dung
+                  </button>
+                </div>
+              </div>
+
+              <div class="action-buttons-row">
+                <button class="btn-primary-b1 btn-check-main" id="btnCheckAnswer" onclick="checkUserAnswer()">
+                  <span class="inline-paw-icon" data-paw="17"></span>
+                  Kiểm tra đáp án
+                </button>
+                <button class="btn-outline-clean" onclick="retryCurrentExercise()">
+                  <i class="fa-solid fa-rotate-left"></i> Làm lại câu này
+                </button>
+                <button class="btn-next-clean" onclick="goNextSmart()">
+                  <span>Câu tiếp theo</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Smart Feedback Panel -->
+            <div id="feedbackPanel" class="feedback-panel hidden">
+              <div class="feedback-header" id="feedbackHeader">
+                <div class="feedback-title" id="feedbackTitle"></div>
+                <div class="feedback-score-pill" id="feedbackScorePill"></div>
+              </div>
+              <div id="wordDiffWrap" class="word-diff-wrap hidden">
+                <div class="diff-label">Đối chiếu từng từ với đáp án gần nhất:</div>
+                <div class="diff-tokens" id="wordDiffTokens"></div>
+                <div class="diff-legend">
+                  <span class="leg-item"><span class="leg-dot dot-ok"></span> Đúng</span>
+                  <span class="leg-item"><span class="leg-dot dot-miss"></span> Thiếu / Cần thêm</span>
+                  <span class="leg-item"><span class="leg-dot dot-extra"></span> Dư / Sai chính tả</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Model Answer & TTS & Explanation Card -->
+            <div id="modelAnswerPanel" class="model-answer-panel hidden">
+              <div class="model-answer-head">
+                <div class="model-label">
+                  <span class="inline-paw-icon" data-paw="15"></span>
+                  ĐÁP ÁN MẪU CHUẨN
+                </div>
+                <div class="tts-controls">
+                  <button class="btn-tts" id="btnSpeakNormal" onclick="speakModelAnswer(1.0)" title="Nghe phát âm tốc độ chuẩn">
+                    <i class="fa-solid fa-volume-high"></i> Nghe chuẩn
+                  </button>
+                  <button class="btn-tts btn-tts-slow" id="btnSpeakSlow" onclick="speakModelAnswer(0.78)" title="Nghe phát âm tốc độ chậm">
+                    <i class="fa-solid fa-gauge-simple-low"></i> Nghe chậm
+                  </button>
+                </div>
+              </div>
+
+              <div class="model-en-sentence" id="modelEnSentence"></div>
+
+              <div id="altAnswersBox" class="alt-answers-box hidden">
+                <div class="alt-title"><i class="fa-solid fa-check-double"></i> Các cách dịch đúng khác được chấp nhận:</div>
+                <ul id="altAnswersList" class="alt-list"></ul>
+              </div>
+
+              <div class="grammar-note-box">
+                <div class="note-head"><i class="fa-solid fa-cat"></i> Ghi chú từ Miss Nguyệt</div>
+                <p id="modelGrammarNote"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ========== KHUNG 4: DANH SÁCH 40 BÀI LUYỆN DỊCH (NẰM BÊN DƯỚI) ========== -->
+          <div class="paw-frame paw-map-card">
+            <div class="paw-map-bar">
+              <div class="section-frame-label">
+                <span class="inline-paw-icon paw-rose" data-paw="17"></span>
+                <span id="pawMapHeading">DANH SÁCH 40 BÀI LUYỆN DỊCH</span>
+                <span class="map-progress-pill" id="structProgressPill">0/40 đạt</span>
+              </div>
+              <div class="paw-filter-group" id="pawFilterGroup">
+                <button class="filter-chip active" data-filter="all" onclick="setExerciseFilter('all')">Tất cả</button>
+                <button class="filter-chip" data-filter="todo" onclick="setExerciseFilter('todo')">Chưa làm</button>
+                <button class="filter-chip" data-filter="mastered" onclick="setExerciseFilter('mastered')">Đã đạt</button>
+                <button class="filter-chip" data-filter="review" onclick="setExerciseFilter('review')">Cần ôn</button>
+              </div>
+            </div>
+            <div class="paw-number-grid" id="pawNumberGrid">
+              <!-- Paw buttons generated by JS -->
+            </div>
+            <div class="paw-map-legend" id="pawMapLegend">
+              <span class="legend-item">
+                <span class="legend-paw-sample" data-paw="13"></span>
+                Đã đóng dấu chân mèo (hoàn thành đúng)
+              </span>
+              <span class="legend-sep">•</span>
+              <span class="legend-tip" id="pawMapTipText">Hệ thống tự động đóng dấu chân mèo 🐾 lên từng câu sau khi học viên dịch đúng và bấm <strong>Kiểm tra đáp án</strong>.</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- ==================== MODAL: EDIT STUDENT NAME ==================== -->
+  <div id="nameModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Đặt Tên Học Viên" onclick="if(event.target===this) closeNameModal()">
+    <div class="paw-frame has-cat-ears modal-card name-modal-card">
+      <div class="cat-ears-mount" data-ears="1"></div>
+      <div class="modal-header">
+        <h3><span class="inline-paw-icon paw-rose" data-paw="17"></span> Đặt Tên Học Viên</h3>
+        <button class="btn-modal-close" onclick="closeNameModal()" aria-label="Đóng">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="name-modal-mascot" id="nameModalMascot"></div>
+        <label for="studentNameInput" class="input-label">Nhập tên của bạn để lưu tiến độ học tập:</label>
+        <input type="text" id="studentNameInput" class="cat-text-input" maxlength="32" placeholder="Ví dụ: Minh Anh, Thảo Nhi...">
+      </div>
+      <div class="modal-footer">
+        <button class="btn-outline-clean" onclick="closeNameModal()">Hủy</button>
+        <button class="btn-primary-b1" onclick="saveStudentName()">Lưu tên 🐾</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="cat-art.js?v=8.4"></script>
+  <script src="data/b1-part1.js?v=8.1"></script>
+  <script src="data/b1-part2.js?v=9.6"></script>
+  <script src="data/b2-part1.js?v=9.2"></script>
+  <script src="data/b2-part2.js?v=9.3"></script>
+  <script src="app.js?v=9.6"></script>
+</body>
+</html>
