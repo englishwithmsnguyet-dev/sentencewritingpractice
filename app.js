@@ -1222,6 +1222,78 @@
     [/\bthey'd\b/g, 'they would'], [/\bwe'd\b/g, 'we would']
   ];
 
+  var SEMANTIC_EQUIVALENTS = [
+    // UK -> US spelling
+    [/\bcentre\b/g, 'center'], [/\bcentres\b/g, 'centers'],
+    [/\bcolour\b/g, 'color'], [/\bcolours\b/g, 'colors'],
+    [/\bfavourite\b/g, 'favorite'], [/\bfavourites\b/g, 'favorites'],
+    [/\bprogramme\b/g, 'program'], [/\bprogrammes\b/g, 'programs'],
+    [/\bpractise\b/g, 'practice'], [/\bpractises\b/g, 'practices'], [/\bpractised\b/g, 'practiced'], [/\bpractising\b/g, 'practicing'],
+    [/\borganise\b/g, 'organize'], [/\borganises\b/g, 'organizes'], [/\borganised\b/g, 'organized'], [/\borganising\b/g, 'organizing'],
+    [/\borganisation\b/g, 'organization'], [/\borganisations\b/g, 'organizations'],
+    [/\brecognise\b/g, 'recognize'], [/\brealise\b/g, 'realize'], [/\bminimise\b/g, 'minimize'], [/\bmaximise\b/g, 'maximize'],
+    [/\bbehaviour\b/g, 'behavior'], [/\bbehaviours\b/g, 'behaviors'],
+    [/\bneighbourhood\b/g, 'neighborhood'], [/\bneighbourhoods\b/g, 'neighborhoods'],
+    [/\btravelling\b/g, 'traveling'], [/\btravelled\b/g, 'traveled'], [/\btraveller\b/g, 'traveler'], [/\btravellers\b/g, 'travelers'],
+    [/\bcancelled\b/g, 'canceled'], [/\blabelled\b/g, 'labeled'], [/\bmodelling\b/g, 'modeling'],
+    [/\bdefence\b/g, 'defense'], [/\blicence\b/g, 'license'], [/\banalyse\b/g, 'analyze'], [/\banalysing\b/g, 'analyzing'],
+    [/\bprioritise\b/g, 'prioritize'], [/\bcriticise\b/g, 'criticize'], [/\bemphasise\b/g, 'emphasize'],
+
+    // Numbers & currency
+    [/\b500000\b|\b500,000\b/g, 'five hundred thousand'],
+    [/\b1000000\b|\b1,000,000\b/g, 'one million'],
+    [/\b2000000\b|\b2,000,000\b/g, 'two million'],
+    [/\b3000000\b|\b3,000,000\b/g, 'three million'],
+    [/\b5000000\b|\b5,000,000\b/g, 'five million'],
+    [/\bhalf an hour\b/g, 'thirty minutes'],
+    [/\b15 mins?\b/g, 'fifteen minutes'], [/\b20 mins?\b/g, 'twenty minutes'], [/\b30 mins?\b/g, 'thirty minutes'],
+    [/\b1\b/g, 'one'], [/\b2\b/g, 'two'], [/\b3\b/g, 'three'], [/\b4\b/g, 'four'], [/\b5\b/g, 'five'],
+    [/\b6\b/g, 'six'], [/\b7\b/g, 'seven'], [/\b8\b/g, 'eight'], [/\b9\b/g, 'nine'], [/\b10\b/g, 'ten'],
+    [/\b15\b/g, 'fifteen'], [/\b20\b/g, 'twenty'], [/\b25\b/g, 'twenty five'], [/\b30\b/g, 'thirty'],
+    [/\b40\b/g, 'forty'], [/\b45\b/g, 'forty five'], [/\b50\b/g, 'fifty'], [/\b60\b/g, 'sixty'], [/\b100\b/g, 'one hundred'],
+    [/\bvnd\b|\bvnđ\b/g, 'dong'],
+
+    // Safe lexical & noun-phrase synonyms (grammar slots & verb forms remain 100% strict!)
+    [/\b(mobile phones|smart phones|smartphones|cell phones|cellphones)\b/g, 'phones'],
+    [/\b(mobile phone|smart phone|smartphone|cell phone|cellphone)\b/g, 'phone'],
+    [/\b(video games|online games|computer games|mobile games)\b/g, 'games'],
+    [/\b(a lot of|lots of|plenty of)\b/g, 'many'],
+    [/\b(every day|each day|everyday)\b/g, 'daily'],
+    [/\b(at weekends|on weekends|at the weekend|on the weekend)\b/g, 'weekends'],
+    [/\b(elderly people|older people|older adults|old people|the elderly|senior citizens)\b/g, 'older_people'],
+    [/\b(young people|youngsters|the youth|young adults)\b/g, 'young_people'],
+    [/\b(fresh graduates|new graduates|recent graduates)\b/g, 'fresh_graduates'],
+    [/\b(office workers|office staff)\b/g, 'office_workers'],
+    [/\b(local people|local residents|locals)\b/g, 'local_residents'],
+    [/\bpublic transportation\b/g, 'public transport'],
+    [/\bhigh schools\b/g, 'secondary schools'], [/\bhigh school\b/g, 'secondary school'],
+    [/\buniversities\b/g, 'colleges'], [/\buniversity\b/g, 'college'],
+    [/\bkids\b/g, 'children'], [/\bkid\b/g, 'child'],
+    [/\b(pupils|learners)\b/g, 'students'], [/\b(pupil|learner)\b/g, 'student'],
+    [/\b(workers|staff members)\b/g, 'employees'], [/\bworker\b/g, 'employee'],
+    [/\b(consumers|shoppers|buyers)\b/g, 'customers'], [/\b(consumer|shopper|buyer)\b/g, 'customer'],
+    [/\b(visitors|travelers)\b/g, 'tourists'], [/\b(visitor|traveler)\b/g, 'tourist'],
+    [/\btelevision\b/g, 'tv'],
+    [/\bmotorbikes\b/g, 'motorcycles'], [/\bmotorbike\b/g, 'motorcycle'],
+    [/\bbicycles\b/g, 'bikes'], [/\bbicycle\b/g, 'bike'],
+    [/\b(mom|mum)\b/g, 'mother'], [/\bdad\b/g, 'father'],
+    [/\b(elder brother|big brother)\b/g, 'older brother'], [/\b(elder sister|big sister)\b/g, 'older sister'],
+    [/\blittle brother\b/g, 'younger brother'], [/\blittle sister\b/g, 'younger sister'],
+    [/\bhard\b/g, 'difficult'],
+    [/\b(vital|crucial|essential|key)\b/g, 'important'],
+    [/\ban opportunity\b/g, 'a chance'],
+    [/\b(even though|though)\b/g, 'although'],
+    [/\bwhereas\b/g, 'while'],
+    [/\bresults in\b/g, 'leads to'], [/\bresult in\b/g, 'lead to'], [/\bresulted in\b/g, 'led to'],
+    [/\b(have|has|had)\s+(difficulty|trouble)\s+in\b/g, '$1 difficulty'],
+    [/\b(have|has|had)\s+trouble\b/g, '$1 difficulty'],
+    [/\blarge\b/g, 'big'], [/\bfast\b/g, 'quick'], [/\bfrequently\b/g, 'often'],
+    [/\bnormally\b/g, 'usually'], [/\b(really|quite)\b/g, 'very'],
+    [/\bought to\b/g, 'should'],
+    [/\bfixes\b/g, 'repairs'], [/\bfix\b/g, 'repair'], [/\bfixed\b/g, 'repaired'], [/\bfixing\b/g, 'repairing'],
+    [/\bpurchases\b/g, 'buys'], [/\bpurchase\b/g, 'buy'], [/\bpurchased\b/g, 'bought'], [/\bpurchasing\b/g, 'buying']
+  ];
+
   function normalizeSentence(str) {
     var s = String(str || '')
       .toLowerCase()
@@ -1232,14 +1304,20 @@
     return s.replace(/[.,!?;:"()]/g, ' ').replace(/\s+/g, ' ').trim();
   }
 
+  function canonicalizeForMatch(str) {
+    var s = normalizeSentence(str);
+    SEMANTIC_EQUIVALENTS.forEach(function (pair) {
+      s = s.replace(pair[0], pair[1]);
+    });
+    return s.replace(/\s+/g, ' ').trim();
+  }
+
   function tokenize(str) {
     var n = normalizeSentence(str);
     return n ? n.split(' ') : [];
   }
 
-  function computeWordDiff(userStr, refStr) {
-    var uWords = tokenize(userStr);
-    var rWords = tokenize(refStr);
+  function computeWordDiffArrays(uWords, rWords) {
     var m = uWords.length, n = rWords.length;
     var dp = [];
     for (var i = 0; i <= m; i++) dp[i] = new Array(n + 1).fill(0);
@@ -1270,13 +1348,26 @@
     return { score: score, tokens: tokens, exact: m === n && matched === n };
   }
 
+  function computeWordDiff(userStr, refStr) {
+    return computeWordDiffArrays(tokenize(userStr), tokenize(refStr));
+  }
+
   function evaluateAnswer(userInput, ex) {
     var candidates = [ex.en].concat(ex.accept || []);
     var best = null;
+    var uCanonStr = canonicalizeForMatch(userInput);
+    var uCanonWords = uCanonStr ? uCanonStr.split(' ') : [];
+
     for (var i = 0; i < candidates.length; i++) {
-      var diff = computeWordDiff(userInput, candidates[i]);
-      if (!best || diff.score > best.score || (diff.exact && !best.exact)) {
-        best = { ref: candidates[i], score: diff.score, tokens: diff.tokens, exact: diff.exact };
+      var rawDiff = computeWordDiff(userInput, candidates[i]);
+      var rCanonStr = canonicalizeForMatch(candidates[i]);
+      var rCanonWords = rCanonStr ? rCanonStr.split(' ') : [];
+      var canonDiff = computeWordDiffArrays(uCanonWords, rCanonWords);
+
+      var isExact = rawDiff.exact || canonDiff.exact;
+      var effScore = isExact ? 100 : Math.max(rawDiff.score, canonDiff.score);
+      if (!best || effScore > best.score || (isExact && !best.exact)) {
+        best = { ref: candidates[i], score: effScore, tokens: rawDiff.tokens, exact: isExact };
       }
     }
     return best;
