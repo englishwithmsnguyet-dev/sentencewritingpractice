@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,400;0,8..144,500;0,8..144,600;0,8..144,700;0,8..144,800;1,8..144,400;1,8..144,500&display=swap" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=8.1">
+  <link rel="stylesheet" href="styles.css?v=8.2">
 </head>
 <body>
   <!-- Subtle Paw Confetti Layer -->
@@ -139,6 +139,14 @@
         </div>
       </div>
 
+      <!-- Teacher-Only Student Management Button -->
+      <div class="teacher-manage-strip hidden" id="teacherManageSidebarWrap">
+        <button class="btn-teacher-manage-sidebar" id="btnTeacherManageSidebar" onclick="openTeacherDashboard()">
+          <i class="fa-solid fa-users-viewfinder"></i>
+          <span>Quản lý học viên</span>
+        </button>
+      </div>
+
       <!-- Per-Name Cloud & File Backup Strip -->
       <div class="sidebar-backup-bar">
         <div class="backup-btn-row">
@@ -222,6 +230,10 @@
         </div>
 
         <div class="topbar-actions">
+          <button class="btn-teacher-manage-topbar hidden" id="btnTeacherManageTopbar" onclick="openTeacherDashboard()" title="Mở bảng Quản lý học viên (chỉ dành cho Giáo viên)">
+            <i class="fa-solid fa-users-viewfinder"></i>
+            <span class="hide-sm">Quản lý HV</span>
+          </button>
           <button class="btn-topbar-backup" id="btnTopbarBackup" onclick="manualBackupProgress()" title="Sao lưu tiến độ theo tên học viên">
             <i class="fa-solid fa-cloud-arrow-up" id="topbarBackupIcon"></i>
             <span class="hide-sm" id="topbarBackupText">Sao lưu</span>
@@ -662,12 +674,93 @@
     </div>
   </div>
 
+  <!-- ==================== MODAL: TEACHER STUDENT MANAGEMENT ==================== -->
+  <div id="teacherDashboardModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Quản Lý Học Viên" onclick="if(event.target===this) closeTeacherDashboard()">
+    <div class="teacher-modal-card">
+      <div class="td-header">
+        <div class="td-header-title">
+          <span class="td-icon-badge"><i class="fa-solid fa-users-viewfinder"></i></span>
+          <div>
+            <h3>QUẢN LÝ HỌC VIÊN — LUYỆN VIẾT CÂU B1 &amp; B2</h3>
+            <p class="td-subtitle">Theo dõi danh sách học viên vào học từng ngày, số câu làm đúng &amp; thời gian luyện tập mỗi lần đăng nhập</p>
+          </div>
+        </div>
+        <div class="td-header-actions">
+          <button class="btn-td-tool" onclick="refreshTeacherDashboard()" title="Tải lại dữ liệu mới nhất từ máy chủ">
+            <i class="fa-solid fa-arrows-rotate" id="tdRefreshIcon"></i>
+            <span>Làm mới</span>
+          </button>
+          <button class="btn-td-tool btn-td-export" onclick="exportTeacherCsv()" title="Xuất bảng báo cáo ra tệp Excel (.csv)">
+            <i class="fa-solid fa-file-excel"></i>
+            <span>Xuất Excel</span>
+          </button>
+          <button class="btn-modal-close" onclick="closeTeacherDashboard()" aria-label="Đóng">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="td-filter-bar">
+        <div class="td-range-chips" id="tdRangeChips">
+          <button class="td-chip active" data-range="today" onclick="setTdRange('today')">Hôm nay</button>
+          <button class="td-chip" data-range="7days" onclick="setTdRange('7days')">7 ngày gần đây</button>
+          <button class="td-chip" data-range="all" onclick="setTdRange('all')">Tất cả</button>
+        </div>
+        <div class="td-filter-inputs">
+          <label class="td-date-wrap" title="Chọn ngày cụ thể">
+            <i class="fa-regular fa-calendar"></i>
+            <input type="date" id="tdDateFilter" onchange="onTdDatePick()">
+          </label>
+          <select id="tdClassFilter" class="td-select" onchange="renderTeacherDashboardView()">
+            <option value="ALL">Tất cả lớp</option>
+          </select>
+          <div class="td-search-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="tdSearchInput" placeholder="Tìm tên học viên..." oninput="renderTeacherDashboardView()">
+          </div>
+        </div>
+      </div>
+
+      <div class="td-kpi-grid">
+        <div class="td-kpi-card kpi-rose">
+          <div class="td-kpi-label"><i class="fa-solid fa-user-graduate"></i> Học viên vào học</div>
+          <div class="td-kpi-val" id="tdKpiStudents">0</div>
+        </div>
+        <div class="td-kpi-card kpi-indigo">
+          <div class="td-kpi-label"><i class="fa-solid fa-right-to-bracket"></i> Lượt đăng nhập</div>
+          <div class="td-kpi-val" id="tdKpiSessions">0</div>
+        </div>
+        <div class="td-kpi-card kpi-green">
+          <div class="td-kpi-label"><i class="fa-solid fa-circle-check"></i> Câu làm đúng</div>
+          <div class="td-kpi-val" id="tdKpiCorrect">0</div>
+        </div>
+        <div class="td-kpi-card kpi-amber">
+          <div class="td-kpi-label"><i class="fa-regular fa-clock"></i> Tổng thời gian luyện</div>
+          <div class="td-kpi-val" id="tdKpiDuration">0 phút</div>
+        </div>
+      </div>
+
+      <div class="td-tabs">
+        <button class="td-tab active" id="tdTabSessions" onclick="setTdTab('sessions')">
+          <i class="fa-solid fa-clock-rotate-left"></i> Nhật ký từng lần đăng nhập
+        </button>
+        <button class="td-tab" id="tdTabSummary" onclick="setTdTab('summary')">
+          <i class="fa-solid fa-ranking-star"></i> Tổng hợp tiến độ tất cả học viên
+        </button>
+      </div>
+
+      <div class="td-table-wrap" id="tdTableWrap">
+        <div class="td-empty-state">Đang tải dữ liệu học viên...</div>
+      </div>
+    </div>
+  </div>
+
   <!-- Scripts -->
   <script src="cat-art.js?v=8.4"></script>
   <script src="data/b1-part1.js?v=8.1"></script>
   <script src="data/b1-part2.js?v=9.6"></script>
   <script src="data/b2-part1.js?v=9.2"></script>
   <script src="data/b2-part2.js?v=9.3"></script>
-  <script src="app.js?v=9.6"></script>
+  <script src="app.js?v=9.7"></script>
 </body>
 </html>

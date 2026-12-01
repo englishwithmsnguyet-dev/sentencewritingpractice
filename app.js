@@ -9,12 +9,17 @@
   var PROFILE_KEY_PREFIX = 'miss_nguyet_sentence_profile_';
   var RTDB_BASE = 'https://vstep6868-default-rtdb.firebaseio.com';
   var RTDB_NODE = 'sentence_writing_progress';
+  var RTDB_SESSIONS_NODE = 'sentence_writing_sessions';
   var SESSION_LOGIN_KEY = 'vstep_sentence_session_logged_in';
+  var ACTIVE_SESSION_STORAGE_KEY = 'vstep_sentence_active_session_v1';
   var STUDENT_ACCESS_PASSWORD = 'SENTENCEWRITING';
 
   var cloudPushTimer = null;
   var cloudSyncDirty = false;
   var activeProfileSlug = '';
+  var activeSession = null;
+  var sessionTickInterval = null;
+  var sessionHeartbeatInterval = null;
 
   var appState = {
     studentName: 'Mèo Chăm Chỉ',
@@ -52,12 +57,16 @@
       if (isSessionActive() && activeProfileSlug) {
         saveProfileLocally();
         pushProfileToCloud(true);
+        flushStudentSession(true);
       }
     });
     document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'hidden' && isSessionActive() && cloudSyncDirty && activeProfileSlug) {
-        saveProfileLocally();
-        pushProfileToCloud(true);
+      if (document.visibilityState === 'hidden' && isSessionActive() && activeProfileSlug) {
+        if (cloudSyncDirty) {
+          saveProfileLocally();
+          pushProfileToCloud(true);
+        }
+        flushStudentSession(true);
       }
     });
 
@@ -750,6 +759,15 @@
     setText('sidebarFooterCount', getAllStructures().length + ' cấu trúc • ' + totalAll + ' bài dịch câu');
     setText('homeB1PillCount', 'B1 LEVEL • ' + getLevelStructures('B1').length + ' CẤU TRÚC');
     setText('homeB2PillCount', 'B2 LEVEL • ' + getLevelStructures('B2').length + ' CẤU TRÚC');
+    syncTeacherManageVisibility();
+  }
+
+  function syncTeacherManageVisibility() {
+    var show = !!appState.isTeacher;
+    var sbWrap = document.getElementById('teacherManageSidebarWrap');
+    var tbBtn = document.getElementById('btnTeacherManageTopbar');
+    if (sbWrap) sbWrap.classList.toggle('hidden', !show);
+    if (tbBtn) tbBtn.classList.toggle('hidden', !show);
   }
 
   function renderLevelTabs() {
@@ -1287,6 +1305,7 @@
     }
 
     saveState();
+    recordSessionAnswer(st, ex, !!(result.exact || result.score >= 95));
     renderHeaderAndStudentStats();
     renderLevelTabs();
     renderSidebarNav();
@@ -2015,6 +2034,7 @@
       shell.style.display = 'flex';
       if (activeProfileSlug) {
         pullProfileFromCloud(activeProfileSlug, false);
+        if (!appState.isTeacher) startOrResumeStudentSession(false);
       }
     } else {
       overlay.classList.remove('hidden');
@@ -2112,6 +2132,11 @@
           : '🐾 Chào mừng ' + appState.studentName + ' (' + appState.studentClass + ') bắt đầu luyện viết câu!'));
 
     pullProfileFromCloud(activeProfileSlug, true);
+    if (!appState.isTeacher) {
+      startOrResumeStudentSession(true);
+    } else {
+      stopStudentSessionTimers();
+    }
   };
 
   window.logoutSession = function () {
@@ -2119,7 +2144,11 @@
     if (activeProfileSlug) {
       saveProfileLocally();
       pushProfileToCloud(true, false);
+      flushStudentSession(true);
     }
+    stopStudentSessionTimers();
+    activeSession = null;
+    try { sessionStorage.removeItem(ACTIVE_SESSION_STORAGE_KEY); } catch (e) {}
     try { sessionStorage.removeItem(SESSION_LOGIN_KEY); } catch (e) {}
     var overlay = document.getElementById('loginOverlay');
     var shell = document.getElementById('appShell');
@@ -2134,6 +2163,574 @@
     if (shell) shell.style.display = 'none';
     if (overlay) overlay.classList.remove('hidden');
     if (nameEl) setTimeout(function () { nameEl.focus(); nameEl.select(); }, 80);
+  };
+
+  // ==================== STUDENT SESSION TRACKER & TEACHER MANAGEMENT DASHBOARD ====================
+  function getVietnamDateKey(ts) {
+    var d = ts ? new Date(ts) : new Date();
+    try {
+      var parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Asia/Ho_Chi_Minh',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      }).formatToParts(d);
+      var y = '', m = '', day = '';
+      parts.forEach(function (p) {
+        if (p.type === 'year') y = p.value;
+        if (p.type === 'month') m = p.value;
+        if (p.type === 'day') day = p.value;
+      });
+      if (y && m && day) return y + '-' + m + '-' + day;
+    } catch (e) {}
+    var utcMs = d.getTime() + d.getTimezoneOffset() * 60000;
+    var vn = new Date(utcMs + 7 * 3600000);
+    return vn.getFullYear() + '-' + String(vn.getMonth() + 1).padStart(2, '0') + '-' + String(vn.getDate()).padStart(2, '0');
+  }
+
+  function formatVietnamTime(ts) {
+    if (!ts) return '—';
+    var d = new Date(ts);
+    try {
+      return new Intl.DateTimeFormat('vi-VN', {
+        timeZone: 'Asia/Ho_Chi_Minh',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      }).format(d);
+    } catch (e) {
+      return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+    }
+  }
+
+  function formatVietnamDateDisplay(dateKey) {
+    if (!dateKey || dateKey.length < 10) return dateKey || '—';
+    var p = dateKey.split('-');
+    return p[2] + '/' + p[1] + '/' + p[0];
+  }
+
+  function formatDurationVN(totalSec) {
+    var sec = Math.max(0, Math.round(totalSec || 0));
+    if (sec < 60) return sec > 0 ? (sec + ' giây') : '< 1 phút';
+    var hrs = Math.floor(sec / 3600);
+    var mins = Math.floor((sec % 3600) / 60);
+    var remSec = sec % 60;
+    if (hrs > 0) return hrs + ' giờ ' + mins + ' phút';
+    if (mins < 5 && remSec > 0) return mins + ' phút ' + remSec + ' giây';
+    return mins + ' phút';
+  }
+
+  function saveActiveSessionLocal() {
+    if (!activeSession) return;
+    try {
+      sessionStorage.setItem(ACTIVE_SESSION_STORAGE_KEY, JSON.stringify(activeSession));
+    } catch (e) {}
+  }
+
+  function stopStudentSessionTimers() {
+    if (sessionTickInterval) { clearInterval(sessionTickInterval); sessionTickInterval = null; }
+    if (sessionHeartbeatInterval) { clearInterval(sessionHeartbeatInterval); sessionHeartbeatInterval = null; }
+  }
+
+  function startOrResumeStudentSession(forceNew) {
+    if (appState.isTeacher || !activeProfileSlug) return;
+    stopStudentSessionTimers();
+
+    var todayKey = getVietnamDateKey();
+    var resumed = null;
+    if (!forceNew) {
+      try {
+        var raw = sessionStorage.getItem(ACTIVE_SESSION_STORAGE_KEY);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && parsed.studentSlug === activeProfileSlug && parsed.date === todayKey && parsed.sessionId) {
+            resumed = parsed;
+          }
+        }
+      } catch (e) {}
+    }
+
+    if (resumed) {
+      activeSession = resumed;
+      activeSession.lastActiveAt = Date.now();
+    } else {
+      var now = Date.now();
+      activeSession = {
+        sessionId: 's_' + now + '_' + Math.random().toString(36).slice(2, 7),
+        date: todayKey,
+        studentSlug: activeProfileSlug,
+        studentName: appState.studentName,
+        studentClass: appState.studentClass || 'CHƯA RÕ',
+        loginAt: now,
+        lastActiveAt: now,
+        durationSeconds: 0,
+        correctInSession: 0,
+        attemptedInSession: 0,
+        correctKeys: {},
+        structuresTouched: []
+      };
+    }
+
+    saveActiveSessionLocal();
+    flushStudentSession(false);
+
+    sessionTickInterval = setInterval(function () {
+      if (!activeSession || appState.isTeacher) return;
+      if (document.visibilityState === 'visible') {
+        activeSession.durationSeconds = (activeSession.durationSeconds || 0) + 1;
+        activeSession.lastActiveAt = Date.now();
+        if (activeSession.durationSeconds % 5 === 0) saveActiveSessionLocal();
+      }
+    }, 1000);
+
+    sessionHeartbeatInterval = setInterval(function () {
+      if (activeSession && !appState.isTeacher && document.visibilityState === 'visible') {
+        flushStudentSession(false);
+      }
+    }, 30000);
+  }
+
+  function recordSessionAnswer(st, ex, isCorrect) {
+    if (appState.isTeacher || !activeProfileSlug) return;
+    if (!activeSession) startOrResumeStudentSession(false);
+    if (!activeSession) return;
+
+    activeSession.lastActiveAt = Date.now();
+    activeSession.attemptedInSession = (activeSession.attemptedInSession || 0) + 1;
+
+    var stLabel = st.level + ' #' + st.order;
+    if (!Array.isArray(activeSession.structuresTouched)) activeSession.structuresTouched = [];
+    if (activeSession.structuresTouched.indexOf(stLabel) === -1) {
+      activeSession.structuresTouched.push(stLabel);
+    }
+
+    if (isCorrect) {
+      if (!activeSession.correctKeys || typeof activeSession.correctKeys !== 'object') {
+        activeSession.correctKeys = {};
+      }
+      var k = st.id + ':' + ex.id;
+      if (!activeSession.correctKeys[k]) {
+        activeSession.correctKeys[k] = true;
+        activeSession.correctInSession = Object.keys(activeSession.correctKeys).length;
+      }
+    }
+
+    saveActiveSessionLocal();
+    flushStudentSession(false);
+  }
+
+  function flushStudentSession(useKeepalive) {
+    if (!activeSession || appState.isTeacher || !activeSession.sessionId || !activeSession.date) return;
+    activeSession.lastActiveAt = Date.now();
+    saveActiveSessionLocal();
+
+    var b1Stats = getLevelStats('B1');
+    var b2Stats = getLevelStats('B2');
+    var payload = {
+      sessionId: activeSession.sessionId,
+      date: activeSession.date,
+      studentSlug: activeSession.studentSlug,
+      studentName: appState.studentName || activeSession.studentName,
+      studentClass: appState.studentClass || activeSession.studentClass || 'CHƯA RÕ',
+      loginAt: activeSession.loginAt,
+      lastActiveAt: activeSession.lastActiveAt,
+      durationSeconds: activeSession.durationSeconds || 0,
+      correctInSession: activeSession.correctInSession || 0,
+      attemptedInSession: activeSession.attemptedInSession || 0,
+      b1Mastered: b1Stats.mastered,
+      b2Mastered: b2Stats.mastered,
+      totalMastered: b1Stats.mastered + b2Stats.mastered,
+      pawPoints: appState.pawPoints || 0,
+      structuresTouched: activeSession.structuresTouched || []
+    };
+
+    var url = RTDB_BASE + '/' + RTDB_SESSIONS_NODE + '/' + encodeURIComponent(activeSession.date) + '/' + encodeURIComponent(activeSession.sessionId) + '.json';
+    try {
+      fetch(url, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+        keepalive: !!useKeepalive
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  // ---- Teacher Dashboard State & Renderer ----
+  var tdState = {
+    range: 'today', // 'today' | '7days' | 'all' | 'date'
+    pickedDate: '',
+    tab: 'sessions', // 'sessions' | 'summary'
+    sessions: [],
+    profiles: [],
+    loading: false
+  };
+
+  window.openTeacherDashboard = function () {
+    if (!appState.isTeacher) return;
+    var modal = document.getElementById('teacherDashboardModal');
+    if (!modal) return;
+    tdState.pickedDate = getVietnamDateKey();
+    var dateInp = document.getElementById('tdDateFilter');
+    if (dateInp) dateInp.value = tdState.pickedDate;
+    modal.classList.remove('hidden');
+    toggleMobileSidebar(false);
+    window.refreshTeacherDashboard();
+  };
+
+  window.closeTeacherDashboard = function () {
+    var modal = document.getElementById('teacherDashboardModal');
+    if (modal) modal.classList.add('hidden');
+  };
+
+  window.setTdRange = function (range) {
+    tdState.range = range;
+    if (range === 'today') {
+      tdState.pickedDate = getVietnamDateKey();
+      var dateInp = document.getElementById('tdDateFilter');
+      if (dateInp) dateInp.value = tdState.pickedDate;
+    }
+    document.querySelectorAll('#tdRangeChips .td-chip').forEach(function (btn) {
+      btn.classList.toggle('active', btn.getAttribute('data-range') === range);
+    });
+    window.renderTeacherDashboardView();
+  };
+
+  window.onTdDatePick = function () {
+    var dateInp = document.getElementById('tdDateFilter');
+    if (!dateInp || !dateInp.value) return;
+    tdState.pickedDate = dateInp.value;
+    tdState.range = 'date';
+    document.querySelectorAll('#tdRangeChips .td-chip').forEach(function (btn) {
+      btn.classList.remove('active');
+    });
+    window.renderTeacherDashboardView();
+  };
+
+  window.setTdTab = function (tab) {
+    tdState.tab = tab;
+    var t1 = document.getElementById('tdTabSessions');
+    var t2 = document.getElementById('tdTabSummary');
+    if (t1) t1.classList.toggle('active', tab === 'sessions');
+    if (t2) t2.classList.toggle('active', tab === 'summary');
+    window.renderTeacherDashboardView();
+  };
+
+  window.refreshTeacherDashboard = function () {
+    if (!appState.isTeacher) return;
+    var wrap = document.getElementById('tdTableWrap');
+    var icon = document.getElementById('tdRefreshIcon');
+    if (icon) icon.classList.add('fa-spin');
+    if (wrap) wrap.innerHTML = '<div class="td-empty-state"><i class="fa-solid fa-spinner fa-spin"></i> Đang tải dữ liệu học viên từ máy chủ...</div>';
+
+    var pSessions = fetch(RTDB_BASE + '/' + RTDB_SESSIONS_NODE + '.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+    var pProfiles = fetch(RTDB_BASE + '/' + RTDB_NODE + '.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+
+    Promise.all([pSessions, pProfiles]).then(function (res) {
+      if (icon) icon.classList.remove('fa-spin');
+      var rawSessions = res[0] || {};
+      var rawProfiles = res[1] || {};
+
+      var flatSessions = [];
+      Object.keys(rawSessions).forEach(function (dateKey) {
+        var dayObj = rawSessions[dateKey];
+        if (!dayObj || typeof dayObj !== 'object') return;
+        Object.keys(dayObj).forEach(function (sid) {
+          var rec = dayObj[sid];
+          if (!rec || typeof rec !== 'object') return;
+          if (!rec.date) rec.date = dateKey;
+          flatSessions.push(rec);
+        });
+      });
+      flatSessions.sort(function (a, b) { return (b.loginAt || 0) - (a.loginAt || 0); });
+      tdState.sessions = flatSessions;
+
+      var profList = [];
+      Object.keys(rawProfiles).forEach(function (slug) {
+        var p = rawProfiles[slug];
+        if (!p || typeof p !== 'object' || p.isTeacher) return;
+        var b1Count = 0, b2Count = 0;
+        var prog = p.progress || {};
+        Object.keys(prog).forEach(function (stId) {
+          var stMap = prog[stId];
+          if (!stMap || typeof stMap !== 'object') return;
+          Object.keys(stMap).forEach(function (exId) {
+            if (stMap[exId] && stMap[exId].status === 'mastered') {
+              if (stId.indexOf('b1-') === 0) b1Count++;
+              else if (stId.indexOf('b2-') === 0) b2Count++;
+            }
+          });
+        });
+        profList.push({
+          slug: slug,
+          studentName: p.studentName || slug,
+          studentClass: p.studentClass || '—',
+          b1Mastered: b1Count,
+          b2Mastered: b2Count,
+          totalMastered: b1Count + b2Count,
+          pawPoints: p.pawPoints || 0,
+          updatedAt: p.updatedAt || 0
+        });
+      });
+      tdState.profiles = profList;
+
+      populateTdClassFilter();
+      window.renderTeacherDashboardView();
+    });
+  };
+
+  function populateTdClassFilter() {
+    var sel = document.getElementById('tdClassFilter');
+    if (!sel) return;
+    var prev = sel.value || 'ALL';
+    var clsSet = {};
+    tdState.sessions.forEach(function (s) { if (s.studentClass) clsSet[s.studentClass] = true; });
+    tdState.profiles.forEach(function (p) { if (p.studentClass && p.studentClass !== '—') clsSet[p.studentClass] = true; });
+    var classes = Object.keys(clsSet).sort();
+    sel.innerHTML = '<option value="ALL">Tất cả lớp (' + classes.length + ')</option>' +
+      classes.map(function (c) { return '<option value="' + escapeHtml(c) + '">' + escapeHtml(c) + '</option>'; }).join('');
+    if (prev && (prev === 'ALL' || clsSet[prev])) sel.value = prev;
+  }
+
+  function getFilteredTdSessions() {
+    var todayKey = getVietnamDateKey();
+    var clsVal = (document.getElementById('tdClassFilter') || {}).value || 'ALL';
+    var q = stripViTones(((document.getElementById('tdSearchInput') || {}).value || ''));
+
+    var sevenDaysAgoTs = Date.now() - 6 * 86400000;
+    var sevenDaysKey = getVietnamDateKey(sevenDaysAgoTs);
+
+    return tdState.sessions.filter(function (s) {
+      if (tdState.range === 'today' && s.date !== todayKey) return false;
+      if (tdState.range === 'date' && tdState.pickedDate && s.date !== tdState.pickedDate) return false;
+      if (tdState.range === '7days' && s.date < sevenDaysKey) return false;
+      if (clsVal !== 'ALL' && (s.studentClass || '') !== clsVal) return false;
+      if (q) {
+        var hay = stripViTones((s.studentName || '') + ' ' + (s.studentClass || ''));
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  window.renderTeacherDashboardView = function () {
+    var filteredSessions = getFilteredTdSessions();
+    var uniqueStudents = {};
+    var sumCorrect = 0;
+    var sumDuration = 0;
+
+    filteredSessions.forEach(function (s) {
+      uniqueStudents[s.studentSlug || stripViTones(s.studentName)] = true;
+      sumCorrect += (s.correctInSession || 0);
+      sumDuration += (s.durationSeconds || 0);
+    });
+
+    setText('tdKpiStudents', Object.keys(uniqueStudents).length);
+    setText('tdKpiSessions', filteredSessions.length);
+    setText('tdKpiCorrect', sumCorrect + ' câu');
+    setText('tdKpiDuration', formatDurationVN(sumDuration));
+
+    var wrap = document.getElementById('tdTableWrap');
+    if (!wrap) return;
+
+    var totalAllB1 = getLevelStats('B1').total || 800;
+    var totalAllB2 = getLevelStats('B2').total || 600;
+    var totalAllEx = totalAllB1 + totalAllB2;
+
+    if (tdState.tab === 'sessions') {
+      if (!filteredSessions.length) {
+        wrap.innerHTML = '<div class="td-empty-state">🐾 Chưa có lượt đăng nhập luyện tập nào của học viên trong khoảng thời gian đã chọn.</div>';
+        return;
+      }
+      var rowsHtml = filteredSessions.map(function (s) {
+        var startT = formatVietnamTime(s.loginAt);
+        var endT = formatVietnamTime(s.lastActiveAt || s.loginAt);
+        var durText = formatDurationVN(s.durationSeconds || Math.round(((s.lastActiveAt || s.loginAt) - (s.loginAt || 0)) / 1000));
+        var structs = Array.isArray(s.structuresTouched) ? s.structuresTouched : [];
+        var structHtml = structs.length
+          ? '<div class="td-struct-tags">' + structs.map(function (st) { return '<span class="td-struct-tag">' + escapeHtml(st) + '</span>'; }).join('') + '</div>'
+          : '<span class="td-sub-meta">Xem cấu trúc</span>';
+
+        return (
+          '<tr>' +
+            '<td class="td-center"><strong>' + escapeHtml(formatVietnamDateDisplay(s.date)) + '</strong></td>' +
+            '<td><span class="td-student-name">' + escapeHtml(s.studentName || 'Học viên') + '</span><span class="td-class-badge">' + escapeHtml(s.studentClass || '—') + '</span></td>' +
+            '<td class="td-time-range">' + escapeHtml(startT + ' → ' + endT) + '</td>' +
+            '<td class="td-center"><span class="td-duration-pill"><i class="fa-regular fa-clock"></i> ' + escapeHtml(durText) + '</span></td>' +
+            '<td class="td-center">' +
+              '<span class="td-correct-pill"><i class="fa-solid fa-paw"></i> +' + (s.correctInSession || 0) + ' câu đúng</span>' +
+              '<span class="td-sub-meta">' + (s.attemptedInSession || 0) + ' lượt bấm kiểm tra</span>' +
+            '</td>' +
+            '<td class="td-center">' +
+              '<strong>' + (s.totalMastered || 0) + '/' + totalAllEx + '</strong>' +
+              '<span class="td-sub-meta">B1: ' + (s.b1Mastered || 0) + ' • B2: ' + (s.b2Mastered || 0) + '</span>' +
+            '</td>' +
+            '<td>' + structHtml + '</td>' +
+          '</tr>'
+        );
+      }).join('');
+
+      wrap.innerHTML =
+        '<table class="td-table">' +
+          '<thead><tr>' +
+            '<th>Ngày</th>' +
+            '<th>Học viên &amp; Lớp</th>' +
+            '<th>Giờ đăng nhập</th>' +
+            '<th>Thời gian luyện</th>' +
+            '<th>Đúng trong phiên</th>' +
+            '<th>Tổng tiến độ</th>' +
+            '<th>Cấu trúc đã luyện</th>' +
+          '</tr></thead>' +
+          '<tbody>' + rowsHtml + '</tbody>' +
+        '</table>';
+    } else {
+      // Summary tab: combine all profiles + session aggregates
+      var clsVal = (document.getElementById('tdClassFilter') || {}).value || 'ALL';
+      var q = stripViTones(((document.getElementById('tdSearchInput') || {}).value || ''));
+
+      var aggMap = {};
+      tdState.profiles.forEach(function (p) {
+        aggMap[p.slug] = {
+          slug: p.slug,
+          studentName: p.studentName,
+          studentClass: p.studentClass,
+          b1Mastered: p.b1Mastered,
+          b2Mastered: p.b2Mastered,
+          totalMastered: p.totalMastered,
+          pawPoints: p.pawPoints,
+          sessionsCount: 0,
+          totalSeconds: 0,
+          lastDate: p.updatedAt ? getVietnamDateKey(p.updatedAt) : '',
+          lastTime: p.updatedAt || 0
+        };
+      });
+      tdState.sessions.forEach(function (s) {
+        var sl = s.studentSlug || slugifyStudentName(s.studentName);
+        if (!sl) return;
+        if (!aggMap[sl]) {
+          aggMap[sl] = {
+            slug: sl,
+            studentName: s.studentName || sl,
+            studentClass: s.studentClass || '—',
+            b1Mastered: s.b1Mastered || 0,
+            b2Mastered: s.b2Mastered || 0,
+            totalMastered: s.totalMastered || 0,
+            pawPoints: s.pawPoints || 0,
+            sessionsCount: 0,
+            totalSeconds: 0,
+            lastDate: s.date || '',
+            lastTime: s.lastActiveAt || s.loginAt || 0
+          };
+        }
+        aggMap[sl].sessionsCount += 1;
+        aggMap[sl].totalSeconds += (s.durationSeconds || 0);
+        if ((s.lastActiveAt || s.loginAt || 0) > aggMap[sl].lastTime) {
+          aggMap[sl].lastTime = s.lastActiveAt || s.loginAt || 0;
+          aggMap[sl].lastDate = s.date || getVietnamDateKey(aggMap[sl].lastTime);
+          if (s.studentClass) aggMap[sl].studentClass = s.studentClass;
+        }
+        if ((s.totalMastered || 0) > aggMap[sl].totalMastered) {
+          aggMap[sl].totalMastered = s.totalMastered;
+          aggMap[sl].b1Mastered = s.b1Mastered || 0;
+          aggMap[sl].b2Mastered = s.b2Mastered || 0;
+        }
+      });
+
+      var summaryList = Object.keys(aggMap).map(function (k) { return aggMap[k]; }).filter(function (item) {
+        if (clsVal !== 'ALL' && (item.studentClass || '') !== clsVal) return false;
+        if (q) {
+          var hay = stripViTones((item.studentName || '') + ' ' + (item.studentClass || ''));
+          if (hay.indexOf(q) === -1) return false;
+        }
+        return true;
+      });
+      summaryList.sort(function (a, b) {
+        return (b.totalMastered - a.totalMastered) || (b.lastTime - a.lastTime);
+      });
+
+      if (!summaryList.length) {
+        wrap.innerHTML = '<div class="td-empty-state">🐾 Chưa có dữ liệu học viên nào khớp bộ lọc.</div>';
+        return;
+      }
+
+      var sumRows = summaryList.map(function (item, idx) {
+        var lastStr = item.lastTime
+          ? (formatVietnamDateDisplay(item.lastDate || getVietnamDateKey(item.lastTime)) + ' • ' + formatVietnamTime(item.lastTime))
+          : '—';
+        return (
+          '<tr>' +
+            '<td class="td-center"><strong>' + (idx + 1) + '</strong></td>' +
+            '<td><span class="td-student-name">' + escapeHtml(item.studentName) + '</span><span class="td-class-badge">' + escapeHtml(item.studentClass || '—') + '</span></td>' +
+            '<td class="td-center"><strong>' + item.sessionsCount + '</strong> lượt</td>' +
+            '<td class="td-center"><span class="td-duration-pill"><i class="fa-regular fa-clock"></i> ' + escapeHtml(formatDurationVN(item.totalSeconds)) + '</span></td>' +
+            '<td class="td-center"><strong>' + item.b1Mastered + '</strong> / ' + totalAllB1 + '</td>' +
+            '<td class="td-center"><strong>' + item.b2Mastered + '</strong> / ' + totalAllB2 + '</td>' +
+            '<td class="td-center"><span class="td-correct-pill"><i class="fa-solid fa-paw"></i> ' + item.totalMastered + ' / ' + totalAllEx + '</span></td>' +
+            '<td class="td-center">' + escapeHtml(lastStr) + '</td>' +
+          '</tr>'
+        );
+      }).join('');
+
+      wrap.innerHTML =
+        '<table class="td-table">' +
+          '<thead><tr>' +
+            '<th>#</th>' +
+            '<th>Học viên &amp; Lớp</th>' +
+            '<th>Số phiên học</th>' +
+            '<th>Tổng thời gian</th>' +
+            '<th>B1 đạt</th>' +
+            '<th>B2 đạt</th>' +
+            '<th>Tổng câu đạt</th>' +
+            '<th>Hoạt động gần nhất</th>' +
+          '</tr></thead>' +
+          '<tbody>' + sumRows + '</tbody>' +
+        '</table>';
+    }
+  };
+
+  window.exportTeacherCsv = function () {
+    var list = getFilteredTdSessions();
+    if (!list.length) {
+      showToast('🐾 Không có dữ liệu phiên học nào để xuất Excel.');
+      return;
+    }
+    var headers = ['Ngày', 'Học viên', 'Lớp', 'Giờ đăng nhập', 'Giờ kết thúc', 'Thời gian luyện tập', 'Số câu đúng trong phiên', 'Lượt kiểm tra', 'Tổng B1 đạt', 'Tổng B2 đạt', 'Tổng câu đạt', 'Cấu trúc đã luyện'];
+    function csvCell(v) {
+      var s = String(v == null ? '' : v).replace(/"/g, '""');
+      return '"' + s + '"';
+    }
+    var lines = [headers.map(csvCell).join(',')];
+    list.forEach(function (s) {
+      lines.push([
+        formatVietnamDateDisplay(s.date),
+        s.studentName || '',
+        s.studentClass || '',
+        formatVietnamTime(s.loginAt),
+        formatVietnamTime(s.lastActiveAt || s.loginAt),
+        formatDurationVN(s.durationSeconds || 0),
+        s.correctInSession || 0,
+        s.attemptedInSession || 0,
+        s.b1Mastered || 0,
+        s.b2Mastered || 0,
+        s.totalMastered || 0,
+        Array.isArray(s.structuresTouched) ? s.structuresTouched.join(' | ') : ''
+      ].map(csvCell).join(','));
+    });
+
+    var csvContent = '\uFEFF' + lines.join('\r\n');
+    var blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'QuanLyHocVien_VietCau_' + getVietnamDateKey() + '.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    showToast('📥 Đã xuất báo cáo Excel (.csv) thành công!');
   };
 
   // ==================== MODALS, THEME & EFFECTS ====================
