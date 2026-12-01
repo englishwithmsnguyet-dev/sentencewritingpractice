@@ -49,12 +49,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "regular exercise",
+          "en": "do regular exercise",
           "vi": "tập thể dục thường xuyên"
         },
         {
           "en": "stay healthy",
-          "vi": "giữ sức khỏe, khỏe mạnh"
+          "vi": "giữ gìn sức khỏe"
         },
         {
           "en": "reduce stress",
@@ -76,8 +76,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "job opportunities",
-          "vi": "cơ hội việc làm"
+          "en": "learn English",
+          "vi": "học tiếng Anh"
+        },
+        {
+          "en": "students",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "better job opportunities",
+          "vi": "những cơ hội việc làm tốt hơn"
         },
         {
           "en": "in the future",
@@ -105,6 +113,14 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "keep in touch with",
           "vi": "giữ liên lạc với"
+        },
+        {
+          "en": "family and friends",
+          "vi": "gia đình và bạn bè"
+        },
+        {
+          "en": "easily",
+          "vi": "một cách dễ dàng"
         }
       ],
       "structureCue": "Smartphones + help + us + Vo...",
@@ -132,6 +148,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "stressful lessons",
           "vi": "những giờ học căng thẳng"
+        },
+        {
+          "en": "at school",
+          "vi": "ở trường"
         }
       ],
       "structureCue": "Listening to music + helps + me + Vo...",
@@ -148,6 +168,14 @@ window.SENTENCE_DATA.B1.push(
         "Traveling helps young people expand their knowledge about different countries."
       ],
       "hints": [
+        {
+          "en": "travel",
+          "vi": "đi du lịch"
+        },
+        {
+          "en": "young people",
+          "vi": "giới trẻ"
+        },
         {
           "en": "broaden their knowledge",
           "vi": "mở rộng kiến thức"
@@ -172,12 +200,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "develop",
-          "vi": "phát triển"
+          "en": "play sports at school",
+          "vi": "chơi thể thao ở trường"
         },
         {
-          "en": "teamwork skills",
-          "vi": "kỹ năng làm việc nhóm"
+          "en": "children",
+          "vi": "trẻ em"
+        },
+        {
+          "en": "develop teamwork skills",
+          "vi": "phát triển kỹ năng làm việc nhóm"
         },
         {
           "en": "confidence",
@@ -199,12 +231,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "improve",
-          "vi": "cải thiện"
+          "en": "read books every day",
+          "vi": "đọc sách mỗi ngày"
         },
         {
-          "en": "vocabulary",
-          "vi": "vốn từ vựng"
+          "en": "students",
+          "vi": "học sinh"
+        },
+        {
+          "en": "improve their vocabulary",
+          "vi": "cải thiện vốn từ vựng"
         },
         {
           "en": "writing skills",
@@ -226,12 +262,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "cook dinner together",
+          "vi": "cùng nhau nấu bữa tối"
+        },
+        {
           "en": "family members",
           "vi": "các thành viên trong gia đình"
         },
         {
           "en": "become closer",
           "vi": "trở nên gắn kết hơn"
+        },
+        {
+          "en": "to each other",
+          "vi": "với nhau"
         }
       ],
       "structureCue": "Cooking dinner together + helps + family members + Vo...",
@@ -249,12 +293,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "public transport",
-          "vi": "phương tiện công cộng"
+          "en": "use public transport",
+          "vi": "đi phương tiện công cộng"
         },
         {
-          "en": "traffic jams",
-          "vi": "tắc đường"
+          "en": "reduce traffic jams",
+          "vi": "giảm tắc đường"
         },
         {
           "en": "air pollution",
@@ -284,8 +328,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "nhân viên"
         },
         {
-          "en": "save time and money",
-          "vi": "tiết kiệm thời gian và tiền bạc"
+          "en": "save a lot of time",
+          "vi": "tiết kiệm rất nhiều thời gian"
+        },
+        {
+          "en": "money",
+          "vi": "tiền bạc"
         }
       ],
       "structureCue": "Working from home + helps + employees + Vo...",
@@ -313,6 +361,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "save time",
           "vi": "tiết kiệm thời gian"
+        },
+        {
+          "en": "traveling to the shops",
+          "vi": "đi lại đến cửa hàng"
         }
       ],
       "structureCue": "Online shopping + helps + busy people + Vo...",
@@ -334,12 +386,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "làm vườn"
         },
         {
-          "en": "stay active",
-          "vi": "duy trì sự năng động"
+          "en": "my grandfather",
+          "vi": "ông tôi"
         },
         {
-          "en": "fresh air",
-          "vi": "không khí trong lành"
+          "en": "stay active",
+          "vi": "năng động"
+        },
+        {
+          "en": "enjoy fresh air",
+          "vi": "tận hưởng không khí trong lành"
+        },
+        {
+          "en": "every morning",
+          "vi": "mỗi sáng"
         }
       ],
       "structureCue": "Gardening + helps + my grandfather + Vo...",
@@ -357,16 +417,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "vegetables and fruit",
-          "vi": "rau xanh và trái cây"
+          "en": "eat more vegetables and fruit",
+          "vi": "ăn nhiều rau xanh và trái cây"
         },
         {
           "en": "avoid",
-          "vi": "tránh"
+          "vi": "tránh được"
         },
         {
-          "en": "health problems",
-          "vi": "vấn đề sức khỏe"
+          "en": "many health problems",
+          "vi": "nhiều vấn đề sức khỏe"
         }
       ],
       "structureCue": "Eating more vegetables and fruit + helps + us + Vo...",
@@ -384,12 +444,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "close friend",
-          "vi": "người bạn thân"
+          "en": "talk with a close friend",
+          "vi": "trò chuyện với một người bạn thân"
         },
         {
           "en": "feel better",
           "vi": "cảm thấy tốt hơn"
+        },
+        {
+          "en": "when I am sad",
+          "vi": "khi tôi buồn"
         }
       ],
       "structureCue": "Talking with a close friend + helps + me + Vo...",
@@ -411,11 +475,15 @@ window.SENTENCE_DATA.B1.push(
           "vi": "Internet"
         },
         {
-          "en": "learning materials",
-          "vi": "tài liệu học tập"
+          "en": "students",
+          "vi": "học sinh"
         },
         {
-          "en": "quickly",
+          "en": "find free learning materials",
+          "vi": "tìm tài liệu học tập miễn phí"
+        },
+        {
+          "en": "very quickly",
           "vi": "một cách nhanh chóng"
         }
       ],
@@ -434,16 +502,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "daily plan",
-          "vi": "kế hoạch hằng ngày"
+          "en": "make a daily plan",
+          "vi": "lập kế hoạch hằng ngày"
         },
         {
           "en": "manage my time",
           "vi": "quản lý thời gian"
         },
         {
-          "en": "effectively",
-          "vi": "một cách hiệu quả"
+          "en": "more effectively",
+          "vi": "hiệu quả hơn"
         }
       ],
       "structureCue": "Making a daily plan + helps + me + Vo...",
@@ -465,8 +533,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các câu lạc bộ ở trường"
         },
         {
-          "en": "soft skills",
-          "vi": "kỹ năng mềm"
+          "en": "students",
+          "vi": "học sinh"
+        },
+        {
+          "en": "make new friends",
+          "vi": "kết bạn mới"
+        },
+        {
+          "en": "learn soft skills",
+          "vi": "học các kỹ năng mềm"
         }
       ],
       "structureCue": "School clubs + help + students + Vo...",
@@ -485,7 +561,7 @@ window.SENTENCE_DATA.B1.push(
       "hints": [
         {
           "en": "tourism",
-          "vi": "du lịch (ngành du lịch)"
+          "vi": "du lịch"
         },
         {
           "en": "local people",
@@ -494,6 +570,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "earn extra income",
           "vi": "kiếm thêm thu nhập"
+        },
+        {
+          "en": "for their families",
+          "vi": "cho gia đình của họ"
         }
       ],
       "structureCue": "Tourism + helps + local people + Vo...",
@@ -511,16 +591,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "cycling to work",
+          "en": "cycle to work",
           "vi": "đạp xe đi làm"
+        },
+        {
+          "en": "many people",
+          "vi": "nhiều người"
         },
         {
           "en": "keep fit",
           "vi": "giữ dáng"
         },
         {
-          "en": "petrol / gas",
-          "vi": "xăng"
+          "en": "save money on petrol",
+          "vi": "tiết kiệm tiền xăng"
         }
       ],
       "structureCue": "Cycling to work + helps + many people + Vo...",
@@ -542,12 +626,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "ngủ đủ giấc"
         },
         {
-          "en": "brain",
-          "vi": "bộ não"
+          "en": "our brains",
+          "vi": "bộ não của chúng ta"
+        },
+        {
+          "en": "work better",
+          "vi": "làm việc tốt hơn"
         },
         {
           "en": "the next day",
-          "vi": "ngày hôm sau"
+          "vi": "vào ngày hôm sau"
         }
       ],
       "structureCue": "Getting enough sleep + helps + our brains + Vo...",
@@ -565,12 +653,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "volunteer work",
-          "vi": "công việc tình nguyện"
+          "en": "join volunteer work",
+          "vi": "tham gia công việc tình nguyện"
         },
         {
-          "en": "difficulties",
-          "vi": "những khó khăn"
+          "en": "young people",
+          "vi": "giới trẻ"
+        },
+        {
+          "en": "understand the difficulties",
+          "vi": "hiểu những khó khăn"
         },
         {
           "en": "poor families",
@@ -596,12 +688,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "học kỳ trước"
         },
         {
-          "en": "prepare carefully for",
-          "vi": "chuẩn bị kỹ lưỡng cho"
+          "en": "my English teacher",
+          "vi": "giáo viên tiếng Anh của tôi"
         },
         {
-          "en": "speaking test",
-          "vi": "bài thi nói"
+          "en": "prepare carefully",
+          "vi": "chuẩn bị kỹ lưỡng"
+        },
+        {
+          "en": "for the speaking test",
+          "vi": "cho bài thi nói"
         }
       ],
       "structureCue": "Last semester, my English teacher + helped + me + Vo...",
@@ -623,12 +719,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "một giờ nghỉ ngắn"
         },
         {
+          "en": "in the afternoon",
+          "vi": "vào buổi chiều"
+        },
+        {
           "en": "office workers",
           "vi": "nhân viên văn phòng"
         },
         {
-          "en": "focus on",
-          "vi": "tập trung vào"
+          "en": "focus better on",
+          "vi": "tập trung tốt hơn vào"
+        },
+        {
+          "en": "their tasks",
+          "vi": "công việc"
         }
       ],
       "structureCue": "A short break... + can help + office workers + Vo...",
@@ -650,12 +754,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những chuyến đi cuối tuần"
         },
         {
-          "en": "countryside",
-          "vi": "vùng quê"
+          "en": "to the countryside",
+          "vi": "về vùng quê"
         },
         {
-          "en": "peaceful moments",
-          "vi": "những khoảnh khắc yên bình"
+          "en": "parents and children",
+          "vi": "bố mẹ và con cái"
+        },
+        {
+          "en": "enjoy peaceful moments",
+          "vi": "tận hưởng những khoảnh khắc yên bình"
+        },
+        {
+          "en": "together",
+          "vi": "bên nhau"
         }
       ],
       "structureCue": "Weekend trips... + help + parents and children + Vo...",
@@ -673,16 +785,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "warm water",
-          "vi": "nước ấm"
+          "en": "drink warm water",
+          "vi": "uống nước ấm"
+        },
+        {
+          "en": "in the morning",
+          "vi": "vào buổi sáng"
+        },
+        {
+          "en": "your body",
+          "vi": "cơ thể bạn"
         },
         {
           "en": "wake up",
-          "vi": "tỉnh táo, thức giấc"
+          "vi": "tỉnh táo"
         },
         {
-          "en": "digest food",
-          "vi": "tiêu hóa thức ăn"
+          "en": "digest food better",
+          "vi": "tiêu hóa thức ăn tốt hơn"
         }
       ],
       "structureCue": "Drinking warm water... + helps + your body + Vo and Vo...",
@@ -700,16 +820,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "play the guitar",
-          "vi": "chơi đàn ghi-ta"
+          "en": "learn to play the guitar",
+          "vi": "học chơi đàn ghi-ta"
         },
         {
-          "en": "younger brother",
-          "vi": "em trai"
+          "en": "my younger brother",
+          "vi": "em trai tôi"
         },
         {
-          "en": "much more confident",
-          "vi": "tự tin hơn nhiều"
+          "en": "feel much more confident",
+          "vi": "cảm thấy tự tin hơn nhiều"
+        },
+        {
+          "en": "at school",
+          "vi": "ở trường"
         }
       ],
       "structureCue": "Learning to play the guitar + helped + my younger brother + Vo...",
@@ -727,8 +851,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "sort rubbish",
-          "vi": "phân loại rác"
+          "en": "sort rubbish at home",
+          "vi": "phân loại rác tại nhà"
+        },
+        {
+          "en": "our city",
+          "vi": "thành phố của chúng ta"
+        },
+        {
+          "en": "keep the streets",
+          "vi": "giữ đường phố"
         },
         {
           "en": "cleaner and greener",
@@ -754,12 +886,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các lễ hội địa phương"
         },
         {
+          "en": "visitors",
+          "vi": "du khách"
+        },
+        {
+          "en": "learn more about",
+          "vi": "tìm hiểu thêm về"
+        },
+        {
           "en": "traditional food",
           "vi": "ẩm thực truyền thống"
         },
         {
-          "en": "history",
-          "vi": "lịch sử"
+          "en": "history of my hometown",
+          "vi": "lịch sử quê tôi"
         }
       ],
       "structureCue": "Local festivals + help + visitors + Vo...",
@@ -777,8 +917,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "book hotel rooms",
-          "vi": "đặt phòng khách sạn"
+          "en": "book hotel rooms early",
+          "vi": "đặt phòng khách sạn sớm"
+        },
+        {
+          "en": "tourists",
+          "vi": "du khách"
         },
         {
           "en": "save money",
@@ -804,16 +948,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "schools",
+          "vi": "các trường học"
+        },
+        {
           "en": "teenagers",
           "vi": "thanh thiếu niên"
         },
         {
-          "en": "healthy eating habits",
-          "vi": "thói quen ăn uống lành mạnh"
+          "en": "build healthy eating habits",
+          "vi": "xây dựng thói quen ăn uống lành mạnh"
         },
         {
           "en": "from a very young age",
-          "vi": "từ khi còn rất nhỏ"
+          "vi": "ngay từ khi còn nhỏ"
         }
       ],
       "structureCue": "Schools + should help + teenagers + Vo...",
@@ -831,16 +979,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "best friend",
-          "vi": "người bạn thân nhất"
+          "en": "last month",
+          "vi": "tháng trước"
         },
         {
-          "en": "move to",
-          "vi": "chuyển đến"
+          "en": "my best friend",
+          "vi": "người bạn thân nhất của tôi"
         },
         {
-          "en": "apartment",
-          "vi": "căn hộ"
+          "en": "move to a new apartment",
+          "vi": "chuyển đến một căn hộ mới"
+        },
+        {
+          "en": "near my university",
+          "vi": "gần trường đại học"
         }
       ],
       "structureCue": "Last month, my best friend + helped + me + Vo...",
@@ -859,11 +1011,19 @@ window.SENTENCE_DATA.B1.push(
       "hints": [
         {
           "en": "customer reviews",
-          "vi": "đánh giá của khách hàng"
+          "vi": "các đánh giá của khách hàng"
+        },
+        {
+          "en": "shopping websites",
+          "vi": "trang web mua sắm"
         },
         {
           "en": "buyers",
           "vi": "người mua"
+        },
+        {
+          "en": "choose good products",
+          "vi": "chọn sản phẩm tốt"
         },
         {
           "en": "at reasonable prices",
@@ -885,12 +1045,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "twice a week",
-          "vi": "hai lần một tuần"
+          "en": "swim twice a week",
+          "vi": "bơi lội hai lần một tuần"
         },
         {
-          "en": "joints",
-          "vi": "khớp xương"
+          "en": "older people",
+          "vi": "người lớn tuổi"
+        },
+        {
+          "en": "protect their joints",
+          "vi": "bảo vệ khớp xương"
         },
         {
           "en": "sleep more deeply",
@@ -912,12 +1076,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "news articles",
-          "vi": "các bài báo"
+          "en": "read short news articles",
+          "vi": "đọc các bài báo ngắn"
         },
         {
-          "en": "current events",
-          "vi": "các sự kiện hiện tại, thời sự"
+          "en": "every morning",
+          "vi": "mỗi sáng"
+        },
+        {
+          "en": "understand current events",
+          "vi": "hiểu các sự kiện hiện tại"
+        },
+        {
+          "en": "more easily",
+          "vi": "dễ dàng hơn"
         }
       ],
       "structureCue": "Reading short news articles... + will help + you + Vo...",
@@ -935,16 +1107,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "English songs",
+          "vi": "những bài hát tiếng Anh"
+        },
+        {
           "en": "clear lyrics",
-          "vi": "lời bài hát rõ ràng"
+          "vi": "lời rõ ràng"
         },
         {
           "en": "beginners",
           "vi": "người mới học"
         },
         {
-          "en": "pronunciation",
-          "vi": "phát âm"
+          "en": "remember new words",
+          "vi": "nhớ từ mới"
+        },
+        {
+          "en": "improve their pronunciation",
+          "vi": "cải thiện phát âm"
         }
       ],
       "structureCue": "English songs... + help + beginners + Vo and Vo...",
@@ -962,16 +1142,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "road signs",
-          "vi": "biển báo đường bộ"
+          "en": "clear road signs",
+          "vi": "biển báo đường bộ rõ ràng"
         },
         {
           "en": "new drivers",
-          "vi": "người mới lái xe"
+          "vi": "những người mới lái xe"
         },
         {
-          "en": "at night",
-          "vi": "vào ban đêm"
+          "en": "find the right way",
+          "vi": "tìm đúng đường"
+        },
+        {
+          "en": "safely at night",
+          "vi": "an toàn vào ban đêm"
         }
       ],
       "structureCue": "Clear road signs + can help + new drivers + Vo...",
@@ -989,16 +1173,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "share free meals",
+          "vi": "chia sẻ những bữa ăn miễn phí"
+        },
+        {
           "en": "homeless people",
           "vi": "người vô gia cư"
         },
         {
-          "en": "community",
+          "en": "the community",
           "vi": "cộng đồng"
         },
         {
-          "en": "kinder and more caring",
-          "vi": "tử tế và quan tâm hơn"
+          "en": "become kinder and more caring",
+          "vi": "trở nên tử tế và quan tâm nhau hơn"
         }
       ],
       "structureCue": "Sharing free meals... + helps + the community + Vo...",
@@ -1020,8 +1208,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các chương trình truyền hình giáo dục"
         },
         {
-          "en": "basic math and science",
-          "vi": "toán và khoa học cơ bản"
+          "en": "young children",
+          "vi": "trẻ nhỏ"
+        },
+        {
+          "en": "learn basic math and science",
+          "vi": "học toán và khoa học cơ bản"
         },
         {
           "en": "in a fun way",
@@ -1043,16 +1235,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "translation app",
-          "vi": "ứng dụng dịch thuật"
+          "en": "a free translation app",
+          "vi": "một ứng dụng dịch thuật miễn phí"
         },
         {
-          "en": "local dishes",
-          "vi": "các món ăn địa phương"
+          "en": "my parents",
+          "vi": "bố mẹ tôi"
         },
         {
-          "en": "during their trip to",
-          "vi": "trong chuyến đi tới"
+          "en": "order local dishes",
+          "vi": "gọi các món ăn địa phương"
+        },
+        {
+          "en": "during their trip to Japan",
+          "vi": "trong chuyến đi Nhật Bản"
         }
       ],
       "structureCue": "A free translation app + helped + my parents + Vo...",
@@ -1070,12 +1266,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "keep a small notebook",
+          "vi": "giữ một cuốn sổ nhỏ"
+        },
+        {
           "en": "monthly expenses",
           "vi": "chi tiêu hằng tháng"
         },
         {
-          "en": "control their spending",
-          "vi": "kiểm soát việc tiêu tiền"
+          "en": "students",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "control their spending better",
+          "vi": "kiểm soát việc tiêu tiền tốt hơn"
         }
       ],
       "structureCue": "Keeping a small notebook... + will help + students + Vo...",
@@ -1139,6 +1343,14 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các khóa học trực tuyến"
         },
         {
+          "en": "students",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "learn English at home",
+          "vi": "học tiếng Anh ở nhà"
+        },
+        {
           "en": "at their own pace",
           "vi": "theo tốc độ của riêng họ"
         }
@@ -1162,12 +1374,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các ứng dụng gọi video"
         },
         {
-          "en": "face to face",
-          "vi": "mặt đối mặt"
+          "en": "talk face to face",
+          "vi": "trò chuyện mặt đối mặt"
         },
         {
-          "en": "far away",
-          "vi": "ở xa"
+          "en": "with family far away",
+          "vi": "với gia đình ở xa"
         }
       ],
       "structureCue": "Video call apps + allow + people + to + Vo...",
@@ -1184,6 +1396,10 @@ window.SENTENCE_DATA.B1.push(
         "My company allows employees to work from home twice a week."
       ],
       "hints": [
+        {
+          "en": "my company",
+          "vi": "công ty tôi"
+        },
         {
           "en": "employees",
           "vi": "nhân viên"
@@ -1216,8 +1432,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "vé tàu giá rẻ"
         },
         {
-          "en": "other cities",
-          "vi": "các thành phố khác"
+          "en": "students",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "travel to other cities",
+          "vi": "đi du lịch đến các thành phố khác"
         },
         {
           "en": "during holidays",
@@ -1239,8 +1459,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "my parents",
+          "vi": "bố mẹ tôi"
+        },
+        {
           "en": "hang out with",
           "vi": "đi chơi với"
+        },
+        {
+          "en": "my friends",
+          "vi": "bạn bè"
         },
         {
           "en": "on Saturday evenings",
@@ -1262,12 +1490,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "smartwatch",
-          "vi": "đồng hồ thông minh"
+          "en": "a smartwatch",
+          "vi": "một chiếc đồng hồ thông minh"
         },
         {
-          "en": "track",
-          "vi": "theo dõi"
+          "en": "users",
+          "vi": "người dùng"
+        },
+        {
+          "en": "track their daily steps",
+          "vi": "theo dõi số bước chân hằng ngày"
         },
         {
           "en": "heart rate",
@@ -1289,12 +1521,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "online shopping",
+          "vi": "mua sắm trực tuyến"
+        },
+        {
+          "en": "customers",
+          "vi": "khách hàng"
+        },
+        {
           "en": "order products",
           "vi": "đặt mua sản phẩm"
         },
         {
-          "en": "all over the world",
-          "vi": "khắp nơi trên thế giới"
+          "en": "from all over the world",
+          "vi": "từ khắp nơi trên thế giới"
         }
       ],
       "structureCue": "Online shopping + allows + customers + to + Vo...",
@@ -1312,12 +1552,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "flexible schedule",
-          "vi": "lịch trình linh hoạt"
+          "en": "a flexible schedule",
+          "vi": "một lịch trình linh hoạt"
         },
         {
-          "en": "spend time on",
-          "vi": "dành thời gian cho"
+          "en": "young people",
+          "vi": "người trẻ"
+        },
+        {
+          "en": "spend more time on",
+          "vi": "dành nhiều thời gian hơn cho"
+        },
+        {
+          "en": "their hobbies",
+          "vi": "sở thích của họ"
         }
       ],
       "structureCue": "A flexible schedule + allows + young people + to + Vo...",
@@ -1335,12 +1583,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "having a small garden",
-          "vi": "việc có một khu vườn nhỏ"
+          "en": "have a small garden",
+          "vi": "có một khu vườn nhỏ"
+        },
+        {
+          "en": "my grandmother",
+          "vi": "bà tôi"
         },
         {
           "en": "grow fresh vegetables",
           "vi": "trồng rau sạch"
+        },
+        {
+          "en": "at home",
+          "vi": "ngay tại nhà"
         }
       ],
       "structureCue": "Having a small garden + allows + my grandmother + to + Vo...",
@@ -1362,12 +1618,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các trạm tái chế"
         },
         {
-          "en": "residents",
-          "vi": "người dân, cư dân"
+          "en": "in the neighborhood",
+          "vi": "trong khu phố"
         },
         {
-          "en": "sort plastic bottles",
-          "vi": "phân loại chai nhựa"
+          "en": "residents",
+          "vi": "người dân"
+        },
+        {
+          "en": "sort plastic bottles and paper",
+          "vi": "phân loại chai nhựa và giấy"
+        },
+        {
+          "en": "easily",
+          "vi": "dễ dàng"
         }
       ],
       "structureCue": "Recycling stations... + allow + residents + to + Vo...",
@@ -1389,12 +1653,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "mạng xã hội"
         },
         {
+          "en": "users",
+          "vi": "người dùng"
+        },
+        {
           "en": "share photos",
           "vi": "chia sẻ ảnh"
         },
         {
           "en": "daily stories",
           "vi": "câu chuyện hằng ngày"
+        },
+        {
+          "en": "with their friends",
+          "vi": "với bạn bè"
         }
       ],
       "structureCue": "Social media + allows + users + to + Vo...",
@@ -1422,6 +1694,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "order lunch",
           "vi": "đặt bữa trưa"
+        },
+        {
+          "en": "very quickly",
+          "vi": "nhanh chóng"
         }
       ],
       "structureCue": "Food delivery apps + allow + office workers + to + Vo...",
@@ -1439,12 +1715,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "borrow",
-          "vi": "mượn"
+          "en": "the school library",
+          "vi": "thư viện trường học"
         },
         {
-          "en": "up to five books",
-          "vi": "tối đa năm quyển sách"
+          "en": "students",
+          "vi": "học sinh"
+        },
+        {
+          "en": "borrow up to five books",
+          "vi": "mượn tối đa năm quyển sách"
         },
         {
           "en": "at a time",
@@ -1466,12 +1746,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "hometown",
-          "vi": "quê hương"
+          "en": "the new park",
+          "vi": "công viên mới"
         },
         {
-          "en": "outdoor sports",
-          "vi": "thể thao ngoài trời"
+          "en": "in my hometown",
+          "vi": "ở quê tôi"
+        },
+        {
+          "en": "children",
+          "vi": "trẻ em"
+        },
+        {
+          "en": "play outdoor sports",
+          "vi": "chơi thể thao ngoài trời"
         },
         {
           "en": "safely",
@@ -1497,12 +1785,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các nhóm trò chuyện trực tuyến"
         },
         {
+          "en": "old friends",
+          "vi": "bạn cũ"
+        },
+        {
           "en": "stay in touch",
           "vi": "giữ liên lạc"
         },
         {
-          "en": "different cities",
-          "vi": "các thành phố khác nhau"
+          "en": "while living in different cities",
+          "vi": "khi sống ở các thành phố khác nhau"
         }
       ],
       "structureCue": "Online chat groups + allow + old friends + to + Vo...",
@@ -1520,8 +1812,8 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "subway system",
-          "vi": "hệ thống tàu điện ngầm"
+          "en": "the new subway system",
+          "vi": "hệ thống tàu điện ngầm mới"
         },
         {
           "en": "reach the city center",
@@ -1529,7 +1821,7 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "in twenty minutes",
-          "vi": "trong hai mươi phút"
+          "vi": "chỉ trong hai mươi phút"
         }
       ],
       "structureCue": "The new subway system + allows + people + to + Vo...",
@@ -1551,12 +1843,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "năm ngoái"
         },
         {
-          "en": "boss",
-          "vi": "sếp"
+          "en": "my boss",
+          "vi": "sếp tôi"
         },
         {
-          "en": "short English course",
-          "vi": "khóa học tiếng Anh ngắn hạn"
+          "en": "join",
+          "vi": "tham gia"
+        },
+        {
+          "en": "a short English course",
+          "vi": "một khóa học tiếng Anh ngắn hạn"
         }
       ],
       "structureCue": "Last year, my boss + allowed + me + to + Vo...",
@@ -1574,12 +1870,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "music apps",
+          "vi": "các ứng dụng nghe nhạc"
+        },
+        {
           "en": "listeners",
           "vi": "người nghe"
         },
         {
-          "en": "favorite playlists",
-          "vi": "danh sách phát yêu thích"
+          "en": "create their own favorite playlists",
+          "vi": "tạo danh sách phát yêu thích của riêng mình"
+        },
+        {
+          "en": "easily",
+          "vi": "dễ dàng"
         }
       ],
       "structureCue": "Music apps + allow + listeners + to + Vo...",
@@ -1601,12 +1905,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "sách điện tử"
         },
         {
-          "en": "carry",
-          "vi": "mang theo"
+          "en": "readers",
+          "vi": "người đọc"
         },
         {
-          "en": "small device",
-          "vi": "thiết bị nhỏ"
+          "en": "carry hundreds of books",
+          "vi": "mang theo hàng trăm cuốn sách"
+        },
+        {
+          "en": "in one small device",
+          "vi": "trong một thiết bị nhỏ"
         }
       ],
       "structureCue": "E-books + allow + readers + to + Vo...",
@@ -1628,12 +1936,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "Internet tốc độ cao"
         },
         {
-          "en": "work together",
-          "vi": "làm việc cùng nhau"
+          "en": "teams",
+          "vi": "các nhóm"
         },
         {
-          "en": "different places",
-          "vi": "nhiều nơi khác nhau"
+          "en": "work together easily",
+          "vi": "làm việc cùng nhau một cách dễ dàng"
+        },
+        {
+          "en": "from different places",
+          "vi": "từ nhiều nơi khác nhau"
         }
       ],
       "structureCue": "High-speed internet + allows + teams + to + Vo...",
@@ -1651,12 +1963,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "youth club",
-          "vi": "câu lạc bộ thanh niên"
+          "en": "our youth club",
+          "vi": "câu lạc bộ thanh niên của chúng tôi"
         },
         {
-          "en": "free English classes",
-          "vi": "các lớp tiếng Anh miễn phí"
+          "en": "college students",
+          "vi": "sinh viên đại học"
+        },
+        {
+          "en": "teach free English classes",
+          "vi": "dạy các lớp tiếng Anh miễn phí"
+        },
+        {
+          "en": "to poor children",
+          "vi": "cho trẻ em nghèo"
         }
       ],
       "structureCue": "Our youth club + allows + college students + to Vo...",
@@ -1678,12 +1998,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "hôm qua"
         },
         {
-          "en": "dictionaries",
-          "vi": "từ điển"
+          "en": "our teacher",
+          "vi": "giáo viên của chúng tôi"
         },
         {
-          "en": "reading practice",
-          "vi": "buổi luyện đọc"
+          "en": "use dictionaries",
+          "vi": "dùng từ điển"
+        },
+        {
+          "en": "during the English reading practice",
+          "vi": "trong buổi luyện đọc tiếng Anh"
         }
       ],
       "structureCue": "Yesterday, our teacher + allowed + us + to Vo...",
@@ -1701,16 +2025,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "community clinic",
-          "vi": "phòng khám cộng đồng"
+          "en": "the new community clinic",
+          "vi": "phòng khám cộng đồng mới"
         },
         {
           "en": "elderly residents",
           "vi": "cư dân cao tuổi"
         },
         {
-          "en": "free health checks",
-          "vi": "khám sức khỏe miễn phí"
+          "en": "get free health checks",
+          "vi": "được khám sức khỏe miễn phí"
+        },
+        {
+          "en": "every month",
+          "vi": "mỗi tháng"
         }
       ],
       "structureCue": "The new community clinic + will allow + elderly residents + to Vo...",
@@ -1728,8 +2056,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "family meetings",
-          "vi": "buổi họp gia đình"
+          "en": "Sunday family meetings",
+          "vi": "những buổi họp gia đình vào Chủ nhật"
+        },
+        {
+          "en": "every member",
+          "vi": "mỗi thành viên"
         },
         {
           "en": "share their opinions",
@@ -1737,7 +2069,7 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "plan the week",
-          "vi": "lên kế hoạch cho tuần"
+          "vi": "lên kế hoạch cho tuần mới"
         }
       ],
       "structureCue": "Sunday family meetings + allow + every member + to Vo...",
@@ -1759,12 +2091,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các ứng dụng ngân hàng di động"
         },
         {
-          "en": "electricity and water bills",
-          "vi": "hóa đơn điện nước"
+          "en": "users",
+          "vi": "người dùng"
+        },
+        {
+          "en": "pay electricity and water bills",
+          "vi": "thanh toán hóa đơn điện nước"
         },
         {
           "en": "in seconds",
-          "vi": "trong vài giây"
+          "vi": "chỉ trong vài giây"
         }
       ],
       "structureCue": "Mobile banking apps + can allow + users + to Vo...",
@@ -1782,12 +2118,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "work part-time",
-          "vi": "làm bán thời gian"
+          "en": "work part-time at a cafe",
+          "vi": "làm thêm bán thời gian tại quán cà phê"
         },
         {
-          "en": "cover living costs",
-          "vi": "trang trải chi phí sinh hoạt"
+          "en": "university students",
+          "vi": "sinh viên đại học"
+        },
+        {
+          "en": "cover",
+          "vi": "trang trải"
+        },
+        {
+          "en": "monthly living costs",
+          "vi": "chi phí sinh hoạt hằng tháng"
         }
       ],
       "structureCue": "Working part-time... + allows + university students + to Vo...",
@@ -1809,8 +2153,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các chuyến bay thẳng"
         },
         {
-          "en": "several hours",
-          "vi": "vài giờ"
+          "en": "between the two cities",
+          "vi": "giữa hai thành phố"
+        },
+        {
+          "en": "travelers",
+          "vi": "du khách"
+        },
+        {
+          "en": "save several hours",
+          "vi": "tiết kiệm được vài giờ"
         },
         {
           "en": "travel time",
@@ -1832,12 +2184,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "photography workshop",
-          "vi": "lớp học/hội thảo nhiếp ảnh"
+          "en": "join a photography workshop",
+          "vi": "tham gia một lớp học nhiếp ảnh"
+        },
+        {
+          "en": "last summer",
+          "vi": "mùa hè năm ngoái"
+        },
+        {
+          "en": "take much better",
+          "vi": "chụp được đẹp hơn nhiều"
         },
         {
           "en": "landscape photos",
-          "vi": "ảnh phong cảnh"
+          "vi": "những bức ảnh phong cảnh"
         }
       ],
       "structureCue": "Joining a photography workshop... + allowed + me + to Vo...",
@@ -1859,12 +2219,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "xe buýt điện"
         },
         {
-          "en": "harmful smoke",
-          "vi": "khói độc hại"
+          "en": "the city",
+          "vi": "thành phố"
         },
         {
-          "en": "main streets",
-          "vi": "các tuyến đường chính"
+          "en": "reduce harmful smoke",
+          "vi": "giảm lượng khói độc hại"
+        },
+        {
+          "en": "on busy main streets",
+          "vi": "trên các tuyến đường chính đông đúc"
         }
       ],
       "structureCue": "Electric buses + will allow + the city + to Vo...",
@@ -1882,16 +2246,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "night market",
-          "vi": "chợ đêm"
+          "en": "the weekend night market",
+          "vi": "chợ đêm cuối tuần"
         },
         {
           "en": "local farmers",
           "vi": "nông dân địa phương"
         },
         {
-          "en": "directly to",
-          "vi": "trực tiếp cho"
+          "en": "sell fresh fruit",
+          "vi": "bán trái cây tươi"
+        },
+        {
+          "en": "directly to tourists",
+          "vi": "trực tiếp cho khách du lịch"
         }
       ],
       "structureCue": "The weekend night market + allows + local farmers + to Vo...",
@@ -1909,16 +2277,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "cooking videos",
-          "vi": "các video nấu ăn"
+          "en": "cooking videos on YouTube",
+          "vi": "các video nấu ăn trên YouTube"
         },
         {
-          "en": "international dishes",
-          "vi": "những món ăn quốc tế"
+          "en": "beginners",
+          "vi": "người mới bắt đầu"
+        },
+        {
+          "en": "try simple international dishes",
+          "vi": "thử nấu những món ăn quốc tế đơn giản"
         },
         {
           "en": "in their own kitchen",
-          "vi": "tại bếp của riêng họ"
+          "vi": "ngay tại bếp nhà mình"
         }
       ],
       "structureCue": "Cooking videos... + allow + beginners + to Vo...",
@@ -1936,8 +2308,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "public park",
-          "vi": "công viên công cộng"
+          "en": "live near a public park",
+          "vi": "sống gần một công viên công cộng"
+        },
+        {
+          "en": "busy adults",
+          "vi": "người lớn bận rộn"
         },
         {
           "en": "jog safely",
@@ -1963,12 +2339,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "roommate",
-          "vi": "bạn cùng phòng"
+          "en": "my roommate",
+          "vi": "bạn cùng phòng của tôi"
+        },
+        {
+          "en": "borrow his laptop",
+          "vi": "mượn máy tính xách tay của anh ấy"
         },
         {
           "en": "break down",
-          "vi": "bị hỏng (máy móc)"
+          "vi": "bị hỏng"
         },
         {
           "en": "before an exam",
@@ -1990,8 +2370,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "modern supermarkets",
+          "vi": "các siêu thị hiện đại"
+        },
+        {
           "en": "shoppers",
           "vi": "người mua hàng"
+        },
+        {
+          "en": "pay with cards or QR codes",
+          "vi": "thanh toán bằng thẻ hoặc mã QR"
         },
         {
           "en": "instead of cash",
@@ -2013,8 +2401,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "student sports card",
+          "en": "a student sports card",
           "vi": "thẻ thể thao sinh viên"
+        },
+        {
+          "en": "members",
+          "vi": "thành viên"
+        },
+        {
+          "en": "use the university swimming pool and gym",
+          "vi": "sử dụng hồ bơi và phòng tập của trường đại học"
         },
         {
           "en": "for free",
@@ -2036,8 +2432,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "public libraries",
-          "vi": "các thư viện công cộng"
+          "en": "borrow books from public libraries",
+          "vi": "mượn sách từ các thư viện công cộng"
+        },
+        {
+          "en": "readers",
+          "vi": "người đọc"
         },
         {
           "en": "explore many topics",
@@ -2063,8 +2463,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "outdoor concert",
+          "en": "the outdoor concert",
           "vi": "buổi hòa nhạc ngoài trời"
+        },
+        {
+          "en": "last weekend",
+          "vi": "cuối tuần trước"
+        },
+        {
+          "en": "young local bands",
+          "vi": "các ban nhạc trẻ địa phương"
         },
         {
           "en": "perform",
@@ -2090,8 +2498,8 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "bridge over the river",
-          "vi": "cây cầu bắc qua sông"
+          "en": "the new bridge over the river",
+          "vi": "cây cầu mới bắc qua sông"
         },
         {
           "en": "local commuters",
@@ -2100,6 +2508,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "cross town",
           "vi": "băng qua thị trấn"
+        },
+        {
+          "en": "much faster",
+          "vi": "nhanh hơn nhiều"
         }
       ],
       "structureCue": "The new bridge... + will allow + local commuters + to Vo...",
@@ -2122,11 +2534,15 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "charity shops",
-          "vi": "cửa hàng từ thiện"
+          "vi": "các cửa hàng từ thiện"
         },
         {
           "en": "low-income families",
           "vi": "các gia đình thu nhập thấp"
+        },
+        {
+          "en": "buy warm winter coats cheaply",
+          "vi": "mua áo khoác mùa đông ấm áp với giá rẻ"
         }
       ],
       "structureCue": "Donating old clothes... + allows + low-income families + to Vo...",
@@ -2148,12 +2564,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các trang tin tức trực tuyến"
         },
         {
-          "en": "international events",
-          "vi": "những sự kiện quốc tế"
+          "en": "readers",
+          "vi": "độc giả"
         },
         {
-          "en": "as soon as",
-          "vi": "ngay khi"
+          "en": "follow important international events",
+          "vi": "theo dõi những sự kiện quốc tế quan trọng"
+        },
+        {
+          "en": "as soon as they happen",
+          "vi": "ngay khi chúng xảy ra"
         }
       ],
       "structureCue": "Online news websites + allow + readers + to Vo...",
@@ -2221,8 +2641,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "tập thể dục thường xuyên"
         },
         {
-          "en": "physical and mental health",
-          "vi": "sức khỏe thể chất lẫn tinh thần"
+          "en": "both ... and ...",
+          "vi": "cả ... lẫn ..."
+        },
+        {
+          "en": "physical health",
+          "vi": "sức khỏe thể chất"
+        },
+        {
+          "en": "mental health",
+          "vi": "sức khỏe tinh thần"
         }
       ],
       "structureCue": "Regular exercise + has a positive impact on + N...",
@@ -2244,6 +2672,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "một người giáo viên tốt"
         },
         {
+          "en": "students'",
+          "vi": "của học sinh"
+        },
+        {
           "en": "learning motivation",
           "vi": "động lực học tập"
         }
@@ -2262,6 +2694,14 @@ window.SENTENCE_DATA.B1.push(
         "Reading books every night has a positive effect on kids' vocabulary and imagination."
       ],
       "hints": [
+        {
+          "en": "read books every night",
+          "vi": "đọc sách mỗi tối"
+        },
+        {
+          "en": "young children's",
+          "vi": "của trẻ nhỏ"
+        },
         {
           "en": "vocabulary",
           "vi": "vốn từ vựng"
@@ -2290,8 +2730,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những bữa tối ấm cúng bên gia đình"
         },
         {
-          "en": "mood and happiness",
-          "vi": "tâm trạng và hạnh phúc"
+          "en": "children's",
+          "vi": "của trẻ em"
+        },
+        {
+          "en": "mood",
+          "vi": "tâm trạng"
+        },
+        {
+          "en": "happiness",
+          "vi": "hạnh phúc"
         }
       ],
       "structureCue": "Warm family dinners + have a positive impact on + N...",
@@ -2309,12 +2757,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "new places",
-          "vi": "những nơi mới"
+          "en": "travel to new places",
+          "vi": "đi du lịch đến những nơi mới"
         },
         {
-          "en": "our view of the world",
-          "vi": "cách nhìn của chúng ta về thế giới"
+          "en": "our view",
+          "vi": "cách nhìn của chúng ta"
+        },
+        {
+          "en": "of the world",
+          "vi": "về thế giới"
         }
       ],
       "structureCue": "Traveling to new places + has a positive impact on + N...",
@@ -2332,8 +2784,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "listen to soft music",
+          "vi": "nghe nhạc nhẹ"
+        },
+        {
           "en": "while studying",
           "vi": "trong lúc học"
+        },
+        {
+          "en": "many students'",
+          "vi": "của nhiều sinh viên"
         },
         {
           "en": "concentration",
@@ -2359,8 +2819,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những người bạn tốt"
         },
         {
-          "en": "confidence and habits",
-          "vi": "sự tự tin và thói quen"
+          "en": "our confidence",
+          "vi": "sự tự tin của chúng ta"
+        },
+        {
+          "en": "habits",
+          "vi": "thói quen"
         }
       ],
       "structureCue": "Good friends + have a positive impact on + N...",
@@ -2382,8 +2846,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các công viên xanh"
         },
         {
-          "en": "beauty of the city",
-          "vi": "vẻ đẹp của thành phố"
+          "en": "the air",
+          "vi": "không khí"
+        },
+        {
+          "en": "beauty",
+          "vi": "vẻ đẹp"
+        },
+        {
+          "en": "of the city",
+          "vi": "của thành phố"
         }
       ],
       "structureCue": "Green parks + have a positive impact on + N...",
@@ -2405,8 +2877,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các hoạt động thể thao ngoài trời"
         },
         {
-          "en": "health and energy",
-          "vi": "sức khỏe và năng lượng"
+          "en": "students'",
+          "vi": "của học sinh"
+        },
+        {
+          "en": "health",
+          "vi": "sức khỏe"
+        },
+        {
+          "en": "energy",
+          "vi": "năng lượng"
         }
       ],
       "structureCue": "Outdoor sports activities + have a positive impact on + N...",
@@ -2432,8 +2912,8 @@ window.SENTENCE_DATA.B1.push(
           "vi": "như vẽ tranh"
         },
         {
-          "en": "mental health",
-          "vi": "sức khỏe tinh thần"
+          "en": "our mental health",
+          "vi": "sức khỏe tinh thần của chúng ta"
         }
       ],
       "structureCue": "Creative hobbies like painting + have a positive impact on + N...",
@@ -2454,8 +2934,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "ngủ đủ giấc"
         },
         {
-          "en": "memory and mood",
-          "vi": "trí nhớ và tinh thần"
+          "en": "every night",
+          "vi": "mỗi đêm"
+        },
+        {
+          "en": "students' memory",
+          "vi": "trí nhớ của học sinh"
+        },
+        {
+          "en": "mood",
+          "vi": "tinh thần"
         }
       ],
       "structureCue": "Getting enough sleep every night + has a positive impact on + students' memory and mood.",
@@ -2477,6 +2965,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "học nhóm"
         },
         {
+          "en": "students'",
+          "vi": "của sinh viên"
+        },
+        {
           "en": "communication skills",
           "vi": "kỹ năng giao tiếp"
         }
@@ -2496,8 +2988,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "friendly working environment",
-          "vi": "môi trường làm việc thân thiện"
+          "en": "a friendly working environment",
+          "vi": "một môi trường làm việc thân thiện"
+        },
+        {
+          "en": "employees'",
+          "vi": "của nhân viên"
         },
         {
           "en": "work performance",
@@ -2519,12 +3015,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "vegetables and fruit",
-          "vi": "rau xanh và trái cây"
+          "en": "eat more vegetables and fruit",
+          "vi": "ăn nhiều rau xanh và trái cây"
         },
         {
-          "en": "skin and health",
-          "vi": "làn da và sức khỏe"
+          "en": "our skin",
+          "vi": "làn da của chúng ta"
+        },
+        {
+          "en": "health",
+          "vi": "sức khỏe"
         }
       ],
       "structureCue": "Eating more vegetables and fruit + has a positive impact on + our skin and health.",
@@ -2546,8 +3046,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các hoạt động tình nguyện"
         },
         {
-          "en": "local community",
-          "vi": "cộng đồng địa phương"
+          "en": "the development",
+          "vi": "sự phát triển"
+        },
+        {
+          "en": "of the local community",
+          "vi": "của cộng đồng địa phương"
         }
       ],
       "structureCue": "Volunteer activities + have a positive impact on + the development of the local community.",
@@ -2571,6 +3075,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "air quality",
           "vi": "chất lượng không khí"
+        },
+        {
+          "en": "in the city",
+          "vi": "trong thành phố"
         }
       ],
       "structureCue": "Planting more trees + has a positive impact on + air quality in the city.",
@@ -2592,8 +3100,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "thức dậy sớm"
         },
         {
-          "en": "daily routine",
-          "vi": "thói quen sinh hoạt hàng ngày"
+          "en": "every morning",
+          "vi": "mỗi sáng"
+        },
+        {
+          "en": "my daily routine",
+          "vi": "thói quen sinh hoạt hàng ngày của tôi"
         }
       ],
       "structureCue": "Waking up early every morning + has a positive impact on + my daily routine.",
@@ -2615,6 +3127,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các ứng dụng học tiếng Anh"
         },
         {
+          "en": "learners'",
+          "vi": "của người học"
+        },
+        {
           "en": "listening skills",
           "vi": "kỹ năng nghe"
         }
@@ -2634,8 +3150,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "encouragement",
-          "vi": "sự động viên"
+          "en": "encouragement from parents",
+          "vi": "sự động viên từ cha mẹ"
+        },
+        {
+          "en": "young children's",
+          "vi": "của trẻ nhỏ"
         },
         {
           "en": "confidence",
@@ -2661,8 +3181,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "du lịch địa phương"
         },
         {
-          "en": "income",
+          "en": "the income",
           "vi": "thu nhập"
+        },
+        {
+          "en": "of people in the area",
+          "vi": "của người dân trong vùng"
         }
       ],
       "structureCue": "Local tourism + has a positive impact on + the income of people in the area.",
@@ -2681,12 +3205,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "beach clean-up",
-          "vi": "buổi dọn dẹp bãi biển"
+          "en": "join a beach clean-up",
+          "vi": "tham gia buổi dọn dẹp bãi biển"
         },
         {
-          "en": "awareness of",
-          "vi": "nhận thức về"
+          "en": "last month",
+          "vi": "tháng trước"
+        },
+        {
+          "en": "my awareness of",
+          "vi": "nhận thức của tôi về"
         },
         {
           "en": "environmental protection",
@@ -2708,12 +3236,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "clean water",
-          "vi": "nước sạch"
+          "en": "drink enough clean water",
+          "vi": "uống đủ nước sạch"
+        },
+        {
+          "en": "every day",
+          "vi": "mỗi ngày"
         },
         {
           "en": "keep your body active",
-          "vi": "giữ cho cơ thể năng động"
+          "vi": "giữ cho cơ thể bạn luôn năng động"
         }
       ],
       "structureCue": "Drinking enough clean water... + has a positive impact on + V-ing...",
@@ -2735,12 +3267,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các trò chơi tương tác trên lớp"
         },
         {
-          "en": "interest in",
-          "vi": "sự hứng thú với"
+          "en": "children's interest in",
+          "vi": "sự hứng thú của trẻ em với"
         },
         {
-          "en": "foreign languages",
-          "vi": "ngoại ngữ"
+          "en": "learn foreign languages",
+          "vi": "học ngoại ngữ"
         }
       ],
       "structureCue": "Interactive classroom games + have a positive impact on + N...",
@@ -2758,12 +3290,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "clear feedback",
-          "vi": "phản hồi rõ ràng"
+          "en": "clear feedback from managers",
+          "vi": "phản hồi rõ ràng từ người quản lý"
         },
         {
-          "en": "managers",
-          "vi": "người quản lý"
+          "en": "improve",
+          "vi": "cải thiện"
         },
         {
           "en": "new employees' skills",
@@ -2785,12 +3317,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "grandparents",
-          "vi": "ông bà"
+          "en": "spend Sunday afternoons",
+          "vi": "dành buổi chiều Chủ nhật"
         },
         {
-          "en": "respect for",
-          "vi": "sự tôn trọng đối với"
+          "en": "with grandparents",
+          "vi": "bên ông bà"
+        },
+        {
+          "en": "teenagers' respect for",
+          "vi": "sự tôn trọng của thanh thiếu niên đối với"
         },
         {
           "en": "family traditions",
@@ -2816,8 +3352,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "Wi-Fi công cộng miễn phí"
         },
         {
-          "en": "research and self-study",
-          "vi": "việc nghiên cứu và tự học"
+          "en": "in libraries",
+          "vi": "trong các thư viện"
+        },
+        {
+          "en": "students' research",
+          "vi": "việc nghiên cứu của sinh viên"
+        },
+        {
+          "en": "self-study",
+          "vi": "tự học"
         }
       ],
       "structureCue": "Free public Wi-Fi... + will have a positive impact on + N...",
@@ -2839,8 +3383,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "sống ở nước ngoài"
         },
         {
-          "en": "independence",
-          "vi": "tính tự lập"
+          "en": "for six months",
+          "vi": "sáu tháng"
+        },
+        {
+          "en": "my independence",
+          "vi": "tính tự lập của tôi"
         },
         {
           "en": "problem-solving skills",
@@ -2862,12 +3410,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "keep a small pet",
-          "vi": "nuôi một thú cưng nhỏ"
+          "en": "keep a small pet at home",
+          "vi": "nuôi một thú cưng nhỏ ở nhà"
         },
         {
           "en": "reduce loneliness",
           "vi": "giảm cảm giác cô đơn"
+        },
+        {
+          "en": "for older people",
+          "vi": "cho người lớn tuổi"
         }
       ],
       "structureCue": "Keeping a small pet at home + has a positive impact on + V-ing...",
@@ -2889,12 +3441,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "túi mua sắm tái sử dụng"
         },
         {
-          "en": "plastic rubbish",
-          "vi": "rác thải nhựa"
+          "en": "reduce plastic rubbish",
+          "vi": "giảm rác thải nhựa"
         },
         {
-          "en": "local markets",
-          "vi": "các khu chợ địa phương"
+          "en": "in local markets",
+          "vi": "ở các khu chợ địa phương"
         }
       ],
       "structureCue": "Reusable shopping bags + have a positive impact on + V-ing...",
@@ -2912,12 +3464,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "cultural center",
-          "vi": "trung tâm văn hóa"
+          "en": "build a new cultural center",
+          "vi": "xây dựng một trung tâm văn hóa mới"
         },
         {
           "en": "youth activities",
           "vi": "các hoạt động thanh niên"
+        },
+        {
+          "en": "in my hometown",
+          "vi": "ở quê tôi"
         }
       ],
       "structureCue": "Building a new cultural center + will have a positive impact on + N...",
@@ -2935,16 +3491,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "homemade meals",
-          "vi": "bữa ăn tự nấu tại nhà"
+          "en": "cook homemade meals",
+          "vi": "tự nấu bữa ăn tại nhà"
         },
         {
-          "en": "eat out",
-          "vi": "ăn ngoài"
+          "en": "instead of eating out",
+          "vi": "thay vì ăn ngoài"
         },
         {
-          "en": "monthly budget",
-          "vi": "ngân sách hằng tháng"
+          "en": "a family's monthly budget",
+          "vi": "ngân sách hằng tháng của gia đình"
         }
       ],
       "structureCue": "Cooking homemade meals... + has a positive impact on + N...",
@@ -2966,8 +3522,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "đi bộ một đoạn ngắn"
         },
         {
+          "en": "after dinner",
+          "vi": "sau bữa tối"
+        },
+        {
           "en": "digestion",
-          "vi": "sự tiêu hóa"
+          "vi": "hệ tiêu hóa"
         },
         {
           "en": "evening relaxation",
@@ -2989,12 +3549,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "supportive classmates",
-          "vi": "bạn cùng lớp nhiệt tình, hay giúp đỡ"
+          "en": "meet supportive classmates",
+          "vi": "gặp gỡ những người bạn cùng lớp nhiệt tình"
         },
         {
-          "en": "attitude toward",
-          "vi": "thái độ đối với"
+          "en": "at university",
+          "vi": "ở trường đại học"
+        },
+        {
+          "en": "my attitude toward",
+          "vi": "thái độ của tôi với"
         },
         {
           "en": "difficult subjects",
@@ -3016,8 +3580,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "price tags",
-          "vi": "nhãn giá"
+          "en": "clear price tags",
+          "vi": "nhãn giá rõ ràng"
+        },
+        {
+          "en": "in local stores",
+          "vi": "trong các cửa hàng địa phương"
+        },
+        {
+          "en": "customers'",
+          "vi": "của khách hàng"
         },
         {
           "en": "shopping experience",
@@ -3039,12 +3611,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "morning yoga class",
-          "vi": "lớp tập yoga buổi sáng"
+          "en": "join a morning yoga class",
+          "vi": "tham gia một lớp tập yoga buổi sáng"
         },
         {
-          "en": "back pain",
-          "vi": "đau lưng"
+          "en": "reduce back pain",
+          "vi": "giảm đau lưng"
+        },
+        {
+          "en": "for office workers",
+          "vi": "cho nhân viên văn phòng"
         }
       ],
       "structureCue": "Joining a morning yoga class + can have a positive impact on + V-ing...",
@@ -3062,12 +3638,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "biographies",
-          "vi": "tiểu sử"
+          "en": "read biographies",
+          "vi": "đọc tiểu sử"
         },
         {
-          "en": "successful people",
-          "vi": "những người thành công"
+          "en": "of successful people",
+          "vi": "của những người thành công"
+        },
+        {
+          "en": "young readers'",
+          "vi": "của độc giả trẻ"
         },
         {
           "en": "career goals",
@@ -3089,16 +3669,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "musical instrument",
-          "vi": "nhạc cụ"
+          "en": "learn a musical instrument",
+          "vi": "học một loại nhạc cụ"
         },
         {
           "en": "sing in a choir",
           "vi": "hát trong dàn hợp xướng"
         },
         {
-          "en": "patience",
-          "vi": "tính kiên nhẫn"
+          "en": "children's patience",
+          "vi": "tính kiên nhẫn của trẻ em"
         }
       ],
       "structureCue": "Learning... and singing... + have a positive impact on + N...",
@@ -3116,16 +3696,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "expand",
-          "vi": "mở rộng"
+          "en": "expand safe bike lanes",
+          "vi": "mở rộng các làn đường an toàn cho xe đạp"
         },
         {
-          "en": "bike lanes",
-          "vi": "làn đường cho xe đạp"
+          "en": "encourage citizens",
+          "vi": "khuyến khích người dân"
         },
         {
-          "en": "encourage sb to Vo",
-          "vi": "khuyến khích ai làm gì"
+          "en": "cycle daily",
+          "vi": "đạp xe hằng ngày"
         }
       ],
       "structureCue": "Expanding safe bike lanes + will have a positive impact on + V-ing...",
@@ -3143,12 +3723,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "charity book fair",
+          "en": "the charity book fair",
           "vi": "hội chợ sách từ thiện"
         },
         {
-          "en": "rural schools",
-          "vi": "các trường học nông thôn"
+          "en": "last year",
+          "vi": "năm ngoái"
+        },
+        {
+          "en": "help rural schools",
+          "vi": "giúp các trường nông thôn"
+        },
+        {
+          "en": "build libraries",
+          "vi": "xây dựng thư viện"
         }
       ],
       "structureCue": "The charity book fair last year + had a positive impact on + V-ing...",
@@ -3170,8 +3758,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những câu chuyện tin tức tích cực"
         },
         {
-          "en": "hope for the future",
-          "vi": "niềm hy vọng về tương lai"
+          "en": "on television",
+          "vi": "trên truyền hình"
+        },
+        {
+          "en": "people's hope",
+          "vi": "niềm hy vọng của mọi người"
+        },
+        {
+          "en": "for the future",
+          "vi": "về tương lai"
         }
       ],
       "structureCue": "Positive news stories... + can have a positive impact on + N...",
@@ -3232,12 +3828,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "too much fast food",
-          "vi": "quá nhiều đồ ăn nhanh"
+          "en": "eat too much fast food",
+          "vi": "ăn quá nhiều đồ ăn nhanh"
         },
         {
-          "en": "children's health",
-          "vi": "sức khỏe của trẻ em"
+          "en": "children's",
+          "vi": "của trẻ em"
+        },
+        {
+          "en": "health",
+          "vi": "sức khỏe"
         }
       ],
       "structureCue": "Eating too much fast food + has a negative impact on + N...",
@@ -3255,12 +3855,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "use a smartphone",
+          "vi": "sử dụng điện thoại thông minh"
+        },
+        {
           "en": "before bed",
           "vi": "trước khi ngủ"
         },
         {
-          "en": "sleep quality",
-          "vi": "chất lượng giấc ngủ"
+          "en": "your sleep quality",
+          "vi": "chất lượng giấc ngủ của bạn"
         }
       ],
       "structureCue": "Using a smartphone before bed + has a negative impact on + N...",
@@ -3282,8 +3886,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "ô nhiễm không khí"
         },
         {
-          "en": "residents' daily lives",
-          "vi": "cuộc sống hằng ngày của người dân"
+          "en": "in big cities",
+          "vi": "ở các thành phố lớn"
+        },
+        {
+          "en": "residents'",
+          "vi": "của người dân"
+        },
+        {
+          "en": "daily lives",
+          "vi": "cuộc sống hằng ngày"
         }
       ],
       "structureCue": "Air pollution in big cities + has a negative impact on + N...",
@@ -3305,8 +3917,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "tin giả"
         },
         {
-          "en": "young people's thinking",
-          "vi": "suy nghĩ của giới trẻ"
+          "en": "on social media",
+          "vi": "trên mạng xã hội"
+        },
+        {
+          "en": "young people's",
+          "vi": "của giới trẻ"
+        },
+        {
+          "en": "thinking",
+          "vi": "suy nghĩ"
         }
       ],
       "structureCue": "Fake news on social media + has a negative impact on + N...",
@@ -3324,8 +3944,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "too many hours",
-          "vi": "quá nhiều giờ"
+          "en": "work too many hours",
+          "vi": "làm việc quá nhiều giờ"
+        },
+        {
+          "en": "employees'",
+          "vi": "của nhân viên"
         },
         {
           "en": "family relationships",
@@ -3347,8 +3971,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "stay up late",
-          "vi": "thức khuya"
+          "en": "stay up late often",
+          "vi": "thức khuya thường xuyên"
+        },
+        {
+          "en": "students'",
+          "vi": "của sinh viên"
         },
         {
           "en": "study results",
@@ -3401,6 +4029,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "mua sắm trực tuyến quá nhiều"
         },
         {
+          "en": "many young people's",
+          "vi": "của nhiều bạn trẻ"
+        },
+        {
           "en": "saving plans",
           "vi": "kế hoạch tiết kiệm"
         }
@@ -3420,16 +4052,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "traffic jams",
-          "vi": "tắc đường"
+          "en": "long traffic jams",
+          "vi": "tắc đường kéo dài"
         },
         {
           "en": "during rush hour",
           "vi": "vào giờ cao điểm"
         },
         {
-          "en": "mood",
-          "vi": "tâm trạng"
+          "en": "workers' mood",
+          "vi": "tâm trạng của người đi làm"
         }
       ],
       "structureCue": "Long traffic jams... + have a negative impact on + N...",
@@ -3447,12 +4079,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "in front of a computer",
-          "vi": "trước máy tính"
+          "en": "sit in front of a computer",
+          "vi": "ngồi trước máy tính"
         },
         {
           "en": "all day",
           "vi": "cả ngày"
+        },
+        {
+          "en": "office workers'",
+          "vi": "của nhân viên văn phòng"
         },
         {
           "en": "backs and eyes",
@@ -3477,8 +4113,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "hút thuốc lá"
         },
         {
-          "en": "lungs and heart health",
-          "vi": "phổi và sức khỏe tim mạch"
+          "en": "people's lungs",
+          "vi": "phổi của con người"
+        },
+        {
+          "en": "heart health",
+          "vi": "sức khỏe tim mạch"
         }
       ],
       "structureCue": "Smoking + has a negative impact on + people's lungs and heart health.",
@@ -3496,12 +4136,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "play video games",
-          "vi": "chơi điện tử"
+          "en": "play video games too much",
+          "vi": "chơi điện tử quá nhiều"
         },
         {
-          "en": "grades at school",
-          "vi": "điểm số ở trường"
+          "en": "students' grades",
+          "vi": "điểm số của học sinh"
+        },
+        {
+          "en": "at school",
+          "vi": "ở trường"
         }
       ],
       "structureCue": "Playing video games too much + has a negative impact on + students' grades at school.",
@@ -3519,12 +4163,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "soft drinks",
-          "vi": "nước ngọt"
+          "en": "drink too many soft drinks",
+          "vi": "uống quá nhiều nước ngọt"
         },
         {
-          "en": "weight and teeth",
-          "vi": "cân nặng và răng"
+          "en": "children's weight",
+          "vi": "cân nặng của trẻ em"
+        },
+        {
+          "en": "teeth",
+          "vi": "răng"
         }
       ],
       "structureCue": "Drinking too many soft drinks + has a negative impact on + children's weight and teeth.",
@@ -3544,6 +4192,14 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "traffic noise",
           "vi": "tiếng ồn từ xe cộ"
+        },
+        {
+          "en": "the sleep",
+          "vi": "giấc ngủ"
+        },
+        {
+          "en": "people living near",
+          "vi": "người dân sống gần"
         },
         {
           "en": "main roads",
@@ -3569,7 +4225,11 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những cuộc cãi vã thường xuyên"
         },
         {
-          "en": "feelings / emotions",
+          "en": "young children's",
+          "vi": "của trẻ nhỏ"
+        },
+        {
+          "en": "feelings",
           "vi": "cảm xúc"
         }
       ],
@@ -3588,8 +4248,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "work pressure",
-          "vi": "áp lực công việc"
+          "en": "high work pressure",
+          "vi": "áp lực công việc cao"
+        },
+        {
+          "en": "workers'",
+          "vi": "của người lao động"
         },
         {
           "en": "mental health",
@@ -3611,12 +4275,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "skip breakfast",
-          "vi": "bỏ bữa sáng"
+          "en": "skip breakfast often",
+          "vi": "bỏ bữa sáng thường xuyên"
         },
         {
-          "en": "energy levels",
-          "vi": "mức năng lượng"
+          "en": "your energy levels",
+          "vi": "mức năng lượng của bạn"
+        },
+        {
+          "en": "during the day",
+          "vi": "trong ngày"
         }
       ],
       "structureCue": "Skipping breakfast often + has a negative impact on + your energy levels during the day.",
@@ -3635,11 +4303,15 @@ window.SENTENCE_DATA.B1.push(
       "hints": [
         {
           "en": "false advertisements",
-          "vi": "quảng cáo sai sự thật"
+          "vi": "những quảng cáo sai sự thật"
         },
         {
-          "en": "customers' trust",
-          "vi": "niềm tin của khách hàng"
+          "en": "customers'",
+          "vi": "của khách hàng"
+        },
+        {
+          "en": "trust",
+          "vi": "niềm tin"
         }
       ],
       "structureCue": "False advertisements + have a negative impact on + customers' trust.",
@@ -3658,7 +4330,11 @@ window.SENTENCE_DATA.B1.push(
       "hints": [
         {
           "en": "cut down trees",
-          "vi": "chặt phá rừng/cây"
+          "vi": "chặt phá rừng"
+        },
+        {
+          "en": "the weather",
+          "vi": "thời tiết"
         },
         {
           "en": "wildlife",
@@ -3680,8 +4356,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "social media",
-          "vi": "mạng xã hội"
+          "en": "spend too much time",
+          "vi": "dành quá nhiều thời gian"
+        },
+        {
+          "en": "on social media",
+          "vi": "trên mạng xã hội"
         },
         {
           "en": "face-to-face communication",
@@ -3708,8 +4388,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "chép bài tập về nhà"
         },
         {
-          "en": "independent thinking",
-          "vi": "tư duy độc lập"
+          "en": "from the internet",
+          "vi": "từ Internet"
+        },
+        {
+          "en": "develop",
+          "vi": "phát triển"
+        },
+        {
+          "en": "students' independent thinking",
+          "vi": "tư duy độc lập của học sinh"
         }
       ],
       "structureCue": "Copying homework... + has a negative impact on + V-ing...",
@@ -3727,8 +4415,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "heavy backpack",
-          "vi": "chiếc ba lô nặng"
+          "en": "carry a heavy backpack",
+          "vi": "đeo một chiếc ba lô nặng"
+        },
+        {
+          "en": "every day",
+          "vi": "mỗi ngày"
+        },
+        {
+          "en": "young students'",
+          "vi": "của học sinh nhỏ tuổi"
         },
         {
           "en": "shoulders",
@@ -3750,12 +4446,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "work schedules",
-          "vi": "lịch làm việc"
+          "en": "busy work schedules",
+          "vi": "lịch làm việc bận rộn"
         },
         {
-          "en": "quality time",
-          "vi": "thời gian chất lượng"
+          "en": "on weekends",
+          "vi": "vào cuối tuần"
+        },
+        {
+          "en": "spend quality time",
+          "vi": "dành thời gian chất lượng"
+        },
+        {
+          "en": "with family",
+          "vi": "bên gia đình"
         }
       ],
       "structureCue": "Busy work schedules... + have a negative impact on + V-ing...",
@@ -3773,12 +4477,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "internet outage",
-          "vi": "sự cố mất mạng Internet"
+          "en": "a sudden internet outage",
+          "vi": "sự cố mất mạng Internet đột ngột"
         },
         {
-          "en": "online group project",
-          "vi": "dự án nhóm trực tuyến"
+          "en": "yesterday",
+          "vi": "hôm qua"
+        },
+        {
+          "en": "finish",
+          "vi": "hoàn thành"
+        },
+        {
+          "en": "our online group project",
+          "vi": "dự án nhóm trực tuyến của chúng tôi"
         }
       ],
       "structureCue": "A sudden internet outage yesterday + had a negative impact on + V-ing...",
@@ -3800,12 +4512,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "sự giao tiếp kém"
         },
         {
-          "en": "team members",
-          "vi": "các thành viên trong nhóm"
+          "en": "between team members",
+          "vi": "giữa các thành viên trong nhóm"
         },
         {
-          "en": "progress",
+          "en": "the progress",
           "vi": "tiến độ"
+        },
+        {
+          "en": "of company projects",
+          "vi": "của các dự án công ty"
         }
       ],
       "structureCue": "Poor communication... + has a negative impact on + N...",
@@ -3823,16 +4539,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "rising prices",
-          "vi": "giá cả tăng cao"
+          "en": "rising flight and hotel prices",
+          "vi": "giá vé máy bay và khách sạn tăng cao"
         },
         {
-          "en": "flight and hotel prices",
-          "vi": "giá vé máy bay và khách sạn"
+          "en": "family holiday plans",
+          "vi": "kế hoạch nghỉ hè của các gia đình"
         },
         {
-          "en": "holiday plans",
-          "vi": "kế hoạch kỳ nghỉ"
+          "en": "this summer",
+          "vi": "năm nay"
         }
       ],
       "structureCue": "Rising flight and hotel prices + will have a negative impact on + N...",
@@ -3850,12 +4566,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "listen to loud music",
+          "vi": "nghe nhạc quá to"
+        },
+        {
           "en": "through headphones",
           "vi": "qua tai nghe"
         },
         {
-          "en": "hearing",
-          "vi": "thính giác"
+          "en": "teenagers' hearing",
+          "vi": "thính giác của thanh thiếu niên"
         },
         {
           "en": "over time",
@@ -3877,16 +4597,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "factory gases",
-          "vi": "khí thải nhà máy"
+          "en": "dirty factory gases",
+          "vi": "khí thải bẩn từ nhà máy"
         },
         {
-          "en": "crops",
-          "vi": "mùa màng, cây trồng"
+          "en": "local rivers",
+          "vi": "các con sông địa phương"
         },
         {
-          "en": "nearby farmers",
-          "vi": "nông dân gần đó"
+          "en": "the crops",
+          "vi": "mùa màng"
+        },
+        {
+          "en": "of nearby farmers",
+          "vi": "của nông dân gần đó"
         }
       ],
       "structureCue": "Dirty factory gases + have a negative impact on + N...",
@@ -3909,11 +4633,15 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "last autumn",
-          "vi": "mùa thu năm ngoái"
+          "vi": "vào mùa thu năm ngoái"
         },
         {
           "en": "small shops",
           "vi": "các cửa hàng nhỏ"
+        },
+        {
+          "en": "tourism in my hometown",
+          "vi": "du lịch ở quê tôi"
         }
       ],
       "structureCue": "Heavy storms last autumn + had a negative impact on + N...",
@@ -3931,12 +4659,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "salty snacks",
-          "vi": "đồ ăn vặt mặn"
+          "en": "eat very salty snacks",
+          "vi": "ăn đồ ăn vặt rất mặn"
         },
         {
-          "en": "older adults",
-          "vi": "người lớn tuổi"
+          "en": "every evening",
+          "vi": "vào mỗi buổi tối"
+        },
+        {
+          "en": "older adults'",
+          "vi": "của người lớn tuổi"
         },
         {
           "en": "blood pressure",
@@ -3966,6 +4698,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "vào đêm khuya"
         },
         {
+          "en": "relax",
+          "vi": "thư giãn"
+        },
+        {
           "en": "after a busy day",
           "vi": "sau một ngày bận rộn"
         }
@@ -3989,6 +4725,14 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những lời hứa bị phá vỡ"
         },
         {
+          "en": "between close friends",
+          "vi": "giữa bạn thân"
+        },
+        {
+          "en": "build",
+          "vi": "xây dựng"
+        },
+        {
           "en": "long-lasting trust",
           "vi": "lòng tin lâu dài"
         }
@@ -4008,12 +4752,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "low-quality clothes",
-          "vi": "quần áo kém chất lượng"
+          "en": "buy low-quality clothes",
+          "vi": "mua quần áo kém chất lượng"
         },
         {
-          "en": "just because",
-          "vi": "chỉ vì"
+          "en": "just because they are cheap",
+          "vi": "chỉ vì chúng rẻ"
         },
         {
           "en": "the environment",
@@ -4035,12 +4779,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "warm up",
-          "vi": "khởi động"
+          "en": "exercise hard",
+          "vi": "tập thể dục nặng"
         },
         {
-          "en": "muscles and knees",
-          "vi": "cơ bắp và đầu gối"
+          "en": "without warming up first",
+          "vi": "mà không khởi động trước"
+        },
+        {
+          "en": "your muscles",
+          "vi": "cơ bắp của bạn"
+        },
+        {
+          "en": "knees",
+          "vi": "đầu gối"
         }
       ],
       "structureCue": "Exercising hard without warming up... + can have a negative impact on + N...",
@@ -4058,12 +4810,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "dark room",
-          "vi": "căn phòng tối"
+          "en": "read in a very dark room",
+          "vi": "đọc sách trong một căn phòng rất tối"
         },
         {
-          "en": "eyesight",
-          "vi": "thị lực"
+          "en": "children's eyesight",
+          "vi": "thị lực của trẻ em"
         },
         {
           "en": "in the long run",
@@ -4085,12 +4837,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "next door",
-          "vi": "bên cạnh"
+          "en": "loud music",
+          "vi": "tiếng nhạc ồn ào"
         },
         {
-          "en": "exam preparation",
-          "vi": "việc ôn thi"
+          "en": "from the cafe next door",
+          "vi": "từ quán cà phê bên cạnh"
+        },
+        {
+          "en": "my exam preparation",
+          "vi": "việc ôn thi của tôi"
         },
         {
           "en": "last week",
@@ -4116,12 +4872,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những con đường bị hư hỏng nặng"
         },
         {
-          "en": "heavy rain",
-          "vi": "mưa lớn"
+          "en": "after heavy rain",
+          "vi": "sau mưa lớn"
         },
         {
           "en": "drive safely",
           "vi": "lái xe an toàn"
+        },
+        {
+          "en": "in the evening",
+          "vi": "vào buổi tối"
         }
       ],
       "structureCue": "Badly damaged roads... + have a negative impact on + V-ing...",
@@ -4143,6 +4903,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "phớt lờ các quy định công cộng"
         },
         {
+          "en": "in parks and streets",
+          "vi": "ở công viên và đường phố"
+        },
+        {
           "en": "the image of our city",
           "vi": "hình ảnh thành phố của chúng ta"
         }
@@ -4162,12 +4926,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "violent videos",
-          "vi": "các video bạo lực"
+          "en": "watch violent videos online",
+          "vi": "xem các video bạo lực trên mạng"
         },
         {
-          "en": "behavior",
-          "vi": "hành vi"
+          "en": "young teenagers'",
+          "vi": "của thanh thiếu niên"
+        },
+        {
+          "en": "behavior at school",
+          "vi": "hành vi ở trường"
         }
       ],
       "structureCue": "Watching violent videos online + has a negative impact on + N...",
@@ -4186,15 +4954,19 @@ window.SENTENCE_DATA.B1.push(
       "hints": [
         {
           "en": "poor planning",
-          "vi": "việc lên kế hoạch kém"
+          "vi": "việc chuẩn bị kế hoạch kém"
         },
         {
-          "en": "charity event",
-          "vi": "sự kiện từ thiện"
+          "en": "before the charity event",
+          "vi": "trước sự kiện từ thiện"
         },
         {
           "en": "attract volunteers",
           "vi": "thu hút tình nguyện viên"
+        },
+        {
+          "en": "from local schools",
+          "vi": "từ các trường địa phương"
         }
       ],
       "structureCue": "Poor planning... + had a negative impact on + V-ing...",
@@ -4250,12 +5022,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "important",
-          "vi": "quan trọng"
+          "en": "very important",
+          "vi": "rất quan trọng"
         },
         {
-          "en": "practice speaking",
-          "vi": "luyện tập nói"
+          "en": "students",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "practice speaking English",
+          "vi": "luyện tập nói tiếng Anh"
         },
         {
           "en": "every day",
@@ -4277,12 +5053,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "our health",
-          "vi": "sức khỏe của chúng ta"
+          "en": "very good",
+          "vi": "rất tốt"
         },
         {
-          "en": "enough water",
-          "vi": "đủ nước"
+          "en": "for our health",
+          "vi": "cho sức khỏe của chúng ta"
+        },
+        {
+          "en": "drink enough water",
+          "vi": "uống đủ nước"
+        },
+        {
+          "en": "every day",
+          "vi": "mỗi ngày"
         }
       ],
       "structureCue": "It is + very good + for our health + to + Vo...",
@@ -4300,8 +5084,8 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "convenient",
-          "vi": "tiện lợi"
+          "en": "very convenient",
+          "vi": "rất tiện lợi"
         },
         {
           "en": "shop online",
@@ -4331,8 +5115,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "cần thiết"
         },
         {
-          "en": "quality time",
-          "vi": "thời gian chất lượng"
+          "en": "spend quality time",
+          "vi": "dành thời gian chất lượng"
+        },
+        {
+          "en": "with your family",
+          "vi": "bên gia đình"
         },
         {
           "en": "on weekends",
@@ -4354,16 +5142,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "reduce",
-          "vi": "giảm thiểu"
+          "en": "easy",
+          "vi": "dễ dàng"
         },
         {
-          "en": "plastic waste",
-          "vi": "rác thải nhựa"
+          "en": "everyone",
+          "vi": "mọi người"
         },
         {
-          "en": "daily life",
-          "vi": "cuộc sống hằng ngày"
+          "en": "reduce plastic waste",
+          "vi": "giảm rác thải nhựa"
+        },
+        {
+          "en": "in daily life",
+          "vi": "trong cuộc sống hằng ngày"
         }
       ],
       "structureCue": "It is + easy + for everyone + to + Vo...",
@@ -4381,16 +5173,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "explore",
-          "vi": "khám phá"
+          "en": "very interesting",
+          "vi": "rất thú vị"
         },
         {
-          "en": "new cultures",
-          "vi": "những nền văn hóa mới"
+          "en": "explore new cultures",
+          "vi": "khám phá những nền văn hóa mới"
         },
         {
-          "en": "travel abroad",
-          "vi": "đi du lịch nước ngoài"
+          "en": "when traveling abroad",
+          "vi": "khi đi du lịch nước ngoài"
         }
       ],
       "structureCue": "It is + very interesting + to + Vo + when V-ing...",
@@ -4407,6 +5199,10 @@ window.SENTENCE_DATA.B1.push(
         "It is not easy for recent graduates to find a good job."
       ],
       "hints": [
+        {
+          "en": "not easy",
+          "vi": "không hề dễ dàng"
+        },
         {
           "en": "fresh graduates",
           "vi": "sinh viên mới ra trường"
@@ -4431,12 +5227,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "useful",
-          "vi": "hữu ích"
+          "en": "very useful",
+          "vi": "rất hữu ích"
         },
         {
-          "en": "team sports",
-          "vi": "các môn thể thao đồng đội"
+          "en": "children",
+          "vi": "trẻ em"
+        },
+        {
+          "en": "play team sports",
+          "vi": "chơi các môn thể thao đồng đội"
+        },
+        {
+          "en": "at school",
+          "vi": "ở trường"
         }
       ],
       "structureCue": "It is + very useful + for children + to + Vo...",
@@ -4454,12 +5258,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "peaceful",
-          "vi": "yên bình"
+          "en": "very peaceful",
+          "vi": "rất yên bình"
         },
         {
-          "en": "small village",
-          "vi": "ngôi làng nhỏ"
+          "en": "live in a small village",
+          "vi": "sống ở một ngôi làng nhỏ"
         },
         {
           "en": "near the sea",
@@ -4485,8 +5289,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "rẻ và lành mạnh hơn"
         },
         {
-          "en": "your own meals",
-          "vi": "bữa ăn của chính bạn"
+          "en": "cook your own meals",
+          "vi": "tự nấu bữa ăn của bạn"
+        },
+        {
+          "en": "at home",
+          "vi": "ở nhà"
         }
       ],
       "structureCue": "It is + adj-er and adj-er + to + Vo...",
@@ -4504,16 +5312,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "relaxing",
-          "vi": "thư giãn (miêu tả hoạt động)"
+          "en": "very relaxing",
+          "vi": "rất thư giãn"
         },
         {
-          "en": "soft music",
-          "vi": "nhạc nhẹ"
+          "en": "listen to soft music",
+          "vi": "nghe nhạc nhẹ"
         },
         {
-          "en": "a long working day",
-          "vi": "một ngày làm việc dài"
+          "en": "after a long working day",
+          "vi": "sau một ngày làm việc dài"
         }
       ],
       "structureCue": "It is + very relaxing + to + listen to...",
@@ -4531,16 +5339,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "dangerous",
-          "vi": "nguy hiểm"
+          "en": "very dangerous",
+          "vi": "rất nguy hiểm"
         },
         {
-          "en": "ride a motorbike",
-          "vi": "lái xe máy"
+          "en": "ride a motorbike too fast",
+          "vi": "lái xe máy quá nhanh"
         },
         {
-          "en": "heavy rain",
-          "vi": "mưa to"
+          "en": "in heavy rain",
+          "vi": "trong trời mưa to"
         }
       ],
       "structureCue": "It is + very dangerous + to + Vo...",
@@ -4558,16 +5366,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "wonderful",
-          "vi": "tuyệt vời"
+          "en": "really wonderful",
+          "vi": "thật sự tuyệt vời"
         },
         {
-          "en": "close friend",
-          "vi": "bạn thân"
+          "en": "a close friend",
+          "vi": "một người bạn thân"
         },
         {
-          "en": "support",
-          "vi": "ủng hộ"
+          "en": "who always supports you",
+          "vi": "luôn ủng hộ bạn"
         }
       ],
       "structureCue": "It is + really wonderful + to + have...",
@@ -4585,12 +5393,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "helpful",
-          "vi": "hữu ích"
+          "en": "very helpful",
+          "vi": "rất hữu ích"
         },
         {
           "en": "young students",
           "vi": "học sinh nhỏ tuổi"
+        },
+        {
+          "en": "read books",
+          "vi": "đọc sách"
         },
         {
           "en": "before going to bed",
@@ -4614,6 +5426,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "difficult",
           "vi": "khó"
+        },
+        {
+          "en": "many young people",
+          "vi": "nhiều người trẻ"
         },
         {
           "en": "wake up early",
@@ -4649,6 +5465,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "before buying",
           "vi": "trước khi mua"
+        },
+        {
+          "en": "a new smartphone",
+          "vi": "một chiếc điện thoại mới"
         }
       ],
       "structureCue": "It is + smart + to + Vo + before V-ing...",
@@ -4674,6 +5494,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "hát karaoke"
         },
         {
+          "en": "with friends",
+          "vi": "cùng bạn bè"
+        },
+        {
           "en": "at birthday parties",
           "vi": "trong các bữa tiệc sinh nhật"
         }
@@ -4692,6 +5516,10 @@ window.SENTENCE_DATA.B1.push(
         "It is bad for your eyes to look at a screen for too long."
       ],
       "hints": [
+        {
+          "en": "not good",
+          "vi": "không tốt"
+        },
         {
           "en": "for your eyes",
           "vi": "cho mắt của bạn"
@@ -4720,12 +5548,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "create",
-          "vi": "tạo ra"
+          "en": "very important",
+          "vi": "rất quan trọng"
         },
         {
-          "en": "interesting lessons",
-          "vi": "những bài học thú vị"
+          "en": "teachers",
+          "vi": "giáo viên"
+        },
+        {
+          "en": "create interesting lessons",
+          "vi": "tạo ra những bài học thú vị"
+        },
+        {
+          "en": "for students",
+          "vi": "cho học sinh"
         }
       ],
       "structureCue": "It is + very important + for teachers + to + Vo...",
@@ -4743,16 +5579,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "comfortable",
-          "vi": "thoải mái"
+          "en": "very comfortable",
+          "vi": "rất thoải mái"
         },
         {
           "en": "travel by train",
           "vi": "di chuyển bằng tàu hỏa"
         },
         {
-          "en": "the whole family",
-          "vi": "cả gia đình"
+          "en": "with the whole family",
+          "vi": "cùng cả gia đình"
         }
       ],
       "structureCue": "It is + very comfortable + to + travel by...",
@@ -4770,12 +5606,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "meaningful",
-          "vi": "ý nghĩa"
+          "en": "very meaningful",
+          "vi": "rất ý nghĩa"
         },
         {
-          "en": "volunteer activities",
-          "vi": "các hoạt động tình nguyện"
+          "en": "university students",
+          "vi": "sinh viên đại học"
+        },
+        {
+          "en": "join volunteer activities",
+          "vi": "tham gia các hoạt động tình nguyện"
         },
         {
           "en": "in the summer",
@@ -4805,8 +5645,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "nhường ghế cho"
         },
         {
-          "en": "crowded buses",
-          "vi": "các chuyến xe buýt đông đúc"
+          "en": "older people",
+          "vi": "người lớn tuổi"
+        },
+        {
+          "en": "on crowded buses",
+          "vi": "trên các chuyến xe buýt đông đúc"
         }
       ],
       "structureCue": "It is + polite + to Vo...",
@@ -4823,6 +5667,10 @@ window.SENTENCE_DATA.B1.push(
         "It is very important for readers to verify news before sharing it online."
       ],
       "hints": [
+        {
+          "en": "very important",
+          "vi": "rất quan trọng"
+        },
         {
           "en": "readers",
           "vi": "người đọc"
@@ -4851,6 +5699,10 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "very exciting",
+          "vi": "rất hào hứng"
+        },
+        {
           "en": "watch the sunrise",
           "vi": "ngắm bình minh"
         },
@@ -4859,8 +5711,8 @@ window.SENTENCE_DATA.B1.push(
           "vi": "trên bãi biển"
         },
         {
-          "en": "last summer",
-          "vi": "mùa hè năm ngoái"
+          "en": "during our trip last summer",
+          "vi": "trong chuyến đi mùa hè năm ngoái của chúng tôi"
         }
       ],
       "structureCue": "It was + very exciting + to Vo...",
@@ -4878,16 +5730,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "healthy",
-          "vi": "lành mạnh, tốt cho sức khỏe"
+          "en": "very healthy",
+          "vi": "rất lành mạnh"
+        },
+        {
+          "en": "office workers",
+          "vi": "nhân viên văn phòng"
         },
         {
           "en": "stand up and stretch",
           "vi": "đứng dậy và vươn vai"
         },
         {
-          "en": "every hour",
-          "vi": "mỗi giờ"
+          "en": "every hour at work",
+          "vi": "sau mỗi giờ làm việc"
         }
       ],
       "structureCue": "It is + very healthy + for office workers + to Vo...",
@@ -4905,12 +5761,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "helpful",
-          "vi": "hữu ích"
+          "en": "very helpful",
+          "vi": "rất hữu ích"
         },
         {
-          "en": "English speaking club",
-          "vi": "câu lạc bộ nói tiếng Anh"
+          "en": "join",
+          "vi": "tham gia"
+        },
+        {
+          "en": "an English speaking club",
+          "vi": "một câu lạc bộ nói tiếng Anh"
         },
         {
           "en": "before the exam",
@@ -4936,8 +5796,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "cần thiết"
         },
         {
+          "en": "children",
+          "vi": "trẻ em"
+        },
+        {
+          "en": "learn to clean",
+          "vi": "học cách tự dọn"
+        },
+        {
           "en": "their own bedrooms",
-          "vi": "phòng ngủ của riêng chúng"
+          "vi": "phòng ngủ của mình"
         },
         {
           "en": "from a young age",
@@ -4959,16 +5827,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "passwords",
-          "vi": "mật khẩu"
+          "en": "very dangerous",
+          "vi": "rất nguy hiểm"
+        },
+        {
+          "en": "share passwords",
+          "vi": "chia sẻ mật khẩu"
         },
         {
           "en": "personal information",
           "vi": "thông tin cá nhân"
         },
         {
-          "en": "strange websites",
-          "vi": "các trang web lạ"
+          "en": "on strange websites",
+          "vi": "trên các trang web lạ"
         }
       ],
       "structureCue": "It is + very dangerous + to Vo...",
@@ -4987,11 +5859,15 @@ window.SENTENCE_DATA.B1.push(
       "hints": [
         {
           "en": "quite hard",
-          "vi": "khá vất vả, khá khó"
+          "vi": "khá vất vả"
         },
         {
           "en": "get used to",
-          "vi": "làm quen với"
+          "vi": "quen với"
+        },
+        {
+          "en": "my new job",
+          "vi": "công việc mới của tôi"
         },
         {
           "en": "in the first month",
@@ -5013,12 +5889,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "very relaxing",
+          "vi": "rất thư giãn"
+        },
+        {
           "en": "draw pictures",
           "vi": "vẽ tranh"
         },
         {
           "en": "take photos",
           "vi": "chụp ảnh"
+        },
+        {
+          "en": "in the park",
+          "vi": "trong công viên"
         },
         {
           "en": "on sunny days",
@@ -5041,15 +5925,19 @@ window.SENTENCE_DATA.B1.push(
       "hints": [
         {
           "en": "possible",
-          "vi": "khả thi, có thể"
+          "vi": "khả thi"
         },
         {
-          "en": "protect forests",
-          "vi": "bảo vệ rừng"
+          "en": "protect forests better",
+          "vi": "bảo vệ rừng tốt hơn"
         },
         {
           "en": "plant more trees",
           "vi": "trồng thêm nhiều cây xanh"
+        },
+        {
+          "en": "together",
+          "vi": "cùng nhau"
         }
       ],
       "structureCue": "It will be + possible + to Vo + if...",
@@ -5067,16 +5955,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "expensive",
-          "vi": "đắt đỏ"
+          "en": "quite expensive",
+          "vi": "khá đắt đỏ"
+        },
+        {
+          "en": "students",
+          "vi": "sinh viên"
         },
         {
           "en": "rent a modern apartment",
           "vi": "thuê một căn hộ hiện đại"
         },
         {
-          "en": "city center",
-          "vi": "trung tâm thành phố"
+          "en": "in the city center",
+          "vi": "ở trung tâm thành phố"
         }
       ],
       "structureCue": "It is + quite expensive + for students + to Vo...",
@@ -5098,12 +5990,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "an toàn hơn nhiều"
         },
         {
-          "en": "homemade meals",
-          "vi": "món ăn nhà nấu"
+          "en": "eat homemade meals",
+          "vi": "ăn món ăn nhà nấu"
         },
         {
           "en": "instead of buying",
           "vi": "thay vì mua"
+        },
+        {
+          "en": "street food every day",
+          "vi": "đồ ăn đường phố mỗi ngày"
         }
       ],
       "structureCue": "It is + much safer + to Vo + instead of V-ing...",
@@ -5121,12 +6017,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "quite difficult",
+          "vi": "khá khó"
+        },
+        {
           "en": "give up the habit of",
           "vi": "từ bỏ thói quen"
         },
         {
           "en": "stay up late",
           "vi": "thức khuya"
+        },
+        {
+          "en": "to watch movies",
+          "vi": "xem phim"
         }
       ],
       "structureCue": "It was + quite difficult + for him + to Vo...",
@@ -5144,16 +6048,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "organize",
-          "vi": "tổ chức"
+          "en": "really fun",
+          "vi": "rất vui"
         },
         {
-          "en": "weekend picnic",
-          "vi": "chuyến dã ngoại cuối tuần"
+          "en": "organize a weekend picnic",
+          "vi": "tổ chức một chuyến dã ngoại cuối tuần"
         },
         {
-          "en": "university friends",
-          "vi": "những người bạn đại học"
+          "en": "with your university friends",
+          "vi": "cùng những người bạn đại học"
         }
       ],
       "structureCue": "It is + really fun + to Vo...",
@@ -5175,12 +6079,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "rẻ hơn nhiều"
         },
         {
-          "en": "winter clothes",
-          "vi": "quần áo mùa đông"
+          "en": "buy winter clothes",
+          "vi": "mua quần áo mùa đông"
         },
         {
           "en": "at the end of",
-          "vi": "vào cuối của"
+          "vi": "vào cuối"
+        },
+        {
+          "en": "the sale season",
+          "vi": "mùa giảm giá"
         }
       ],
       "structureCue": "It will be + much cheaper + to Vo...",
@@ -5197,6 +6105,10 @@ window.SENTENCE_DATA.B1.push(
         "It is really useful for young kids to learn how to swim as early as possible."
       ],
       "hints": [
+        {
+          "en": "very useful",
+          "vi": "rất hữu ích"
+        },
         {
           "en": "young children",
           "vi": "trẻ nhỏ"
@@ -5225,16 +6137,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "carry",
-          "vi": "mang theo"
+          "en": "very easy",
+          "vi": "rất dễ dàng"
         },
         {
-          "en": "hundreds of e-books",
-          "vi": "hàng trăm cuốn sách điện tử"
+          "en": "carry hundreds of e-books",
+          "vi": "mang theo hàng trăm cuốn sách điện tử"
         },
         {
-          "en": "small tablet",
-          "vi": "chiếc máy tính bảng nhỏ"
+          "en": "on a small tablet",
+          "vi": "trên một chiếc máy tính bảng nhỏ"
         }
       ],
       "structureCue": "It is + very easy + to Vo...",
@@ -5252,8 +6164,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "amazing",
-          "vi": "tuyệt vời"
+          "en": "really amazing",
+          "vi": "thật sự tuyệt vời"
+        },
+        {
+          "en": "watch my favorite band",
+          "vi": "xem ban nhạc yêu thích của tôi"
         },
         {
           "en": "perform live",
@@ -5279,12 +6195,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "commute to work",
-          "vi": "đi làm hằng ngày"
+          "en": "very convenient",
+          "vi": "rất tiện lợi"
         },
         {
-          "en": "by subway",
-          "vi": "bằng tàu điện ngầm"
+          "en": "local people",
+          "vi": "người dân địa phương"
+        },
+        {
+          "en": "commute to work by subway",
+          "vi": "đi làm bằng tàu điện ngầm"
         },
         {
           "en": "in the future",
@@ -5356,6 +6276,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "giữ liên lạc với"
         },
         {
+          "en": "family",
+          "vi": "gia đình"
+        },
+        {
           "en": "abroad",
           "vi": "ở nước ngoài"
         }
@@ -5379,8 +6303,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các ứng dụng học tiếng Anh"
         },
         {
-          "en": "remember new vocabulary",
-          "vi": "ghi nhớ từ vựng mới"
+          "en": "students",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "remember",
+          "vi": "ghi nhớ"
+        },
+        {
+          "en": "new vocabulary",
+          "vi": "từ vựng mới"
+        },
+        {
+          "en": "every day",
+          "vi": "mỗi ngày"
         }
       ],
       "structureCue": "English learning apps + make it easier for + students + to + Vo...",
@@ -5400,6 +6336,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "online shopping",
           "vi": "mua sắm trực tuyến"
+        },
+        {
+          "en": "busy people",
+          "vi": "những người bận rộn"
         },
         {
           "en": "compare prices",
@@ -5425,12 +6365,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "public transport",
-          "vi": "phương tiện công cộng"
+          "en": "good public transport",
+          "vi": "phương tiện công cộng tốt"
+        },
+        {
+          "en": "office workers",
+          "vi": "nhân viên văn phòng"
         },
         {
           "en": "get to work",
-          "vi": "đi làm, đến chỗ làm"
+          "vi": "đi làm"
         },
         {
           "en": "on time",
@@ -5456,8 +6400,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "bản đồ trực tuyến"
         },
         {
+          "en": "tourists",
+          "vi": "du khách"
+        },
+        {
           "en": "find their way",
           "vi": "tìm đường"
+        },
+        {
+          "en": "in a new city",
+          "vi": "ở một thành phố lạ"
         }
       ],
       "structureCue": "Online maps + make it easier for + tourists + to + Vo...",
@@ -5480,11 +6432,15 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "team members",
-          "vi": "các thành viên trong nhóm"
+          "vi": "các thành viên"
         },
         {
           "en": "finish big projects",
           "vi": "hoàn thành những dự án lớn"
+        },
+        {
+          "en": "on time",
+          "vi": "đúng hạn"
         }
       ],
       "structureCue": "Good teamwork + makes it easier for + team members + to + Vo...",
@@ -5502,7 +6458,11 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "clear daily plan",
+          "en": "making",
+          "vi": "lập"
+        },
+        {
+          "en": "a clear daily plan",
           "vi": "kế hoạch hằng ngày rõ ràng"
         },
         {
@@ -5533,8 +6493,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "Internet"
         },
         {
+          "en": "students",
+          "vi": "học sinh"
+        },
+        {
+          "en": "find",
+          "vi": "tìm kiếm"
+        },
+        {
           "en": "free study materials",
           "vi": "tài liệu học tập miễn phí"
+        },
+        {
+          "en": "at home",
+          "vi": "tại nhà"
         }
       ],
       "structureCue": "The internet + makes it easier for + students + to + Vo...",
@@ -5551,6 +6523,14 @@ window.SENTENCE_DATA.B1.push(
         "Cooking meals at home makes it easier for my family to control ingredients and eat healthily."
       ],
       "hints": [
+        {
+          "en": "cooking at home",
+          "vi": "nấu ăn ở nhà"
+        },
+        {
+          "en": "my family",
+          "vi": "gia đình tôi"
+        },
         {
           "en": "control ingredients",
           "vi": "kiểm soát nguyên liệu"
@@ -5575,12 +6555,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "exercising with a friend",
-          "vi": "tập thể dục cùng một người bạn"
+          "en": "exercising",
+          "vi": "tập thể dục"
         },
         {
-          "en": "healthy habit",
-          "vi": "thói quen lành mạnh"
+          "en": "with a friend",
+          "vi": "cùng một người bạn"
+        },
+        {
+          "en": "keep",
+          "vi": "duy trì"
+        },
+        {
+          "en": "this healthy habit",
+          "vi": "thói quen lành mạnh này"
         }
       ],
       "structureCue": "Exercising with a friend + makes it easier for + me + to + Vo...",
@@ -5598,8 +6586,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "take neat notes",
+          "en": "taking neat notes",
           "vi": "ghi chép gọn gàng"
+        },
+        {
+          "en": "in class",
+          "vi": "trong lớp"
+        },
+        {
+          "en": "students",
+          "vi": "học sinh"
         },
         {
           "en": "review lessons",
@@ -5629,8 +6625,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "thùng rác công cộng"
         },
         {
-          "en": "keep the streets clean",
-          "vi": "giữ gìn đường phố sạch đẹp"
+          "en": "everywhere",
+          "vi": "ở khắp nơi"
+        },
+        {
+          "en": "keep",
+          "vi": "giữ gìn"
+        },
+        {
+          "en": "the streets clean",
+          "vi": "đường phố sạch đẹp"
         }
       ],
       "structureCue": "Public trash bins everywhere + make it easier for + people + to + Vo...",
@@ -5652,8 +6656,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "chia sẻ việc nhà"
         },
         {
-          "en": "time to rest",
-          "vi": "thời gian nghỉ ngơi"
+          "en": "parents",
+          "vi": "bố mẹ"
+        },
+        {
+          "en": "have time to rest",
+          "vi": "có thời gian nghỉ ngơi"
         },
         {
           "en": "in the evening",
@@ -5675,8 +6683,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "joining school clubs",
-          "vi": "tham gia các câu lạc bộ ở trường"
+          "en": "joining",
+          "vi": "tham gia"
+        },
+        {
+          "en": "school clubs",
+          "vi": "các câu lạc bộ ở trường"
         },
         {
           "en": "new students",
@@ -5706,12 +6718,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những con đường mới"
         },
         {
+          "en": "in my hometown",
+          "vi": "ở quê tôi"
+        },
+        {
           "en": "farmers",
           "vi": "nông dân"
         },
         {
-          "en": "farm products",
-          "vi": "nông sản"
+          "en": "carry farm products",
+          "vi": "vận chuyển nông sản"
+        },
+        {
+          "en": "to markets",
+          "vi": "ra chợ"
         }
       ],
       "structureCue": "New roads... + make it easier for + farmers + to + Vo...",
@@ -5733,8 +6753,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các ứng dụng tin tức"
         },
         {
-          "en": "follow daily events",
-          "vi": "cập nhật, theo dõi các sự kiện hằng ngày"
+          "en": "young people",
+          "vi": "người trẻ"
+        },
+        {
+          "en": "follow",
+          "vi": "cập nhật"
+        },
+        {
+          "en": "daily events",
+          "vi": "các sự kiện hằng ngày"
         }
       ],
       "structureCue": "News apps + make it easier for + young people + to + Vo...",
@@ -5758,6 +6786,14 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "beginners",
           "vi": "người mới bắt đầu"
+        },
+        {
+          "en": "learn cooking",
+          "vi": "học nấu ăn"
+        },
+        {
+          "en": "painting",
+          "vi": "vẽ tranh"
         }
       ],
       "structureCue": "Online tutorial videos + make it easier for + beginners + to + Vo...",
@@ -5779,8 +6815,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "từ điển trực tuyến"
         },
         {
+          "en": "learners",
+          "vi": "người học"
+        },
+        {
           "en": "look up",
-          "vi": "tra cứu (từ điển)"
+          "vi": "tra nghĩa"
+        },
+        {
+          "en": "new English words",
+          "vi": "các từ tiếng Anh mới"
         }
       ],
       "structureCue": "Online dictionaries + make it easier for + learners + to + Vo...",
@@ -5802,12 +6846,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các lớp thể dục miễn phí"
         },
         {
+          "en": "in the park",
+          "vi": "trong công viên"
+        },
+        {
           "en": "older people",
           "vi": "người lớn tuổi"
         },
         {
           "en": "stay active",
-          "vi": "vận động, duy trì sự năng động"
+          "vi": "vận động"
+        },
+        {
+          "en": "every morning",
+          "vi": "mỗi sáng"
         }
       ],
       "structureCue": "Free exercise classes... + make it easier for + older people + to + Vo...",
@@ -5829,6 +6881,14 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các công cụ họp trực tuyến"
         },
         {
+          "en": "companies",
+          "vi": "các công ty"
+        },
+        {
+          "en": "work with",
+          "vi": "làm việc với"
+        },
+        {
           "en": "foreign clients",
           "vi": "khách hàng nước ngoài"
         }
@@ -5848,8 +6908,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "working with local people",
+          "vi": "làm việc cùng người dân địa phương"
+        },
+        {
           "en": "volunteers",
           "vi": "các tình nguyện viên"
+        },
+        {
+          "en": "understand",
+          "vi": "hiểu rõ"
         },
         {
           "en": "the needs of the community",
@@ -5879,6 +6947,10 @@ window.SENTENCE_DATA.B1.push(
           "vi": "những người hàng xóm"
         },
         {
+          "en": "meet",
+          "vi": "gặp gỡ"
+        },
+        {
           "en": "help each other",
           "vi": "giúp đỡ lẫn nhau"
         }
@@ -5906,8 +6978,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "người xem"
         },
         {
+          "en": "understand",
+          "vi": "hiểu"
+        },
+        {
           "en": "foreign movies",
           "vi": "các bộ phim nước ngoài"
+        },
+        {
+          "en": "TV shows",
+          "vi": "chương trình truyền hình"
         }
       ],
       "structureCue": "English subtitles + make it easier for + viewers + to Vo...",
@@ -5925,16 +7005,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "the teacher's",
+          "vi": "của cô giáo"
+        },
+        {
           "en": "clear examples",
           "vi": "những ví dụ rõ ràng"
         },
         {
           "en": "solve",
-          "vi": "giải (bài toán, vấn đề)"
+          "vi": "giải"
         },
         {
-          "en": "math problem",
-          "vi": "bài toán"
+          "en": "that difficult math problem",
+          "vi": "bài toán khó đó"
         }
       ],
       "structureCue": "The teacher's clear examples + made it easier for + us + to Vo...",
@@ -5952,8 +7036,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "herbal tea",
-          "vi": "trà thảo mộc"
+          "en": "drinking",
+          "vi": "uống"
+        },
+        {
+          "en": "warm herbal tea",
+          "vi": "trà thảo mộc ấm"
+        },
+        {
+          "en": "at night",
+          "vi": "vào buổi tối"
         },
         {
           "en": "sleep more deeply",
@@ -5975,16 +7067,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "have dinner together",
+          "en": "having dinner together",
           "vi": "ăn tối cùng nhau"
+        },
+        {
+          "en": "every day",
+          "vi": "mỗi ngày"
+        },
+        {
+          "en": "parents",
+          "vi": "bố mẹ"
         },
         {
           "en": "listen to",
           "vi": "lắng nghe"
         },
         {
-          "en": "school stories",
-          "vi": "câu chuyện ở trường"
+          "en": "their children's school stories",
+          "vi": "câu chuyện ở trường của con cái"
         }
       ],
       "structureCue": "Having dinner together every day + makes it easier for + parents + to Vo...",
@@ -6006,12 +7106,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các ứng dụng dịch thuật"
         },
         {
+          "en": "travelers",
+          "vi": "du khách"
+        },
+        {
           "en": "order food",
           "vi": "gọi món ăn"
         },
         {
-          "en": "foreign restaurants",
-          "vi": "nhà hàng nước ngoài"
+          "en": "at foreign restaurants",
+          "vi": "ở nhà hàng nước ngoài"
         }
       ],
       "structureCue": "Translation apps + can make it easier for + travelers + to Vo...",
@@ -6029,12 +7133,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "software",
-          "vi": "phần mềm"
+          "en": "the new software",
+          "vi": "phần mềm mới"
+        },
+        {
+          "en": "our team",
+          "vi": "đội ngũ của chúng tôi"
         },
         {
           "en": "share documents",
           "vi": "chia sẻ tài liệu"
+        },
+        {
+          "en": "quickly",
+          "vi": "một cách nhanh chóng"
         }
       ],
       "structureCue": "The new software + made it easier for + our team + to Vo...",
@@ -6056,8 +7168,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "các trang web đặt phòng trực tuyến"
         },
         {
+          "en": "travelers",
+          "vi": "du khách"
+        },
+        {
+          "en": "find hotels",
+          "vi": "tìm khách sạn"
+        },
+        {
           "en": "at reasonable prices",
-          "vi": "với mức giá hợp lý"
+          "vi": "giá hợp lý"
         }
       ],
       "structureCue": "Online booking websites + make it easier for + travelers + to Vo...",
@@ -6075,12 +7195,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "good camera",
-          "vi": "chiếc máy ảnh tốt"
+          "en": "a good camera",
+          "vi": "một chiếc máy ảnh tốt"
         },
         {
-          "en": "take photos of nature",
-          "vi": "chụp ảnh về thiên nhiên"
+          "en": "take",
+          "vi": "chụp"
+        },
+        {
+          "en": "beautiful photos",
+          "vi": "những bức ảnh đẹp"
+        },
+        {
+          "en": "of nature",
+          "vi": "về thiên nhiên"
         }
       ],
       "structureCue": "A good camera + makes it easier for + me + to Vo...",
@@ -6098,12 +7226,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "charging stations",
-          "vi": "trạm sạc"
+          "en": "more charging stations",
+          "vi": "nhiều trạm sạc hơn"
+        },
+        {
+          "en": "drivers",
+          "vi": "người lái xe"
         },
         {
           "en": "switch to",
-          "vi": "chuyển sang"
+          "vi": "chuyển sang sử dụng"
         },
         {
           "en": "electric cars",
@@ -6125,8 +7257,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "new bridge",
+          "en": "the new bridge",
           "vi": "cây cầu mới"
+        },
+        {
+          "en": "students in my village",
+          "vi": "học sinh ở làng tôi"
         },
         {
           "en": "get to school",
@@ -6152,16 +7288,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "farmers' markets",
-          "vi": "chợ nông sản"
+          "en": "weekend farmers' markets",
+          "vi": "các chợ nông sản cuối tuần"
         },
         {
-          "en": "fresh vegetables",
-          "vi": "rau củ tươi"
+          "en": "local people",
+          "vi": "người dân địa phương"
         },
         {
-          "en": "directly from",
-          "vi": "trực tiếp từ"
+          "en": "buy fresh vegetables",
+          "vi": "mua rau củ tươi"
+        },
+        {
+          "en": "directly from farmers",
+          "vi": "trực tiếp từ nông dân"
         }
       ],
       "structureCue": "Weekend farmers' markets + make it easier for + local people + to Vo...",
@@ -6179,8 +7319,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "preparing your clothes",
+          "vi": "chuẩn bị quần áo"
+        },
+        {
           "en": "the night before",
-          "vi": "tối hôm trước"
+          "vi": "từ tối hôm trước"
         },
         {
           "en": "leave home",
@@ -6206,16 +7350,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "share the same hobbies",
+          "en": "sharing the same hobbies",
           "vi": "có chung sở thích"
         },
         {
-          "en": "strangers",
-          "vi": "người lạ"
+          "en": "two strangers",
+          "vi": "hai người lạ"
         },
         {
-          "en": "friendly conversation",
-          "vi": "cuộc trò chuyện thân thiện"
+          "en": "start",
+          "vi": "bắt đầu"
+        },
+        {
+          "en": "a friendly conversation",
+          "vi": "một cuộc trò chuyện thân thiện"
         }
       ],
       "structureCue": "Sharing the same hobbies + makes it easier for + two strangers + to Vo...",
@@ -6241,8 +7389,12 @@ window.SENTENCE_DATA.B1.push(
           "vi": "người mua"
         },
         {
-          "en": "good quality",
-          "vi": "chất lượng tốt"
+          "en": "choose products",
+          "vi": "chọn sản phẩm"
+        },
+        {
+          "en": "of good quality",
+          "vi": "có chất lượng tốt"
         }
       ],
       "structureCue": "Customer reviews + make it easier for + buyers + to Vo...",
@@ -6260,8 +7412,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "pair of running shoes",
-          "vi": "đôi giày chạy bộ"
+          "en": "a comfortable pair of running shoes",
+          "vi": "một đôi giày chạy bộ êm ái"
+        },
+        {
+          "en": "beginners",
+          "vi": "người mới tập"
+        },
+        {
+          "en": "run",
+          "vi": "chạy"
         },
         {
           "en": "longer distances",
@@ -6283,8 +7443,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "keep ... open later",
-          "vi": "mở cửa ... muộn hơn"
+          "en": "keeping the school library open later",
+          "vi": "mở cửa thư viện trường muộn hơn"
+        },
+        {
+          "en": "students",
+          "vi": "sinh viên"
         },
         {
           "en": "borrow books",
@@ -6320,6 +7484,10 @@ window.SENTENCE_DATA.B1.push(
         {
           "en": "discover",
           "vi": "khám phá"
+        },
+        {
+          "en": "new singers",
+          "vi": "những ca sĩ mới"
         }
       ],
       "structureCue": "Music streaming apps + make it easier for + listeners + to Vo...",
@@ -6337,12 +7505,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "smart travel card",
+          "en": "a smart travel card",
           "vi": "thẻ đi lại thông minh"
         },
         {
           "en": "passengers",
           "vi": "hành khách"
+        },
+        {
+          "en": "pay quickly",
+          "vi": "thanh toán nhanh chóng"
         },
         {
           "en": "on buses and trains",
@@ -6406,6 +7578,10 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "many students",
+          "vi": "nhiều sinh viên"
+        },
+        {
           "en": "quite difficult",
           "vi": "khá khó"
         },
@@ -6414,8 +7590,8 @@ window.SENTENCE_DATA.B1.push(
           "vi": "ghi nhớ"
         },
         {
-          "en": "grammar rules",
-          "vi": "các quy tắc ngữ pháp"
+          "en": "English grammar rules",
+          "vi": "các quy tắc ngữ pháp tiếng Anh"
         }
       ],
       "structureCue": "Many students + find it + quite difficult + to + Vo...",
@@ -6433,6 +7609,10 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "very easy",
+          "vi": "rất dễ dàng"
+        },
+        {
           "en": "search for information",
           "vi": "tìm kiếm thông tin"
         },
@@ -6441,8 +7621,8 @@ window.SENTENCE_DATA.B1.push(
           "vi": "trên mạng"
         },
         {
-          "en": "homework",
-          "vi": "bài tập về nhà"
+          "en": "for my homework",
+          "vi": "cho bài tập về nhà"
         }
       ],
       "structureCue": "I + find it + very easy + to + Vo...",
@@ -6460,12 +7640,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "relaxing",
-          "vi": "thư giãn"
+          "en": "my mother",
+          "vi": "mẹ tôi"
+        },
+        {
+          "en": "very relaxing",
+          "vi": "rất thư giãn"
         },
         {
           "en": "walk in the park",
           "vi": "đi bộ trong công viên"
+        },
+        {
+          "en": "every morning",
+          "vi": "mỗi sáng"
         }
       ],
       "structureCue": "My mother + finds it + very relaxing + to + Vo...",
@@ -6483,16 +7671,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "office workers",
-          "vi": "nhân viên văn phòng"
+          "en": "many office workers",
+          "vi": "nhiều nhân viên văn phòng"
+        },
+        {
+          "en": "very hard",
+          "vi": "rất khó"
         },
         {
           "en": "balance",
           "vi": "cân bằng"
         },
         {
-          "en": "family life",
-          "vi": "cuộc sống gia đình"
+          "en": "work and family life",
+          "vi": "công việc và cuộc sống gia đình"
         }
       ],
       "structureCue": "Many office workers + find it + very hard + to + Vo...",
@@ -6509,6 +7701,10 @@ window.SENTENCE_DATA.B1.push(
         "I find it rather easy to make new friends at university."
       ],
       "hints": [
+        {
+          "en": "quite easy",
+          "vi": "khá dễ dàng"
+        },
         {
           "en": "make new friends",
           "vi": "kết bạn mới"
@@ -6537,12 +7733,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "du khách"
         },
         {
-          "en": "convenient",
-          "vi": "tiện lợi"
+          "en": "very convenient",
+          "vi": "rất tiện lợi"
         },
         {
-          "en": "travel around",
-          "vi": "di chuyển quanh"
+          "en": "travel around a big city",
+          "vi": "di chuyển quanh thành phố lớn"
+        },
+        {
+          "en": "by bus",
+          "vi": "bằng xe buýt"
         }
       ],
       "structureCue": "Tourists often + find it + very convenient + to + Vo...",
@@ -6560,12 +7760,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "younger sister",
-          "vi": "em gái"
+          "en": "my younger sister",
+          "vi": "em gái tôi"
         },
         {
-          "en": "English stories",
-          "vi": "truyện tiếng Anh"
+          "en": "very interesting",
+          "vi": "rất thú vị"
+        },
+        {
+          "en": "read English stories",
+          "vi": "đọc truyện tiếng Anh"
         },
         {
           "en": "every night",
@@ -6587,12 +7791,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "enjoyable",
-          "vi": "thú vị, mang lại niềm vui"
+          "en": "really enjoyable",
+          "vi": "thật sự thú vị"
+        },
+        {
+          "en": "cook",
+          "vi": "tự nấu"
         },
         {
           "en": "delicious dishes",
           "vi": "những món ăn ngon"
+        },
+        {
+          "en": "on weekends",
+          "vi": "vào cuối tuần"
         }
       ],
       "structureCue": "I + find it + really enjoyable + to + Vo...",
@@ -6610,12 +7822,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "many people",
+          "vi": "nhiều người"
+        },
+        {
           "en": "a bit inconvenient",
           "vi": "hơi bất tiện"
         },
         {
           "en": "sort trash",
           "vi": "phân loại rác"
+        },
+        {
+          "en": "at home",
+          "vi": "tại nhà"
+        },
+        {
+          "en": "every day",
+          "vi": "mỗi ngày"
         }
       ],
       "structureCue": "Many people + find it + a bit inconvenient + to + Vo...",
@@ -6632,6 +7856,14 @@ window.SENTENCE_DATA.B1.push(
         "My elder brother finds it really helpful to exercise at the gym three times a week."
       ],
       "hints": [
+        {
+          "en": "my older brother",
+          "vi": "anh trai tôi"
+        },
+        {
+          "en": "very helpful",
+          "vi": "rất hữu ích"
+        },
         {
           "en": "exercise at the gym",
           "vi": "tập thể dục tại phòng gym"
@@ -6660,8 +7892,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "người lớn tuổi"
         },
         {
-          "en": "smartphone apps",
-          "vi": "các ứng dụng điện thoại thông minh"
+          "en": "quite difficult",
+          "vi": "khá khó"
+        },
+        {
+          "en": "use",
+          "vi": "sử dụng"
+        },
+        {
+          "en": "new smartphone apps",
+          "vi": "các ứng dụng điện thoại thông minh mới"
         }
       ],
       "structureCue": "Older people often + find it + quite difficult + to + Vo...",
@@ -6679,16 +7919,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "stressful",
-          "vi": "căng thẳng"
+          "en": "last month",
+          "vi": "tháng trước"
+        },
+        {
+          "en": "quite stressful",
+          "vi": "khá căng thẳng"
         },
         {
           "en": "prepare for",
           "vi": "chuẩn bị cho"
         },
         {
-          "en": "speaking test",
-          "vi": "kỳ thi nói"
+          "en": "my English speaking test",
+          "vi": "kỳ thi nói tiếng Anh"
         }
       ],
       "structureCue": "Last month, I + found it + quite stressful + to + Vo...",
@@ -6706,12 +7950,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "exciting",
-          "vi": "thú vị, sôi động"
+          "en": "young people",
+          "vi": "những người trẻ"
         },
         {
-          "en": "modern city",
-          "vi": "thành phố hiện đại"
+          "en": "very exciting",
+          "vi": "rất thú vị"
+        },
+        {
+          "en": "live in",
+          "vi": "sống ở"
+        },
+        {
+          "en": "a modern city",
+          "vi": "một thành phố hiện đại"
         }
       ],
       "structureCue": "Young people + find it + very exciting + to + live in...",
@@ -6733,12 +7985,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "khách hàng"
         },
         {
-          "en": "quick and easy",
-          "vi": "nhanh và dễ dàng"
+          "en": "very quick and easy",
+          "vi": "rất nhanh và dễ dàng"
         },
         {
-          "en": "birthday gifts",
-          "vi": "quà sinh nhật"
+          "en": "choose birthday gifts",
+          "vi": "chọn quà sinh nhật"
+        },
+        {
+          "en": "online",
+          "vi": "trực tuyến"
         }
       ],
       "structureCue": "Customers + find it + very quick and easy + to + Vo...",
@@ -6756,8 +8012,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "play the guitar",
-          "vi": "chơi đàn ghi-ta"
+          "en": "many young people",
+          "vi": "nhiều bạn trẻ"
+        },
+        {
+          "en": "very fun",
+          "vi": "rất thú vị"
+        },
+        {
+          "en": "learn to play the guitar",
+          "vi": "học chơi đàn ghi-ta"
         },
         {
           "en": "in their free time",
@@ -6783,12 +8047,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "người lái xe"
         },
         {
-          "en": "parking space",
-          "vi": "chỗ đỗ xe"
+          "en": "very difficult",
+          "vi": "rất khó khăn"
         },
         {
-          "en": "city center",
-          "vi": "trung tâm thành phố"
+          "en": "find a parking space",
+          "vi": "tìm chỗ đỗ xe"
+        },
+        {
+          "en": "in the city center",
+          "vi": "ở trung tâm thành phố"
         }
       ],
       "structureCue": "Drivers + find it + very difficult + to + Vo...",
@@ -6806,12 +8074,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "my parents",
+          "vi": "bố mẹ tôi"
+        },
+        {
+          "en": "very important",
+          "vi": "rất quan trọng"
+        },
+        {
           "en": "talk openly",
           "vi": "nói chuyện cởi mở"
         },
         {
-          "en": "school problems",
-          "vi": "các vấn đề ở trường"
+          "en": "with their children",
+          "vi": "với con cái"
+        },
+        {
+          "en": "about school problems",
+          "vi": "về các vấn đề ở trường"
         }
       ],
       "structureCue": "My parents + find it + very important + to + Vo...",
@@ -6829,8 +8109,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "less fast food",
-          "vi": "ít đồ ăn nhanh hơn"
+          "en": "quite hard",
+          "vi": "khá khó"
+        },
+        {
+          "en": "eat less",
+          "vi": "ăn ít hơn"
+        },
+        {
+          "en": "fast food",
+          "vi": "đồ ăn nhanh"
         },
         {
           "en": "stay in shape",
@@ -6856,12 +8144,16 @@ window.SENTENCE_DATA.B1.push(
           "vi": "hầu hết sinh viên"
         },
         {
+          "en": "very useful",
+          "vi": "rất hữu ích"
+        },
+        {
           "en": "work in groups",
           "vi": "làm việc theo nhóm"
         },
         {
-          "en": "big projects",
-          "vi": "các dự án lớn"
+          "en": "for big projects",
+          "vi": "cho các dự án lớn"
         }
       ],
       "structureCue": "Most students + find it + very useful + to + Vo...",
@@ -6884,7 +8176,15 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "sleep eight hours",
-          "vi": "ngủ tám tiếng"
+          "vi": "ngủ đủ tám tiếng"
+        },
+        {
+          "en": "every night",
+          "vi": "mỗi đêm"
+        },
+        {
+          "en": "for my health",
+          "vi": "cho sức khỏe của mình"
         }
       ],
       "structureCue": "I + find it + really necessary + to + Vo...",
@@ -6902,16 +8202,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "meaningful",
-          "vi": "ý nghĩa"
+          "en": "very meaningful",
+          "vi": "rất ý nghĩa"
         },
         {
           "en": "teach free English",
           "vi": "dạy tiếng Anh miễn phí"
         },
         {
-          "en": "remote areas",
-          "vi": "vùng sâu vùng xa"
+          "en": "to children",
+          "vi": "cho trẻ em"
+        },
+        {
+          "en": "in remote areas",
+          "vi": "ở vùng sâu vùng xa"
         }
       ],
       "structureCue": "We + find it + very meaningful + to Vo...",
@@ -6929,12 +8233,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "many young people",
+          "vi": "nhiều bạn trẻ"
+        },
+        {
+          "en": "very hard",
+          "vi": "rất khó"
+        },
+        {
           "en": "save enough money",
           "vi": "tiết kiệm đủ tiền"
         },
         {
-          "en": "their first house",
-          "vi": "căn nhà đầu tiên của họ"
+          "en": "buy their first house",
+          "vi": "mua căn nhà đầu tiên"
         }
       ],
       "structureCue": "Many young people + find it + very hard + to Vo...",
@@ -6952,16 +8264,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "boring",
-          "vi": "nhàm chán"
+          "en": "some viewers",
+          "vi": "một số người xem"
         },
         {
-          "en": "long advertisements",
-          "vi": "các quảng cáo dài"
+          "en": "very boring",
+          "vi": "rất nhàm chán"
         },
         {
-          "en": "in the middle of",
-          "vi": "ở giữa"
+          "en": "watch long advertisements",
+          "vi": "xem các quảng cáo dài"
+        },
+        {
+          "en": "in the middle of a movie",
+          "vi": "ở giữa bộ phim"
         }
       ],
       "structureCue": "Some viewers + find it + very boring + to Vo...",
@@ -6979,12 +8295,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "helpful",
-          "vi": "hữu ích"
+          "en": "very helpful",
+          "vi": "rất hữu ích"
         },
         {
-          "en": "flashcards",
-          "vi": "thẻ ghi nhớ"
+          "en": "use flashcards",
+          "vi": "dùng thẻ ghi nhớ"
+        },
+        {
+          "en": "learn new English words",
+          "vi": "học từ tiếng Anh mới"
         },
         {
           "en": "every morning",
@@ -7006,8 +8326,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "tiring",
-          "vi": "mệt, gây mệt mỏi"
+          "en": "last week",
+          "vi": "tuần trước"
+        },
+        {
+          "en": "quite tiring",
+          "vi": "khá mệt"
         },
         {
           "en": "jog five kilometers",
@@ -7015,7 +8339,7 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "for the first time",
-          "vi": "lần đầu tiên"
+          "vi": "vào lần đầu tiên"
         }
       ],
       "structureCue": "Last week, I + found it + quite tiring + to Vo...",
@@ -7033,8 +8357,12 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "enjoyable",
-          "vi": "thú vị, mang lại niềm vui"
+          "en": "my father",
+          "vi": "bố tôi"
+        },
+        {
+          "en": "very enjoyable",
+          "vi": "rất thú vị"
         },
         {
           "en": "fix small things",
@@ -7042,7 +8370,11 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "around the house",
-          "vi": "trong nhà, quanh nhà"
+          "vi": "trong nhà"
+        },
+        {
+          "en": "on weekends",
+          "vi": "vào cuối tuần"
         }
       ],
       "structureCue": "My father + finds it + very enjoyable + to Vo...",
@@ -7060,12 +8392,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "submit their homework",
-          "vi": "nộp bài tập về nhà"
+          "en": "students",
+          "vi": "sinh viên"
         },
         {
-          "en": "instead of printing",
-          "vi": "thay vì in"
+          "en": "very convenient",
+          "vi": "rất tiện lợi"
+        },
+        {
+          "en": "submit their homework online",
+          "vi": "nộp bài tập trực tuyến"
+        },
+        {
+          "en": "instead of",
+          "vi": "thay vì"
+        },
+        {
+          "en": "printing it on paper",
+          "vi": "in ra giấy"
         }
       ],
       "structureCue": "Students + find it + very convenient + to Vo...",
@@ -7083,16 +8427,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "yesterday",
+          "vi": "hôm qua"
+        },
+        {
+          "en": "quite stressful",
+          "vi": "khá căng thẳng"
+        },
+        {
           "en": "give a presentation",
           "vi": "thuyết trình"
         },
         {
           "en": "in front of",
-          "vi": "trước mặt"
+          "vi": "trước"
         },
         {
-          "en": "colleagues",
-          "vi": "đồng nghiệp"
+          "en": "fifty colleagues",
+          "vi": "năm mươi đồng nghiệp"
         }
       ],
       "structureCue": "Yesterday, he + found it + quite stressful + to Vo...",
@@ -7110,12 +8462,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "exciting",
-          "vi": "hào hứng, thú vị"
+          "en": "last summer",
+          "vi": "mùa hè năm ngoái"
+        },
+        {
+          "en": "really exciting",
+          "vi": "rất hào hứng"
+        },
+        {
+          "en": "try",
+          "vi": "thử"
         },
         {
           "en": "local street food",
-          "vi": "món ăn đường phố địa phương"
+          "vi": "các món ăn đường phố địa phương"
+        },
+        {
+          "en": "in Hanoi",
+          "vi": "ở Hà Nội"
         }
       ],
       "structureCue": "Last summer, they + found it + really exciting + to Vo...",
@@ -7133,6 +8497,10 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "very relaxing",
+          "vi": "rất thư giãn"
+        },
+        {
           "en": "take care of",
           "vi": "chăm sóc"
         },
@@ -7142,7 +8510,11 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "on my balcony",
-          "vi": "trên ban công của tôi"
+          "vi": "trên ban công"
+        },
+        {
+          "en": "every afternoon",
+          "vi": "mỗi chiều"
         }
       ],
       "structureCue": "I + find it + very relaxing + to Vo...",
@@ -7160,16 +8532,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "citizens",
-          "vi": "người dân"
+          "en": "many citizens",
+          "vi": "nhiều người dân"
         },
         {
-          "en": "cloth bags",
-          "vi": "túi vải"
+          "en": "very easy",
+          "vi": "rất dễ dàng"
         },
         {
-          "en": "when going to",
-          "vi": "khi đi đến"
+          "en": "bring cloth bags",
+          "vi": "mang theo túi vải"
+        },
+        {
+          "en": "when going to the supermarket",
+          "vi": "khi đi siêu thị"
         }
       ],
       "structureCue": "Many citizens + find it + very easy + to Vo...",
@@ -7191,12 +8567,20 @@ window.SENTENCE_DATA.B1.push(
           "vi": "du khách"
         },
         {
-          "en": "comfortable",
-          "vi": "thoải mái"
+          "en": "very comfortable",
+          "vi": "rất thoải mái"
         },
         {
-          "en": "quiet streets",
+          "en": "walk around",
+          "vi": "đi dạo quanh"
+        },
+        {
+          "en": "the quiet streets",
           "vi": "những con phố yên tĩnh"
+        },
+        {
+          "en": "in my hometown",
+          "vi": "ở quê tôi"
         }
       ],
       "structureCue": "Visitors + find it + very comfortable + to Vo...",
@@ -7214,8 +8598,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "roommate",
-          "vi": "bạn cùng phòng"
+          "en": "my roommate",
+          "vi": "bạn cùng phòng của tôi"
+        },
+        {
+          "en": "quite difficult",
+          "vi": "khá khó"
+        },
+        {
+          "en": "cook",
+          "vi": "nấu"
         },
         {
           "en": "traditional Vietnamese dishes",
@@ -7223,7 +8615,7 @@ window.SENTENCE_DATA.B1.push(
         },
         {
           "en": "without a recipe",
-          "vi": "mà không có công thức nấu ăn"
+          "vi": "mà không có công thức"
         }
       ],
       "structureCue": "My roommate + finds it + quite difficult + to Vo...",
@@ -7241,12 +8633,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "challenging",
-          "vi": "đầy thử thách, khó"
+          "en": "when we moved to the city",
+          "vi": "khi chuyển đến thành phố"
+        },
+        {
+          "en": "quite challenging",
+          "vi": "khá thử thách"
         },
         {
           "en": "live alone",
           "vi": "sống một mình"
+        },
+        {
+          "en": "for the first time",
+          "vi": "lần đầu"
         }
       ],
       "structureCue": "When we moved..., we + found it + quite challenging + to Vo...",
@@ -7264,12 +8664,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
+          "en": "really fun",
+          "vi": "rất vui"
+        },
+        {
           "en": "grab a coffee",
           "vi": "đi uống cà phê"
         },
         {
-          "en": "old friends",
-          "vi": "bạn cũ"
+          "en": "chat with old friends",
+          "vi": "trò chuyện với bạn cũ"
+        },
+        {
+          "en": "on weekends",
+          "vi": "vào cuối tuần"
         }
       ],
       "structureCue": "She + finds it + really fun + to Vo...",
@@ -7287,16 +8695,24 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "shoppers",
-          "vi": "người mua sắm"
+          "en": "many shoppers",
+          "vi": "nhiều người mua sắm"
         },
         {
-          "en": "confusing",
-          "vi": "khó hiểu, gây bối rối"
+          "en": "quite confusing",
+          "vi": "khá rối"
+        },
+        {
+          "en": "choose",
+          "vi": "chọn"
         },
         {
           "en": "the right clothes size",
           "vi": "đúng kích cỡ quần áo"
+        },
+        {
+          "en": "online",
+          "vi": "trên mạng"
         }
       ],
       "structureCue": "Many shoppers + find it + quite confusing + to Vo...",
@@ -7314,12 +8730,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "teenagers",
-          "vi": "thanh thiếu niên"
+          "en": "many teenagers",
+          "vi": "nhiều thanh thiếu niên"
         },
         {
-          "en": "local sports club",
-          "vi": "câu lạc bộ thể thao địa phương"
+          "en": "very interesting",
+          "vi": "rất thú vị"
+        },
+        {
+          "en": "learn basketball",
+          "vi": "học bóng rổ"
+        },
+        {
+          "en": "at a local sports club",
+          "vi": "tại một câu lạc bộ thể thao địa phương"
         }
       ],
       "structureCue": "Many teenagers + find it + very interesting + to Vo...",
@@ -7337,12 +8761,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "useful",
-          "vi": "hữu ích"
+          "en": "very useful",
+          "vi": "rất hữu ích"
         },
         {
-          "en": "business news",
-          "vi": "tin tức kinh doanh"
+          "en": "read business news",
+          "vi": "đọc tin tức kinh doanh"
+        },
+        {
+          "en": "every morning",
+          "vi": "mỗi sáng"
+        },
+        {
+          "en": "for his job",
+          "vi": "cho công việc của mình"
         }
       ],
       "structureCue": "He + finds it + very useful + to Vo...",
@@ -7360,12 +8792,16 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "peaceful",
-          "vi": "yên bình"
+          "en": "last night",
+          "vi": "tối qua"
         },
         {
-          "en": "piano music",
-          "vi": "nhạc dương cầm"
+          "en": "very peaceful",
+          "vi": "rất yên bình"
+        },
+        {
+          "en": "listen to piano music",
+          "vi": "nghe nhạc dương cầm"
         },
         {
           "en": "before going to sleep",
@@ -7387,16 +8823,20 @@ window.SENTENCE_DATA.B1.push(
       ],
       "hints": [
         {
-          "en": "commuters",
-          "vi": "người đi làm hằng ngày"
+          "en": "many commuters",
+          "vi": "nhiều người đi làm"
         },
         {
-          "en": "safer and faster",
-          "vi": "an toàn và nhanh hơn"
+          "en": "much safer and faster",
+          "vi": "an toàn và nhanh hơn nhiều"
         },
         {
           "en": "take the train",
           "vi": "đi tàu"
+        },
+        {
+          "en": "to the city center",
+          "vi": "đến trung tâm thành phố"
         }
       ],
       "structureCue": "Many commuters + find it + much safer and faster + to Vo...",
