@@ -541,13 +541,58 @@
 
   function bindEvents() {
     var input = document.getElementById('userTranslationInput');
+    var lastCopyWarnAt = 0;
+    function warnNoCopyPaste() {
+      var now = Date.now();
+      if (now - lastCopyWarnAt > 1800) {
+        lastCopyWarnAt = now;
+        showToast('🐾 Hãy tự gõ câu tiếng Anh để luyện phản xạ — không được copy/paste nhé!');
+      }
+    }
+
     if (input) {
       input.addEventListener('input', updateWordCount);
+      ['paste', 'copy', 'cut', 'drop', 'contextmenu'].forEach(function (ev) {
+        input.addEventListener(ev, function (e) {
+          e.preventDefault();
+          warnNoCopyPaste();
+        });
+      });
+      input.addEventListener('dragover', function (e) {
+        e.preventDefault();
+      });
+      input.addEventListener('beforeinput', function (e) {
+        if (e.inputType === 'insertFromPaste' || e.inputType === 'insertFromDrop') {
+          e.preventDefault();
+          warnNoCopyPaste();
+        }
+      });
       input.addEventListener('keydown', function (e) {
+        var keyLow = String(e.key || '').toLowerCase();
+        if ((e.ctrlKey || e.metaKey) && (keyLow === 'v' || keyLow === 'c' || keyLow === 'x')) {
+          e.preventDefault();
+          warnNoCopyPaste();
+          return;
+        }
+        if (e.shiftKey && e.key === 'Insert') {
+          e.preventDefault();
+          warnNoCopyPaste();
+          return;
+        }
         if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
           e.preventDefault();
           checkUserAnswer();
         }
+      });
+    }
+
+    var modelPanel = document.getElementById('modelAnswerPanel');
+    if (modelPanel) {
+      ['copy', 'cut', 'contextmenu'].forEach(function (ev) {
+        modelPanel.addEventListener(ev, function (e) {
+          e.preventDefault();
+          warnNoCopyPaste();
+        });
       });
     }
 

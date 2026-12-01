@@ -743,6 +743,12 @@ textarea {
   transform: translateY(-1px);
   box-shadow: 0 3px 10px rgba(5, 150, 105, 0.16);
 }
+.model-en-sentence,
+.alt-list {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
 .btn-topbar-backup.is-syncing {
   border-color: var(--accent-border);
   background: var(--accent-soft);
