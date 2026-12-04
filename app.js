@@ -1444,7 +1444,7 @@
     }
 
     saveState();
-    recordSessionAnswer(st, ex, !!(result.exact || result.score >= 95));
+    recordSessionAnswer(st, ex, !!(result.exact || result.score >= 95), raw, result.exact ? 100 : result.score);
     renderHeaderAndStudentStats();
     renderLevelTabs();
     renderSidebarNav();
@@ -1530,6 +1530,9 @@
     appState.currentExerciseIndex = firstTodo;
     saveState();
     renderAll();
+    if (!appState.isTeacher && window.VstepAccessTracker && typeof window.VstepAccessTracker.setContent === 'function') {
+      window.VstepAccessTracker.setContent(st.level + ' #' + st.order + ': ' + st.title);
+    }
     toggleMobileSidebar(false);
     document.getElementById('contentScroll').scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -2444,8 +2447,23 @@
 
     pullProfileFromCloud(activeProfileSlug, true);
     if (!appState.isTeacher) {
+      try {
+        sessionStorage.removeItem('vstep_unified_teacher_flag_sentencewritingpractice');
+        sessionStorage.removeItem('vstep_unified_login_cache_sentencewritingpractice');
+      } catch (e) {}
       startOrResumeStudentSession(true);
+      if (window.VstepAccessTracker) {
+        var initB1 = getLevelStats('B1');
+        var initB2 = getLevelStats('B2');
+        if (typeof window.VstepAccessTracker.setResult === 'function') {
+          window.VstepAccessTracker.setResult('Tổng tiến độ: ' + (initB1.mastered + initB2.mastered) + '/' + (initB1.total + initB2.total) + ' (B1: ' + initB1.mastered + ', B2: ' + initB2.mastered + ')');
+        }
+        if (typeof window.VstepAccessTracker.flush === 'function') {
+          setTimeout(function () { window.VstepAccessTracker.flush(); }, 900);
+        }
+      }
     } else {
+      try { sessionStorage.setItem('vstep_unified_teacher_flag_sentencewritingpractice', '1'); } catch (e) {}
       stopStudentSessionTimers();
     }
   };
@@ -2456,11 +2474,19 @@
       saveProfileLocally();
       pushProfileToCloud(true, false);
       flushStudentSession(true);
+      if (!appState.isTeacher && window.VstepAccessTracker && typeof window.VstepAccessTracker.flush === 'function') {
+        window.VstepAccessTracker.flush();
+      }
     }
     stopStudentSessionTimers();
     activeSession = null;
     try { sessionStorage.removeItem(ACTIVE_SESSION_STORAGE_KEY); } catch (e) {}
     try { sessionStorage.removeItem(SESSION_LOGIN_KEY); } catch (e) {}
+    try {
+      sessionStorage.removeItem('vstep_unified_access_v2_sentencewritingpractice');
+      sessionStorage.removeItem('vstep_unified_teacher_flag_sentencewritingpractice');
+      sessionStorage.removeItem('vstep_unified_login_cache_sentencewritingpractice');
+    } catch (e) {}
     var overlay = document.getElementById('loginOverlay');
     var shell = document.getElementById('appShell');
     var pwdEl = document.getElementById('loginPasswordInput');
@@ -2601,7 +2627,7 @@
     }, 30000);
   }
 
-  function recordSessionAnswer(st, ex, isCorrect) {
+  function recordSessionAnswer(st, ex, isCorrect, userSentence, scorePct) {
     if (appState.isTeacher || !activeProfileSlug) return;
     if (!activeSession) startOrResumeStudentSession(false);
     if (!activeSession) return;
@@ -2626,8 +2652,59 @@
       }
     }
 
+    if (userSentence) {
+      if (!activeSession.sentenceLogs || typeof activeSession.sentenceLogs !== 'object') {
+        activeSession.sentenceLogs = {};
+      }
+      if (!activeSession.sentenceLogs[st.id] || typeof activeSession.sentenceLogs[st.id] !== 'object') {
+        activeSession.sentenceLogs[st.id] = {};
+      }
+      var exNum = (typeof appState.currentExerciseIndex === 'number' ? appState.currentExerciseIndex + 1 : ex.id);
+      activeSession.sentenceLogs[st.id][ex.id] = {
+        num: exNum,
+        vi: ex.vi || '',
+        ans: userSentence,
+        ok: !!isCorrect,
+        score: typeof scorePct === 'number' ? scorePct : (isCorrect ? 100 : 0)
+      };
+    }
+
     saveActiveSessionLocal();
     flushStudentSession(false);
+
+    // Đồng bộ chi tiết tiến độ & câu dịch lên Google Sheet Tổng + File riêng
+    if (window.VstepAccessTracker) {
+      var b1 = getLevelStats('B1');
+      var b2 = getLevelStats('B2');
+      var totalM = b1.mastered + b2.mastered;
+      var totalA = b1.total + b2.total;
+      var stMastered = getStructureMasteredCount(st);
+      var topicText = st.level + ' #' + st.order + ': ' + st.title;
+      var resultSummary = '+' + (activeSession.correctInSession || 0) + ' câu đúng phiên này | Tổng: ' + totalM + '/' + totalA + ' (B1: ' + b1.mastered + ', B2: ' + b2.mastered + ')';
+
+      if (typeof window.VstepAccessTracker.setContent === 'function') {
+        window.VstepAccessTracker.setContent(topicText);
+      }
+      if (typeof window.VstepAccessTracker.setResult === 'function') {
+        window.VstepAccessTracker.setResult(resultSummary);
+      }
+      if (userSentence && typeof window.VstepAccessTracker.submitWork === 'function') {
+        var stLogs = (activeSession.sentenceLogs && activeSession.sentenceLogs[st.id]) || {};
+        var lines = Object.keys(stLogs).map(function (eid) { return stLogs[eid]; })
+          .sort(function (a, b) { return (a.num || 0) - (b.num || 0); })
+          .map(function (item) {
+            var tag = item.ok ? '✅ ĐẠT' : ('🔄 ' + item.score + '%');
+            return 'Câu ' + item.num + ' [' + tag + ']: ' + item.ans + (item.vi ? '\n   (Đề: ' + item.vi + ')' : '');
+          });
+        window.VstepAccessTracker.submitWork({
+          submissionId: 'sent_' + activeSession.sessionId + '_' + st.id,
+          skillType: 'WRITING - LUYỆN VIẾT CÂU',
+          topic: topicText,
+          result: 'Đạt ' + stMastered + '/' + st.exercises.length + ' câu cấu trúc này | ' + resultSummary,
+          workText: lines.join('\n\n')
+        });
+      }
+    }
   }
 
   function flushStudentSession(useKeepalive) {

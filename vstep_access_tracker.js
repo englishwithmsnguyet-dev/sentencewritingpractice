@@ -268,6 +268,7 @@
 
   function isLoginModalCurrentlyOpen() {
     var modalSelectors = [
+      '#loginOverlay',
       '#lock-screen.active',
       '#vstep-login-overlay',
       '#login-overlay',
@@ -278,6 +279,7 @@
       '#studentModalOverlay.active',
       '#studentModalOverlay.show',
       '.lock-screen-overlay',
+      '.login-overlay',
       '.vstep-auth-overlay',
       '#login-screen'
     ];
@@ -334,6 +336,14 @@
   }
 
   function captureLoginInputsFromDOM() {
+    // Với trang Luyện Viết Câu (có kiểm duyệt danh sách lớp khắt khe),
+    // chỉ nhận diện danh tính học viên sau khi đã vượt qua cổng đăng nhập thành công.
+    if (SITE_ID === 'sentencewritingpractice') {
+      if (safeStorageGet(sessionStorage, 'vstep_sentence_session_logged_in') !== 'true') {
+        return;
+      }
+    }
+
     var nameInputs = [
       '#lock-student-name', '#vstep-input-name', '#student-name-input', '#modalStudentNameInput',
       '#student-name', '#login-name', '#input-student-name', '#auth-name', '#user-name',
@@ -391,6 +401,30 @@
     }
 
     if (isLoginModalCurrentlyOpen()) {
+      return null;
+    }
+
+    // Với trang Luyện Viết Câu: bắt buộc đã đăng nhập hợp lệ trong phiên hiện tại
+    if (SITE_ID === 'sentencewritingpractice') {
+      if (safeStorageGet(sessionStorage, 'vstep_sentence_session_logged_in') !== 'true') {
+        return null;
+      }
+      var sentSess = readSpecFromStore(sessionStorage, 'json:vstep_sentence_active_session_v1');
+      if (sentSess) {
+        if (isTeacherAccount(sentSess.name, sentSess.classCode)) {
+          markTeacherSession(true);
+          return null;
+        }
+        if (sentSess.name && !isPlaceholderName(sentSess.name)) return sentSess;
+      }
+      var sentPrefs = readSpecFromStore(localStorage, 'json:miss_nguyet_sentence_prefs_v2');
+      if (sentPrefs) {
+        if (isTeacherAccount(sentPrefs.name, sentPrefs.classCode)) {
+          markTeacherSession(true);
+          return null;
+        }
+        if (sentPrefs.name && !isPlaceholderName(sentPrefs.name)) return sentPrefs;
+      }
       return null;
     }
 
