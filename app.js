@@ -1445,6 +1445,32 @@
 
     saveState();
     recordSessionAnswer(st, ex, !!(result.exact || result.score >= 95), raw, result.exact ? 100 : result.score);
+    try {
+      if (window.VstepAccessTracker) {
+        var finalPct = result.exact ? 100 : result.score;
+        var stTitle = (st.level ? '[' + st.level + '] ' : '') + (st.title || st.formula || st.id);
+        var masteredCnt = 0;
+        var attemptedCnt = 0;
+        Object.keys(appState.progress || {}).forEach(function (sid) {
+          var recs = appState.progress[sid] || {};
+          Object.keys(recs).forEach(function (eid) {
+            attemptedCnt++;
+            if (recs[eid] && recs[eid].status === 'mastered') masteredCnt++;
+          });
+        });
+        window.VstepAccessTracker.setContent(stTitle);
+        window.VstepAccessTracker.setResult(
+          'Đạt ' + masteredCnt + '/' + attemptedCnt + ' câu (' + appState.pawPoints + ' Paw) | Câu gần nhất: ' + finalPct + '%'
+        );
+        window.VstepAccessTracker.submitWork({
+          submissionId: 'sent_' + st.id + '_' + ex.id + '_' + Date.now().toString(36),
+          skillType: 'WRITING - LUYỆN CÂU',
+          topic: stTitle + ' - Câu ' + (appState.currentExerciseIndex + 1),
+          result: finalPct + '% (' + (finalPct >= 95 ? 'Đạt chuẩn' : 'Cần luyện thêm') + ') | Tổng đạt: ' + masteredCnt + ' câu',
+          workText: 'Đề tiếng Việt: ' + (ex.vi || '') + '\nHọc viên viết: ' + raw + (ex.en ? '\nĐáp án mẫu: ' + ex.en : '')
+        });
+      }
+    } catch (_) {}
     renderHeaderAndStudentStats();
     renderLevelTabs();
     renderSidebarNav();

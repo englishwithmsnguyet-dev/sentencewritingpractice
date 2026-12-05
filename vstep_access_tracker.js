@@ -636,7 +636,8 @@
     var scoreSelectors = [
       '#score-container', '#score-display', '#score-display-10', '#estimated-score',
       '#result-score', '#final-score', '#total-score', '#quiz-score', '#exam-score',
-      '#cbt-review-score-text', '.score-value', '.result-score', '.final-score',
+      '#cbt-review-score-text', '#feedbackScorePill', '#exercise-result-modal',
+      '.score-value', '.result-score', '.final-score',
       '.band-score', '.sg-overall-band', '.sg-band-value', '.sg-score-val',
       '.vstep-ai-overall-score', '.ai-overall-score', '.ai-score-number'
     ];
@@ -797,7 +798,8 @@
       if (/backup|import|export|json|feedback|note/i.test(ta.id || '')) continue;
       var val = String(ta.value || '').trim();
       var wc = countWords(val);
-      if (wc < 20) continue;
+      var minWordThreshold = (SITE_ID === 'sentencewritingpractice' || SITE_ID === 'vstepbasicwriting') ? 3 : 20;
+      if (wc < minWordThreshold) continue;
       // Tránh bắt nhầm JSON sao lưu
       if (val.charAt(0) === '{' && val.charAt(val.length - 1) === '}') continue;
 
@@ -809,7 +811,8 @@
       totalWords += wc;
     }
 
-    if (!collected.length || totalWords < 25) return;
+    var minTotalWords = (SITE_ID === 'sentencewritingpractice' || SITE_ID === 'vstepbasicwriting') ? 3 : 25;
+    if (!collected.length || totalWords < minTotalWords) return;
 
     var combinedText = collected.join('\n\n────────────────────────\n\n');
     var res = detectCurrentResult();
