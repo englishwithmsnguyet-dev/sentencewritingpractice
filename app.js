@@ -3269,5 +3269,19 @@
       .replace(/'/g, '&#39;');
   }
 
+  window.VstepGetLiveAnswerKey = function (inputId) {
+    if (inputId && inputId !== 'userTranslationInput') return null;
+    try {
+      var st = findStructureById(appState.currentStructureId);
+      if (!st || !Array.isArray(st.exercises)) return null;
+      var ex = st.exercises[appState.currentExerciseIndex];
+      if (!ex) return null;
+      var answers = [ex.en].concat(ex.accept || []).map(function (x) { return String(x || '').trim(); }).filter(Boolean);
+      return answers.length ? { answers: answers, prompt: ex.vi || '', key: st.id + ':' + ex.id } : null;
+    } catch (_) {
+      return null;
+    }
+  };
+
   document.addEventListener('DOMContentLoaded', init);
 })();
