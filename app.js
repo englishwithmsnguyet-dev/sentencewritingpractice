@@ -2108,8 +2108,7 @@
     CB219: [
       'Lưu Thị Vân Anh', 'Nguyễn Tuấn Anh', 'Trần Thị Huỳnh Duy', 'Duy Thị Quỳnh Hân',
       'Trần Thị Xuân Hoa', 'Nguyễn Phạm Khang', 'Đặng Văn Khánh', 'Chim Nhật Luân',
-      'Nguyễn Chí Thiện', 'Trần Thị Ngọc Thơ', 'Huỳnh Yến Trang',
-      'Thị Thu Trinh', 'Nguyễn Thị Mỹ Xuyên', 'Nguyễn Như Ý'
+      'Nguyễn Chí Thiện', 'Trần Thị Ngọc Thơ', 'Thị Thu Trinh', 'Nguyễn Thị Mỹ Xuyên', 'Nguyễn Như Ý'
     ],
     CB220: [
       'Lý Quốc Dũng', 'Phan Minh Khôi', 'Huỳnh Văn My', 'Mai Thúy Ngân',
